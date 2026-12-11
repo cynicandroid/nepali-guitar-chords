@@ -10,7 +10,6 @@
 ---
 
 ```text
-
  Em           G
 [Majhi dai le jaalai hanyo
 Em            G

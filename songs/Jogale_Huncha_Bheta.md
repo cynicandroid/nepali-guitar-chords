@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [4 fast down strum, 5th slow]
  A# bar
 [हरे

@@ -10,7 +10,6 @@
 ---
 
 ```text
- 
 C         A#      C         A#
 Roop Tera Mastana Pyar Mera Diwana
 C          A#      C         A#

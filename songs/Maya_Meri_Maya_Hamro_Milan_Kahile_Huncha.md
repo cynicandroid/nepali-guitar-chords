@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 R-1-2-3-R-3-2-1 [Dm, Bb, C, Dm]
 
 [All line X2]

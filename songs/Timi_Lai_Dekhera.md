@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [Arpeggio]
 A          Bm
 Timi Jowan lai 
@@ -66,5 +65,4 @@ F#m        Bm
 Timi Jowan lai Hoo Dekhera 
 E          A
 Pirati Gaseko X4
-
 ```

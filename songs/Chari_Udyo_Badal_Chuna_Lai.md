@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 G           	           Em
 Chari udyo baadal chuna lai
  Am
@@ -57,7 +56,4 @@ Chari udyo baadal chuna lai
 [Ma baseko relai gudyo
                D          G
 Kanchi baschin eklai runa lai] X2
-
-
-
 ```

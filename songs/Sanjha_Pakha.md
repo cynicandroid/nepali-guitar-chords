@@ -10,7 +10,6 @@
 ---
 
 ```text
-
  E              B	        A        E
 Sanjha Pakha Ekantama Afailai Birsida x2
 E                  B           E

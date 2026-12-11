@@ -760,13 +760,14 @@ function renderCurrentSong() {
     let scrollGroup = 0;
     let linesInScrollGroup = 0;
     song.lines.forEach(lineObj => {
-        if (!lineObj.text.trim()) {
+        const lineText = String(lineObj.text ?? '');
+        if (!lineText.trim()) {
             htmlContent += '<span class="song-line song-line-break" aria-hidden="true"> </span>\n';
             scrollGroup++;
             linesInScrollGroup = 0;
             return;
         }
-        let text = lineObj.text;
+        let text = lineText;
         text = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
         
         if (lineObj.is_chord) {

@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 D                 G
 Timro tyo hasilo muhar ko
 G             D

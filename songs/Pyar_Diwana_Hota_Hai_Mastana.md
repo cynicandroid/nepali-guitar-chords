@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 D            C            D    C    D
 Pyar Deewana Hota Hai, Mastana Hota Hai
 D              C                D    C    D
@@ -52,11 +51,4 @@ D            C            D    C    D
 Pyar Deewana Hota Hai, Mastana Hota Hai
 D              C                D    C    D
 Har Khushi Say Har Gham Say, Baigana Hota Hai
-
-
-
-
-
-
-
 ```

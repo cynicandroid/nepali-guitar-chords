@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 G                 Em
 Phul butte saari, sapakka pari
 C                G
@@ -55,7 +54,4 @@ G                 Em
 Phul butte saari, sapakka pari
 C                G
 Pachyauri malmal ko
-
-
-
 ```

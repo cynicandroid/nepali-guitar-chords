@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 A
 [Nira jaile risauni, nira jaile risauni
      D                      A
@@ -70,5 +69,4 @@ A
 Nira jaile risauni, nira jaile risauni
      D                      A
 Nira kahile hola maya sanga maya misauni
-
 ```

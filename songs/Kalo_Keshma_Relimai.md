@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 G                    Cadd9     D
 kalo kesh ma relimai badheko riban
 G                      Cadd9      D   G

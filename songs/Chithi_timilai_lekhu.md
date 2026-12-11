@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 G              Em    Am     D
 Chithi Timilai Lekhu Vanchu,
 G          Em     G

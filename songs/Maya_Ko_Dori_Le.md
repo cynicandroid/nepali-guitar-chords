@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [Fast DUD 1st, & DD 2nd]
 Bm                         G 
 Mayako dori le nisthoori morilai
@@ -51,6 +50,4 @@ A                         G
 Timrai ho bhana sunna chahanchu
 Bm
 Ju ju na na na na na na
- 
-
 ```

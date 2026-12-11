@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [Intro, Slow down strokes only] 
 F                Bb
 Chaahe tum kuchh na kaho
@@ -93,7 +92,4 @@ Bb           F
 Mere dil-e-bekaraar
       C
 Tu hi bata
-
-
-
 ```

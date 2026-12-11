@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 C		             Am
 [Hooho hoooooooo ho ho hoooo
       G		      C
@@ -65,5 +64,4 @@ Lekai ma bhari baisa ma phool-e
 Maya ko mus-kanma
 C                F      G         C
 Samjhi deu sumpi deu yo jovan hamilai [x4]
-
 ```

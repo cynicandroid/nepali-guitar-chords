@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [Single Down Strum]
 G
 Farkera aaune chaina

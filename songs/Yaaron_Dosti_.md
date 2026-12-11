@@ -10,8 +10,6 @@
 ---
 
 ```text
-
-
 F       Bb    F         Bb
 Yaaron, dosti badi hi haseen hai
       F      Bb        F             Bb
@@ -69,5 +67,4 @@ Koi to dilbar ho yaar
 Jisko tujhse ho pyar
     F            Bb
 Koi to dilbar ho yaar
-
 ```

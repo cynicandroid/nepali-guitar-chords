@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 G    C    A    D
 Hmm, hmm, hmm, hmm X2
  

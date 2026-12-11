@@ -70,5 +70,4 @@ Am      D       Cadd9 G
 Manchhe namarne sahar hudaina [x2]
 G     Em       D     G
 Marne kasailai rahar hudaina
-
 ```

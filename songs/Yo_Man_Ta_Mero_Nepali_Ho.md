@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 C         Em       
 Jaso gara je bhana 
 Am                  F   Dm
@@ -80,6 +79,4 @@ Am                  F   Dm
 jata sukai laijau malai
     G        F         C
 Yo mann ta mero Nepali ho [x2]
-
-
 ```

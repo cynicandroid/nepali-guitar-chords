@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 Bm                               D
 Gurasha ko fed muni, samjhana ko chaya
             A                       Bm

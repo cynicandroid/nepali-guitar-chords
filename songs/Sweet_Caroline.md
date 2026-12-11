@@ -75,7 +75,4 @@ A             D             E    D   C#m  Bm
 I believe they never could
 
 ... fade repeating "Sweet Caroline..."
- 
-
-
 ```

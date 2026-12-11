@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 C    D  G      Am       G
 Pal Pal Dil Ke Paas Tum Rehti Ho
 G             D         G

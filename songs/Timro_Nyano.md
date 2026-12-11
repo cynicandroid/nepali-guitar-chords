@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 G          D            C
 timro nyano angalo ko maya
          Em   D

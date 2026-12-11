@@ -10,7 +10,6 @@
 ---
 
 ```text
-
         D                   G
 Tujh ko… main rakh loon wahaan
           A                   D

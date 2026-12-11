@@ -33,6 +33,14 @@ def genre_for_display(singer, genre):
     genre_text = re.sub(r',\s*,+', ',', genre_text)
     return genre_text.strip(' ,')
 
+def trim_song_edges(lines):
+    lines = list(lines)
+    while lines and not lines[0].strip():
+        lines.pop(0)
+    while lines and not lines[-1].strip():
+        lines.pop()
+    return lines
+
 def infer_key(body_lines):
     counts = {}
     qualities = {}
@@ -123,7 +131,7 @@ def parse_docx(filepath):
                 else:
                     break
                     
-            body_lines = lines[body_start_idx:]
+            body_lines = trim_song_edges(lines[body_start_idx:])
                 
             return metadata, body_lines
     except Exception as e:

@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 C       G       C
 Taha chaina K ho yo
 C       G       C

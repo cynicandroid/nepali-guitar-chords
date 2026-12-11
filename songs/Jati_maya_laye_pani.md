@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 E                               
 Jati maya laye pani, jati kasam khaye pani
 E                                D

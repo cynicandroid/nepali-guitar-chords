@@ -83,6 +83,4 @@ Atit ka ti dhun haru ] X2
 
 E   D            A
 Atit ka ti dhun haru
-
-
 ```

@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 A
 Yeh dosti hum nahin todenge
     D         E

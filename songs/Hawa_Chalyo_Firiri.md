@@ -10,7 +10,6 @@
 ---
 
 ```text
- 
  C
 [Asare mahina simsime paani
 C
@@ -69,5 +68,4 @@ Timi naacha firiri] X2
 Ae timi nacha firiri
       G         C
 Lahai nacha firiri
-
 ```

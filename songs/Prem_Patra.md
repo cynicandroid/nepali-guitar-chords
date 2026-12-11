@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 C       Em     F      G
 maya ko pahilo saugat swarup
 C          Em   F      G
@@ -59,6 +58,4 @@ mero yo prem patra
 mero yo prem patra 
         C          F
 mero yo prem patra
- 
-
 ```

@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 G              Em7             
 Almost Heaven; West Virginia,
 D/F#                       Cadd9     G
@@ -76,5 +75,4 @@ take me home, country roads] [X2]
 
         D/F#               G     
 Take me home, down country roads; [x2]
-
 ```

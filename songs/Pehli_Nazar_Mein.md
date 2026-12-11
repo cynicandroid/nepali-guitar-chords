@@ -66,6 +66,4 @@ G	    D	  Em	  C
 O Jaan-E-Jaan Dono Jahan
      G	          D        Em   C
 Meri Bahon Mein Aa Bhool Ja Aa
-
-
 ```

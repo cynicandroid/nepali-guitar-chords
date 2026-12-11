@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 C			   Am       C
 [Trisuli bagera marsangdima jhare cha
 C				Am        C

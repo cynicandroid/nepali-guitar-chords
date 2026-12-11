@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [All Barre Chords]
  Am
 [Dum maro dum!

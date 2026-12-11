@@ -10,8 +10,6 @@
 ---
 
 ```text
-
-
 D                     D
 Timi ma bhanda kosaun tadha chau,
 D

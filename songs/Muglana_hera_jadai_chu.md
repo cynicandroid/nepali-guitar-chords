@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [Chorus]
 G                   Am
 Muglaana Hera Jadai Chhu

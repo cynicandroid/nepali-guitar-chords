@@ -10,7 +10,6 @@
 ---
 
 ```text
-
          G         G             
 When the night has come 
 Em                 Em

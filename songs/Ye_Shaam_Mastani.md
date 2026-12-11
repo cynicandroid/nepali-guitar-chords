@@ -10,7 +10,6 @@
 ---
 
 ```text
-
  G                  Em             G
 [Ye shaam mastaani, madahosh kiye jaaye
       Bm           C         D          G
@@ -53,11 +52,4 @@ teri nazar, ban ke zubaan lekin tere paigaam diye jaaye
 [Ye shaam mastaani, madahosh kiye jaaye
       Bm          C           D        G
 mujhe door koi khinche, teri or liye jaaye] X2
-
-
-
-
-
-
-
 ```

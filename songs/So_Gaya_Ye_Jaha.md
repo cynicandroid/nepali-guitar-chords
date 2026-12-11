@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 E       A    E       A
 Hmm Hmm Hmm, Hmm Hmm Hmm
 E       A    E       A

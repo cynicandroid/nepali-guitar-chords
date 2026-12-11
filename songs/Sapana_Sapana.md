@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 G
 Kun gau kun thau
 		    Cadd9

@@ -10,7 +10,6 @@
 ---
 
 ```text
-
        G          D
 Mere saamnewali khidki mein
       Em             C
@@ -67,5 +66,4 @@ kuch ukhda ukhda rehta hai
 Mere saamnewaali khidki mein 
       Em             C
 Ek chaand ka tukda rehta hai
-
 ```

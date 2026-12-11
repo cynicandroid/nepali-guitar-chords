@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [5,4,3,2]
 C     F           G
 Aama, saarai garo cha

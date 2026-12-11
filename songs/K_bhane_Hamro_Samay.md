@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [G - Down strum        D D       
 [Ke bhanne hamro samaya
  G                        D D        

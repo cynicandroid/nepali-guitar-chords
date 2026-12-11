@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [Bar Chords, press release bar]
  Am
 [Sindhuli gadhi ghumera herdaa] x2

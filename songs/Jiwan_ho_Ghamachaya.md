@@ -10,7 +10,6 @@
 ---
 
 ```text
-
        C        Dm    
 Jeevan ho gham chaya,
         F         C
@@ -65,5 +64,4 @@ yo jindagani
 [yo jindagani, yo jindagani, 
         C
 yo jindagani] [X8]
-
 ```

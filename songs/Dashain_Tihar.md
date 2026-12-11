@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 G        Em
 Barsa ra din ma lai lai
 G        Em

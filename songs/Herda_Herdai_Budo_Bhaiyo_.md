@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 E                                Asus2
 barta basnu Ekadashi tirtha janu kashi
 E                                   Asus2
@@ -72,5 +71,4 @@ B                 E
 herda herdai budo bhaiyo x2
           E     Asus2
 yehi yehi yeee… yee x8
-
 ```

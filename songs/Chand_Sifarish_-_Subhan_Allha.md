@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 Dm          Gm
 Hmm Hmm Hmm La La La La La
 C           Dm
@@ -92,10 +91,4 @@ Hona Hai Tujhme Fanaa
  
 Dm  C  Am  Bb  x2
 Whistling
-
-
-
-
-
-
 ```

@@ -10,7 +10,6 @@
 ---
 
 ```text
-
  D                     Bm
 [Jab Koi Baat Bigad Jaaye
         D              G
@@ -98,5 +97,4 @@ Zindage Mein Tumhaare Siva
 [Tum Dena Saath Mera
        D
 O Humnawaaz] X2
-
 ```

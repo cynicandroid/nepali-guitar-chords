@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 Em                [arpeggio]
 Dherai choti aakha judhyo
               D   [arpeggio]

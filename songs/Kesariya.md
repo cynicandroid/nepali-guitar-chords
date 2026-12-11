@@ -10,7 +10,6 @@
 ---
 
 ```text
-
 [Single strum]
 C      G           F
 Mujhko Itna Bataye Koyi
