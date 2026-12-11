@@ -41,6 +41,20 @@ def trim_song_edges(lines):
         lines.pop()
     return lines
 
+def read_existing_song_metadata(filename):
+    path = os.path.join('songs', filename)
+    try:
+        with open(path, encoding='utf-8') as f:
+            content = f.read()
+    except FileNotFoundError:
+        return None, None
+
+    singer_match = re.search(r'^\*\*Singer:\*\*\s*(.*?)\s*(?:<br>)?\s*$', content, re.MULTILINE)
+    language_match = re.search(r'^\*\*Language:\*\*\s*(.*?)\s*(?:<br>)?\s*$', content, re.MULTILINE)
+    singer = singer_match.group(1).strip() if singer_match else None
+    language = language_match.group(1).strip() if language_match else None
+    return singer, language
+
 def infer_key(body_lines):
     counts = {}
     qualities = {}
@@ -140,14 +154,6 @@ def parse_docx(filepath):
 
 def main():
     os.makedirs('songs', exist_ok=True)
-
-    # Singer credits are curated separately from the DOCX charts. Keep them
-    # across conversions without requiring changes to the source documents.
-    try:
-        with open('singers.json', encoding='utf-8') as f:
-            singer_credits = json.load(f)
-    except FileNotFoundError:
-        singer_credits = {}
     
     # Find all .docx files in Guitar Tabs/
     docx_files = sorted(glob.glob('Guitar Tabs/*.docx'))
@@ -167,12 +173,17 @@ def main():
         # Clean title for filename (replace spaces with underscores and remove special characters)
         safe_title = re.sub(r'[^a-zA-Z0-9_\-]', '', title.replace(' ', '_'))
         filename = f"{safe_title}.md"
+        existing_singer, existing_language = read_existing_song_metadata(filename)
+        singer = existing_singer or 'None'
+        language = existing_language or infer_language(singer, metadata['genre'])
         
         songs.append({
             'title': title,
             'filename': filename,
             'metadata': metadata,
             'body_lines': body_lines,
+            'singer': singer,
+            'language': language,
             'filepath': filepath
         })
         
@@ -190,7 +201,7 @@ def main():
             if is_chord_line(line):
                 line_data['is_chord'] = True
             lines_data.append(line_data)
-        singer = singer_credits.get(s['filename'], 'None')
+        singer = s['singer']
         json_songs.append({
             'title': s['title'],
             'filename': s['filename'],
@@ -199,7 +210,7 @@ def main():
             'strumming': s['metadata']['strumming'],
             'key': s['metadata']['key'],
             'singer': singer,
-            'language': infer_language(singer, s['metadata']['genre']),
+            'language': s['language'],
             'lines': lines_data
         })
         
@@ -214,9 +225,9 @@ def main():
         
         # Metadata
         md_content.append(f"**Capo:** {s['metadata']['capo']}  ")
-        singer = singer_credits.get(s['filename'], 'None')
+        singer = s['singer']
         md_content.append(f"**Singer:** {singer}<br>")
-        md_content.append(f"**Language:** {infer_language(singer, s['metadata']['genre'])}<br>")
+        md_content.append(f"**Language:** {s['language']}<br>")
         md_content.append(f"**Key:** {s['metadata']['key']}<br>")
         md_content.append(f"**Genre:** {genre_for_display(singer, s['metadata']['genre'])}")
         md_content.append(f"**Strumming:** {s['metadata']['strumming']}  \n")
@@ -235,57 +246,37 @@ def main():
     
     # Generate main README.md
     readme_content = []
-    readme_content.append("# 🎶 Nepali Guitar Chords & Tabs Collection 🎸\n")
+    readme_content.append("# Nepali Guitar Chords & Tabs\n")
     readme_content.append("[License: GNU GPL v3 or later](LICENSE.md) · [Full license text](LICENSE)\n")
-    readme_content.append(f"Welcome to the **Nepali Guitar Chords & Tabs Collection**! This project includes {len(songs)} Nepali, Hindi, and English song charts, a searchable browser songbook, and practice tools for guitar and tabla.\n")
-    
-    readme_content.append("## 🌟 Features\n")
-    readme_content.append("- **Search and navigation:** Browse alphabetically or search by song, genre, and capo. Song charts include capo, likely key, genre, strumming pattern, and lyrics/chords.")
-    readme_content.append("- **Practice tools:** Transpose chords, use adjustable auto-scroll and metronome, and play drum, tabla, and strumming-pattern accompaniments.")
-    readme_content.append("- **Favorites and history:** Save favorite songs, see play counts, and revisit recently opened songs.")
-    readme_content.append("- **Performance support:** Use the Circle of Fifths key reference, fullscreen, screen-awake mode, themes, and adjustable text size where supported.")
-    readme_content.append("- **Installable and offline capable:** The progressive web app caches the app and practice audio and offers an update prompt when a new version is ready.\n")
-    
-    readme_content.append("## 🖥️ Interactive Web Companion (GitHub Pages)\n")
-    readme_content.append("The app is a static site and can be hosted on **GitHub Pages** or another static web host. Run it from a local HTTP server; opening `index.html` directly as a `file://` URL does not support JavaScript modules and data loading.\n")
-    readme_content.append("Start locally with `python3 server.py` and open `http://localhost:8000`, or use `just serve`. Use HTTPS on a public host for service workers, installation, fullscreen, and Screen Wake Lock where supported.\n")
-    readme_content.append("### Dependencies and Installation\n")
-    readme_content.append("Required:\n")
-    readme_content.append("- Python 3.9 or newer — used by `server.py` and `convert.py`")
-    readme_content.append("- A modern browser such as Safari, Chrome, Firefox, or Edge\n")
-    readme_content.append("Optional:\n")
-    readme_content.append("- [Just](https://github.com/casey/just) — provides the short commands in `justfile`")
-    readme_content.append("- Microsoft Word or Google Docs — only needed when adding or editing source `.docx` files\n")
-    readme_content.append("The project has no Python packages or Node.js packages to install. The guitar audio resources are included locally under `assets/webaudiofont/`.\n")
-    readme_content.append("On macOS with Homebrew:\n\n```bash\nbrew install python just\n```\n")
-    readme_content.append("Verify the installation:\n\n```bash\npython3 --version\njust --version   # optional\n```\n")
-    readme_content.append("If Homebrew is not installed, install Python from [python.org](https://www.python.org/downloads/) or use the Python installation already available on your Mac. Just can be installed separately using its [installation instructions](https://github.com/casey/just#installation).\n")
-    readme_content.append("#### Linux\n\nOn Debian or Ubuntu:\n\n```bash\nsudo apt update\nsudo apt install python3 just\n```\n\nOn Fedora:\n\n```bash\nsudo dnf install python3\n```\n\nJust can be installed separately on distributions that do not package it. Verify with `python3 --version` and `just --version`. Start the server with:\n\n```bash\njust serve\n```\n")
-    readme_content.append("#### Windows\n\nInstall Python 3 from [python.org](https://www.python.org/downloads/windows/) and enable **Add Python to PATH** during installation. In PowerShell, verify it with:\n\n```powershell\npy --version\n```\n\nInstall Just using [Scoop](https://scoop.sh/):\n\n```powershell\nscoop install just\n```\n\nOr install it using [Chocolatey](https://chocolatey.org/install):\n\n```powershell\nchoco install just\n```\n\nStart the server without Just:\n\n```powershell\npy server.py\n```\n\nOr with Just:\n\n```powershell\njust serve\n```\n")
-    readme_content.append("### App updates\n")
-    readme_content.append("The service worker precaches a versioned application shell and practice audio. New versions are staged and offered through an in-app prompt; choosing **Update now** activates the staged version and reloads the page. Increment `CACHE_NAME` in `sw.js` when changing precached files. The song directory (`songs.json`) refreshes from the network when available and falls back to its cached copy offline.\n")
+    readme_content.append("A collection of guitar chords and tabs for Nepali, Hindi, and English songs. The web app lets you search the collection and use it while you practice.\n")
+    readme_content.append("## The web app\n")
+    readme_content.append("Search by song title, genre, or capo, or filter by Nepali, Hindi, or English. Browse the song list alphabetically; on mobile, the letter selector stays at the side and follows the section you’re reading.\n")
+    readme_content.append("Open a chart to transpose its chords. The displayed key and Circle of Fifths update with the transposition. Auto-scroll has adjustable start delay and speed, can be paused from the scroll controls or the gear indicator, and highlights the upcoming song lines as you play.\n")
+    readme_content.append("The Config page lets you choose the light or dark theme, default text size and scroll speed, set the scroll delay, and show or hide practice controls and rhythm samplers. The app also includes a metronome, favorites, listening history, and mobile-friendly controls. Browser back navigation returns to the previous song or page; at the end of the app history, it asks before exiting.\n")
+    readme_content.append("You can install the app on supported browsers. It keeps the app and practice audio available offline; song-list updates require a connection.\n")
+    readme_content.append("## Run it locally\n")
+    readme_content.append("Install Python 3.9 or later, then run this from the project folder:\n\n```bash\npython3 server.py\n```\n\nOn Windows, use `py server.py`. Open <http://localhost:8000> in your browser. If you have [Just](https://github.com/casey/just), `just serve` starts the same server.\n")
+    readme_content.append("The app needs to be served over HTTP; opening `index.html` directly won’t load its JavaScript modules or song data. For a public deployment, use HTTPS so service workers and installation can work.\n")
+    readme_content.append("The service worker caches the app and practice audio. Update `CACHE_NAME` in `sw.js` when changing precached files so users can receive the new version.\n")
     
     # Check if chord chart images exist in Guitar Tabs/
-    readme_content.append("## 📊 Reference Charts\n")
-    readme_content.append("Here are some useful visual references included in this project:\n")
+    readme_content.append("## Reference charts\n")
+    readme_content.append("These charts are also available in the app’s help section:\n")
     if os.path.exists('Guitar Tabs/guitar-chord-chart.png'):
-        readme_content.append("- [🎸 Chord Reference Chart](Guitar%20Tabs/guitar-chord-chart.png)")
+        readme_content.append("- [Chord reference chart](Guitar%20Tabs/guitar-chord-chart.png)")
     if os.path.exists('Guitar Tabs/guitar-chords.jpg'):
-        readme_content.append("- [🎼 Standard Chords Diagram](Guitar%20Tabs/guitar-chords.jpg)")
+        readme_content.append("- [Standard chords diagram](Guitar%20Tabs/guitar-chords.jpg)")
     if os.path.exists('Guitar Tabs/circle-of-fifths.webp'):
-        readme_content.append("- [🔄 Circle of Fifths Diagram](Guitar%20Tabs/circle-of-fifths.webp)")
-    readme_content.append("\n## Credits for third-party resources\n")
-    readme_content.append("These are the non-FOSS resources currently identified in the project:\n")
-    readme_content.append("- The 19 chord diagrams in `assets/chords/` are from [Life in 12 Keys’ Beginner Guitar Chords](https://lifein12keys.com/20-essential-guitar-chords-for-beginners/).")
-    readme_content.append("- `Guitar Tabs/guitar-chord-chart.png` is the TrueFire “Ultimate Guitar Chord Chart” ([TrueFire chord charts](https://truefire.com/guitar-chord-charts/)).")
-    readme_content.append("- `Guitar Tabs/guitar-chords.jpg` is a chart reposted with Reddit branding and an Adobe Stock watermark (asset ID 67045247). The original Reddit post and Adobe Stock listing/license have not been identified, so its attribution is incomplete.")
-    readme_content.append("- The source and license for `Guitar Tabs/circle-of-fifths.webp` were not recorded and could not be verified.\n")
-    readme_content.append("FOSS resources are not repeated here; their source and license notes are kept alongside the files where available. These credits identify asset sources but do not grant reuse rights.\n")
+        readme_content.append("- [Circle of Fifths](Guitar%20Tabs/circle-of-fifths.webp)")
+    readme_content.append("\n## Credits\n")
+    readme_content.append("- The chord chart is TrueFire’s [Ultimate Guitar Chord Chart](https://truefire.com/guitar-chord-charts/).")
+    readme_content.append("- The standard chords diagram has Reddit branding and an Adobe Stock watermark. Its original source and license haven’t been identified.")
+    readme_content.append("- The source and license for the Circle of Fifths image weren’t recorded.\n")
     readme_content.append("\n---\n")
     
     # Generate A-Z index header links
     letters = sorted(list(set([s['title'][0].upper() for s in songs if s['title'] and s['title'][0].isalpha()])))
-    readme_content.append("## 🎵 Songs Directory\n")
+    readme_content.append("## Song directory\n")
     
     letter_links = " | ".join([f"[{let}](#{let.lower()})" for let in letters])
     readme_content.append(f"**Browse by letter:**  \n{letter_links}\n")
@@ -304,8 +295,8 @@ def main():
         readme_content.append(f"- [{s['title']}](songs/{s['filename']}){capo_str}")
         
     readme_content.append("\n---\n")
-    readme_content.append("## 🛠️ Regenerating the Database\n")
-    readme_content.append("If you add or update `.docx` files in the `Guitar Tabs/` directory, you can easily rebuild the markdown directory and JSON database by running:\n")
+    readme_content.append("## Regenerate the song data\n")
+    readme_content.append("After adding or editing `.docx` charts in `Guitar Tabs/`, run:\n")
     readme_content.append("```bash\npython3 convert.py\n```\n")
     
     with open('README.md', 'w', encoding='utf-8') as f:

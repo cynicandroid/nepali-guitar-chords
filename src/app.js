@@ -568,7 +568,7 @@ function showHelp(circleKey = null, returnSongIndex = null) {
     }
 }
 
-function showCircleOfFifths(key = songs[currentSongIndex]?.key) {
+function showCircleOfFifths(key = transposeChord(songs[currentSongIndex]?.key || '', transposeOffset)) {
     if (!key || key === 'N/A') return;
     const modal = document.getElementById('circleOfFifthsModal');
     if (!modal) return;
@@ -744,7 +744,8 @@ function renderCurrentSong() {
     const hasCapoDisplay = capo && !/^(?:none|no\s*capo|n\/a)\b/i.test(capo);
     capoBadge.style.display = hasCapoDisplay ? '' : 'none';
     if (hasCapoDisplay) capoBadge.innerText = `Capo: ${capo}`;
-    document.getElementById('badgeKey').innerText = `Key: ${song.key || 'N/A'}`;
+    const displayedKey = song.key ? transposeChord(song.key, transposeOffset) : 'N/A';
+    document.getElementById('badgeKey').innerText = `Key: ${displayedKey}`;
     document.getElementById('badgeGenre').innerText = `Genre: ${song.genre || 'N/A'}`;
     document.getElementById('badgeStrummingText').innerText = `Strumming: ${song.strumming || 'N/A'}`;
 

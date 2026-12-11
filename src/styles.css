@@ -1442,10 +1442,11 @@ pre .chord:focus-visible { outline: 2px solid var(--primary); outline-offset: 1p
         border-radius: 6px;
     }
     #songPre { overflow-x: auto; }
-            .sidebar-header { padding: 7px 10px; flex-wrap: wrap; }
-            .sidebar-header h1 { font-size: 1rem; }
-            .sidebar-nav-actions { width: 100%; justify-content: flex-end; }
+            .sidebar-header { padding: 7px 10px; flex-direction: column; align-items: stretch; gap: 8px; }
+            .sidebar-header h1 { width: 100%; margin: 0; font-size: 1rem; }
+            .sidebar-nav-actions { width: 100%; justify-content: space-between; gap: 6px; }
             .home-nav-btn { padding: 5px 7px; font-size: .75rem; }
+            .sidebar-nav-actions .home-nav-btn { flex: 1 1 0; min-width: 0; }
             .song-list { display: none; }
             .help-header { flex-direction: column; }
     .help-header h1 { font-size: 1.5rem; }
