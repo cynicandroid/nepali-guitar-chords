@@ -1,4 +1,5 @@
-const CACHE_NAME = 'nepali-guitar-chords-v7';
+const CACHE_NAME = 'nepali-guitar-chords-v9';
+const TANPURA_CACHE_NAME = 'nepali-guitar-chords-tanpura-v1';
 const APP_SHELL = [
     './',
     './index.html',
@@ -50,7 +51,7 @@ self.addEventListener('activate', event => {
     event.waitUntil(
         caches.keys()
             .then(keys => Promise.all(
-                keys.filter(key => key !== CACHE_NAME).map(key => caches.delete(key))
+                keys.filter(key => key !== CACHE_NAME && key !== TANPURA_CACHE_NAME).map(key => caches.delete(key))
             ))
             .then(() => self.clients.claim())
     );
@@ -58,6 +59,16 @@ self.addEventListener('activate', event => {
 
 self.addEventListener('fetch', event => {
     if (event.request.method !== 'GET') return;
+
+    // Tanpura tracks are downloaded only after the user requests them. Serve
+    // those user-cached samples without adding them to the app shell.
+    if (new URL(event.request.url).pathname.includes('/assets/tanpura/')) {
+        event.respondWith(
+            caches.open(TANPURA_CACHE_NAME)
+                .then(cache => cache.match(event.request).then(response => response || fetch(event.request)))
+        );
+        return;
+    }
 
     // Keep the song directory current when new songs are added, while still
     // falling back to the cached copy when the app is offline.

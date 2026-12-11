@@ -18,6 +18,7 @@ const favoritesStore = createFavoritesStore(FAVORITES_STORAGE_KEY);
 const favoriteSongs = favoritesStore.indices;
 const songHistory = createSongHistoryStore('nepali-guitar-chords-song-history');
 const SAMPLER_SETTINGS_STORAGE_KEY = 'nepali-guitar-chords-sampler-settings';
+const TANPURA_CACHE_NAME = 'nepali-guitar-chords-tanpura-v1';
 const APP_SETTINGS_STORAGE_KEY = 'nepali-guitar-chords-app-settings';
 const DEFAULT_APP_SETTINGS = { theme: 'light', defaultTextSize: 13, scrollDelaySeconds: 10, defaultScrollSpeed: 1, showControls: true, showRhythmSamplers: false };
 const appSettings = { ...DEFAULT_APP_SETTINGS, ...readJson(APP_SETTINGS_STORAGE_KEY, {}) };
@@ -201,6 +202,8 @@ function restoreAppRoute(route, entryState = history.state) {
             showHelp(route.circleKey || null, route.returnSongIndex ?? null);
         } else if (route.view === 'config') {
             showConfig();
+        } else if (route.view === 'tools') {
+            showTools();
         } else {
             showHome();
         }
@@ -498,6 +501,25 @@ function showConfig() {
     document.getElementById('backToListBtn').hidden = true;
     dom.contentContainer.innerHTML = renderConfig(appSettings);
     dom.contentContainer.scrollTop = 0;
+}
+
+function showTools() {
+    pushAppRoute({ view: 'tools' });
+    helpReturnSongIndex = null;
+    currentSongIndex = -1;
+    stopStrummingPlayer();
+    stopDrumMachine();
+    stopTablaMachine();
+    if (autoScrolling) toggleAutoScroll();
+    stopMetronome();
+    releaseWakeLock();
+    document.getElementById('viewerHeader').style.display = 'none';
+    document.getElementById('backToListBtn').hidden = true;
+    document.querySelectorAll('.song-item').forEach(item => item.classList.remove('active'));
+    dom.contentContainer.innerHTML = renderTanpuraTool();
+    dom.contentContainer.scrollTop = 0;
+    syncTanpuraControls();
+    if (tanpuraAvailability === 'unchecked' || tanpuraAvailability === 'error') checkTanpuraSamples();
 }
 
 function updateAppSetting(name, value) {
@@ -1156,6 +1178,11 @@ let tablaBpm = 100;
 let tablaNote = 'A';
 let tablaTaal = 'teentaal';
 let tablaSamplerExpanded = false;
+let tanpuraNote = 'C';
+let tanpuraVolume = 60;
+let tanpuraAudio = null;
+let tanpuraAvailability = 'unchecked';
+let tanpuraDownloadInProgress = false;
 function toggleTablaMachinePanel() {
     const body = document.getElementById('tablaMachineBody');
     const toggle = document.getElementById('tablaMachineToggle');
@@ -1168,6 +1195,193 @@ function toggleTablaMachinePanel() {
     toggle.setAttribute('aria-expanded', String(expanded));
     toggle.setAttribute('aria-label', `${expanded ? 'Collapse' : 'Expand'} tabla sampler`);
     if (!expanded) stopTablaMachine();
+}
+
+function renderTanpuraTool() {
+    return `
+        <section class="drum-machine-panel tanpura-tool-card" aria-label="Tanpura">
+            <div class="drum-machine-heading"><h2>🎶 Tanpura</h2></div>
+            <div class="tanpura-body">
+                <div class="tanpura-note-grid" role="group" aria-label="Select tanpura note">
+                    ${NOTES_SHARP.map(note => `<button type="button" class="tanpura-note${note === tanpuraNote ? ' selected' : ''}" data-note="${note}" aria-pressed="${note === tanpuraNote}" ${tanpuraAvailability === 'ready' ? '' : 'disabled'} onclick="setTanpuraNote('${note}')">${note}</button>`).join('')}
+                </div>
+                <label class="tanpura-volume-control" for="tanpuraVolumeInput">Volume <span id="tanpuraVolumeLabel">${tanpuraVolume}%</span>
+                    <input id="tanpuraVolumeInput" type="range" min="0" max="100" value="${tanpuraVolume}" oninput="setTanpuraVolume(this.value)">
+                </label>
+                <button class="btn btn-primary tanpura-play-button" id="tanpuraPlayBtn" onclick="toggleTanpura()" ${tanpuraAvailability === 'ready' ? '' : 'disabled'}>${tanpuraAudio && !tanpuraAudio.paused ? '⏹ Stop Tanpura' : '▶ Play Tanpura'}</button>
+                <p class="tanpura-sample-status" id="tanpuraSampleStatus" role="status">${getTanpuraStatusText()}</p>
+                <button class="btn tanpura-download-toggle" id="tanpuraDownloadToggle" onclick="downloadTanpuraSamples()" ${tanpuraAvailability === 'missing' ? '' : 'hidden'} ${tanpuraDownloadInProgress ? 'disabled' : ''}>Download MP3 samples</button>
+                <p class="tanpura-attribution">Samples from <a href="https://ragajunglism.org/ragas/tanpuras/" target="_blank" rel="noopener noreferrer">Raga Junglism Tanpura Guide</a>.</p>
+            </div>
+        </section>
+    `;
+}
+
+function syncTanpuraControls() {
+    const volumeInput = document.getElementById('tanpuraVolumeInput');
+    if (volumeInput) volumeInput.value = String(tanpuraVolume);
+    const volumeLabel = document.getElementById('tanpuraVolumeLabel');
+    if (volumeLabel) volumeLabel.textContent = `${tanpuraVolume}%`;
+    setTanpuraNote(tanpuraNote);
+    const playButton = document.getElementById('tanpuraPlayBtn');
+    if (playButton) {
+        playButton.textContent = tanpuraAudio && !tanpuraAudio.paused ? '⏹ Stop Tanpura' : '▶ Play Tanpura';
+        playButton.disabled = tanpuraAvailability !== 'ready';
+    }
+}
+
+function getTanpuraAudio() {
+    if (!tanpuraAudio) {
+        tanpuraAudio = new Audio();
+        tanpuraAudio.preload = 'none';
+        tanpuraAudio.loop = true;
+    }
+    return tanpuraAudio;
+}
+
+function getTanpuraTrackPath(note) {
+    const filename = `${note.toLowerCase()}-tanpura.mp3`;
+    return `assets/tanpura/${filename.split('#').map(encodeURIComponent).join('%23')}`;
+}
+
+function getTanpuraRemoteUrl(note) {
+    const remoteNames = { 'C#': 'db', 'D#': 'eb', 'F#': 'gb', 'G#': 'ab', 'A#': 'bb' };
+    const slug = remoteNames[note] || note.toLowerCase();
+    return `https://ragajunglism.org/wp-content/uploads/2020/03/${slug}-tanpura-thick.mp3`;
+}
+
+function getTanpuraStatusText() {
+    if (tanpuraDownloadInProgress) return tanpuraDownloadProgress;
+    if (tanpuraAvailability === 'checking') return 'Checking for tanpura samples…';
+    if (tanpuraAvailability === 'ready') return '';
+    if (tanpuraAvailability === 'missing') return 'The MP3 samples are large and may use significant data. Download over Wi-Fi to avoid mobile data charges.';
+    if (tanpuraAvailability === 'error') return 'Could not check for samples. Close and reopen this section to try again.';
+    return 'Open this section to check for samples.';
+}
+
+async function checkTanpuraSamples() {
+    tanpuraAvailability = 'checking';
+    renderTanpuraAvailability();
+    try {
+        const cache = await caches.open(TANPURA_CACHE_NAME);
+        const checks = await Promise.all(NOTES_SHARP.map(note =>
+            cache.match(new URL(getTanpuraTrackPath(note), document.baseURI)).then(cached => {
+                if (cached) return true;
+                return fetch(getTanpuraTrackPath(note), { method: 'HEAD', cache: 'no-store' })
+                    .then(response => response.ok)
+                    .catch(() => false);
+            })
+        ));
+        tanpuraAvailability = checks.every(Boolean) ? 'ready' : 'missing';
+    } catch (error) {
+        console.error('Tanpura sample check failed:', error);
+        tanpuraAvailability = 'error';
+    }
+    renderTanpuraAvailability();
+}
+
+function renderTanpuraAvailability() {
+    const status = document.getElementById('tanpuraSampleStatus');
+    if (status) {
+        status.textContent = getTanpuraStatusText();
+        status.hidden = tanpuraAvailability === 'ready' && !tanpuraDownloadInProgress;
+    }
+    document.querySelectorAll('.tanpura-note').forEach(button => {
+        button.disabled = tanpuraAvailability !== 'ready';
+    });
+    const playButton = document.getElementById('tanpuraPlayBtn');
+    if (playButton) playButton.disabled = tanpuraAvailability !== 'ready';
+    const downloadButton = document.getElementById('tanpuraDownloadToggle');
+    if (downloadButton) downloadButton.hidden = tanpuraAvailability !== 'missing';
+    if (downloadButton) downloadButton.disabled = tanpuraDownloadInProgress;
+}
+
+let tanpuraDownloadProgress = '';
+
+async function downloadTanpuraSamples() {
+    if (tanpuraDownloadInProgress) return;
+    const approved = window.confirm('The 12 Tanpura MP3 samples are large and may use significant data. Download them over Wi-Fi to avoid mobile data charges. Continue?');
+    if (!approved) return;
+    tanpuraDownloadInProgress = true;
+    const button = document.getElementById('tanpuraDownloadToggle');
+    if (button) button.disabled = true;
+    try {
+        const cache = await caches.open(TANPURA_CACHE_NAME);
+        for (const [index, note] of NOTES_SHARP.entries()) {
+            tanpuraDownloadProgress = `Downloading sample ${index + 1} of ${NOTES_SHARP.length}… Keep this page open.`;
+            const status = document.getElementById('tanpuraSampleStatus');
+            if (status) status.textContent = tanpuraDownloadProgress;
+            const response = await fetch(getTanpuraRemoteUrl(note), { mode: 'no-cors', cache: 'no-store' });
+            const request = new Request(new URL(getTanpuraTrackPath(note), document.baseURI));
+            await cache.put(request, response);
+        }
+        tanpuraAvailability = 'ready';
+    } catch (error) {
+        console.error('Tanpura samples could not be downloaded:', error);
+        tanpuraAvailability = 'missing';
+        const status = document.getElementById('tanpuraSampleStatus');
+        if (status) status.textContent = 'Download could not finish. Check your connection and try again over Wi-Fi.';
+    } finally {
+        tanpuraDownloadInProgress = false;
+        tanpuraDownloadProgress = '';
+        renderTanpuraAvailability();
+    }
+}
+
+function setTanpuraNote(note) {
+    if (!NOTES_SHARP.includes(note)) return;
+    tanpuraNote = note;
+    if (tanpuraAudio) tuneTanpuraAudio(tanpuraAudio);
+    document.querySelectorAll('.tanpura-note').forEach(button => {
+        const selected = button.dataset.note === note;
+        button.classList.toggle('selected', selected);
+        button.setAttribute('aria-pressed', String(selected));
+    });
+    saveSamplerSettings();
+}
+
+function tuneTanpuraAudio(audio) {
+    const source = getTanpuraTrackPath(tanpuraNote);
+    const wasPlaying = !audio.paused;
+    if (!audio.src.endsWith(source)) {
+        audio.src = source;
+        audio.load();
+        if (wasPlaying) audio.play().catch(error => console.error('Tanpura audio could not be played:', error));
+    }
+}
+
+function setTanpuraVolume(value) {
+    tanpuraVolume = Math.max(0, Math.min(100, Number(value) || 0));
+    if (tanpuraAudio) tanpuraAudio.volume = tanpuraVolume / 100;
+    const label = document.getElementById('tanpuraVolumeLabel');
+    if (label) label.textContent = `${tanpuraVolume}%`;
+    saveSamplerSettings();
+}
+
+async function toggleTanpura() {
+    const audio = getTanpuraAudio();
+    if (!audio.paused) {
+        stopTanpura();
+        return;
+    }
+    if (drumMachinePlaying) stopDrumMachine();
+    if (tablaPlaying) stopTablaMachine();
+    tuneTanpuraAudio(audio);
+    audio.volume = tanpuraVolume / 100;
+    const button = document.getElementById('tanpuraPlayBtn');
+    try {
+        await audio.play();
+        if (button) button.textContent = '⏹ Stop Tanpura';
+    } catch (error) {
+        console.error('Tanpura audio could not be played:', error);
+        if (button) button.textContent = '⚠ Tanpura unavailable';
+    }
+}
+
+function stopTanpura() {
+    if (tanpuraAudio) tanpuraAudio.pause();
+    const button = document.getElementById('tanpuraPlayBtn');
+    if (button) button.textContent = '▶ Play Tanpura';
 }
 
 function collapseDrumMachinePanel() {
@@ -1235,6 +1449,8 @@ function loadSamplerSettings() {
     if (Number.isFinite(Number(saved.tablaBpm))) tablaBpm = Number(saved.tablaBpm);
     if (typeof saved.drumSamplerExpanded === 'boolean') drumSamplerExpanded = saved.drumSamplerExpanded;
     if (typeof saved.tablaSamplerExpanded === 'boolean') tablaSamplerExpanded = saved.tablaSamplerExpanded;
+    if (NOTES_SHARP.includes(saved.tanpuraNote)) tanpuraNote = saved.tanpuraNote;
+    if (Number.isFinite(Number(saved.tanpuraVolume))) tanpuraVolume = Math.max(0, Math.min(100, Number(saved.tanpuraVolume)));
 }
 
 function saveSamplerSettings() {
@@ -1245,7 +1461,9 @@ function saveSamplerSettings() {
         tablaTaal,
         tablaBpm,
         drumSamplerExpanded,
-        tablaSamplerExpanded
+        tablaSamplerExpanded,
+        tanpuraNote,
+        tanpuraVolume
     });
 }
 
@@ -1615,6 +1833,7 @@ Object.assign(window, {
     toggleDrumMachinePanel, selectDrumBeat, setDrumBpm, toggleDrumMachine,
     toggleTablaMachinePanel, toggleTablaMachine, setTablaBpm, setTablaNote,
     setTablaTaal, installApp, showInstallHelp, closeInstallHelp,
+    showTools, toggleTanpura, setTanpuraNote, setTanpuraVolume, downloadTanpuraSamples,
     toggleMetronome, setMetronomeBpm, setMetronomeAccent, toggleFullscreen,
     togglePerformanceControls, toggleRhythmSamplerPanel, setScreenAwake
 });
