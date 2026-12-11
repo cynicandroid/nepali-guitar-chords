@@ -2,8 +2,9 @@
 
 **Capo:**   
 **Singer:** Nitin Mukesh<br>
+**Language:** Hindi<br>
 **Key:** E<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DMU UDU  
 
 ---

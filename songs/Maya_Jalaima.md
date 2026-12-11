@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Sabin Rai<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** D D UUD DUDU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Mika Singh<br>
+**Language:** Hindi<br>
 **Key:** A<br>
-**Genre:** Party, Hindi  
+**Genre:** Party
 **Strumming:** DU DDU  
 
 ---

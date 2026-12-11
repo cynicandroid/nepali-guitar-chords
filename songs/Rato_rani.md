@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Danny Denzongpa<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party 4S  
+**Genre:** Party 4S
 **Strumming:** D UMUDU  
 
 ---

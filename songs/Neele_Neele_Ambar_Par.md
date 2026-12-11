@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** Nitin Bali<br>
+**Language:** Hindi<br>
 **Key:** Dm<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DDU UDU  
 
 ---

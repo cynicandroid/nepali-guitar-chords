@@ -2,8 +2,9 @@
 
 **Capo:** 4th Fret  
 **Singer:** Sugam Pokhrel<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** D UMDU  
 
 ---

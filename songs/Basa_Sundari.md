@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Bro Sis Band<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire , 5S  
+**Genre:** Campfire , 5S
 **Strumming:** D D UUD DUDU  
 
 ---

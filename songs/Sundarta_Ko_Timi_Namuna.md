@@ -2,8 +2,9 @@
 
 **Capo:** None , Key : C  
 **Singer:** Sabin Rai<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D DUDU D DUDU  
 
 ---

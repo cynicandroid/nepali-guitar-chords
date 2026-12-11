@@ -2,8 +2,9 @@
 
 **Capo:** , 44, (20L,50M,20H)  
 **Singer:** Krishna Bikram Thapa<br>
+**Language:** Nepali<br>
 **Key:** Am<br>
-**Genre:** Party , 5S, OldSchool  
+**Genre:** Party , 5S, OldSchool
 **Strumming:** DUMUDU  
 
 ---

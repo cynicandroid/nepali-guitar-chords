@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Sukmit Gurung<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party, Campfire 5S  
+**Genre:** Party, Campfire 5S
 **Strumming:** DUMU UDU  
 
 ---

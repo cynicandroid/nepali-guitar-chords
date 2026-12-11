@@ -2,8 +2,9 @@
 
 **Capo:** 1st Fret  
 **Singer:** Swoopna Suman<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DDUMUDU  
 
 ---

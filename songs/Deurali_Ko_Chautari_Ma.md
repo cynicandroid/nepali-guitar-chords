@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Sanjeep Pradhan<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D UDDUD  
 
 ---

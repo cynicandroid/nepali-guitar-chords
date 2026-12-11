@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Danny Denzongpa<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DuDuUDU  
 
 ---

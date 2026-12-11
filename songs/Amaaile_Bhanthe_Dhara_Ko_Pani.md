@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Udit Narayan<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** DUMDU  
 
 ---

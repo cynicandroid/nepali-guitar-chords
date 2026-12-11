@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Narayan Gopal<br>
+**Language:** Nepali<br>
 **Key:** F<br>
-**Genre:** Campfire, 5S  
+**Genre:** Campfire, 5S
 **Strumming:** DUMD D DUDU  
 
 ---

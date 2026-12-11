@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kishore Kumar<br>
+**Language:** Hindi<br>
 **Key:** F<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** Down strum slow  
 
 ---

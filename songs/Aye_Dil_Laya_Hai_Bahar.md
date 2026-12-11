@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Hariharan<br>
+**Language:** Hindi<br>
 **Key:** G<br>
-**Genre:** Campfire, Hindi  
+**Genre:** Campfire
 **Strumming:** Du Du (slur) [Reggee]  
 
 ---

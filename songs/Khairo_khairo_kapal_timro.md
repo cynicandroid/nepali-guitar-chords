@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Adrian Pradhan<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Party, 3S  
+**Genre:** Party, 3S
 **Strumming:** DUMDU  
 
 ---

@@ -2,6 +2,7 @@
 
 **Capo:** 6th Fret  
 **Singer:** Anuprastha<br>
+**Language:** Nepali<br>
 **Key:** G<br>
 **Genre:** Party, OldSchool
 **Strumming:** DUM DU

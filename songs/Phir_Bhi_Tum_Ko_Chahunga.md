@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Arijit Singh<br>
+**Language:** Hindi<br>
 **Key:** F<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** N/A  
 
 ---

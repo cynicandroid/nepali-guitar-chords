@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Mahesh Kafle<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Campfire Party  
+**Genre:** Campfire Party
 **Strumming:** DUMDU  
 
 ---

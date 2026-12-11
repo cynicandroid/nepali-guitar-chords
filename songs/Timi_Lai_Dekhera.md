@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Raju Lama<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D UMUDU  
 
 ---

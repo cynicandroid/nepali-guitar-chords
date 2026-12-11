@@ -2,8 +2,9 @@
 
 **Capo:** 3rd Fret  
 **Singer:** Udit Narayan<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DUM DU DUM  
 
 ---

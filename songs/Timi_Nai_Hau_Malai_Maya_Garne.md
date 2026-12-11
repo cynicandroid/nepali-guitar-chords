@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Sabin Rai<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** N/A  
 
 ---
@@ -11,7 +12,7 @@
 ```text
 Tab 1
 Capo : None
-Genre: Party 
+Genre: Party
 Strumming : D dudu
 
 G      D    Em7  C

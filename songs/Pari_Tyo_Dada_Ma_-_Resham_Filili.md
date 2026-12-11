@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kali Prasad Rijal<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** DDU UDU  
 
 ---

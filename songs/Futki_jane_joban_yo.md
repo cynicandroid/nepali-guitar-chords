@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** Sajjan Raj Vaidya<br>
+**Language:** Nepali<br>
 **Key:** E<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** D UMUDU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:**   
 **Singer:** Deepak Kharel<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D D UUD DDU  
 
 ---

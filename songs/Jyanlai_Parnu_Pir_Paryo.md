@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** <br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party, OldSchool, 4S  
+**Genre:** Party, OldSchool, 4S
 **Strumming:** DUMDU  
 
 ---

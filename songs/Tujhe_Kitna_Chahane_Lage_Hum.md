@@ -2,8 +2,9 @@
 
 **Capo:** 4th Fret  
 **Singer:** Arijit Singh<br>
+**Language:** Hindi<br>
 **Key:** D<br>
-**Genre:** Campfire , Hindi  
+**Genre:** Campfire
 **Strumming:** D D UUDD  
 
 ---

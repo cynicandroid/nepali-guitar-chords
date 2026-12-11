@@ -2,8 +2,9 @@
 
 **Capo:** none Key : G  
 **Singer:** Robin N' Looza<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire , 5S  
+**Genre:** Campfire , 5S
 **Strumming:** D D UUD DUDU  
 
 ---

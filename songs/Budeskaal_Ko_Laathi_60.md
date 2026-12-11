@@ -2,8 +2,9 @@
 
 **Capo:** 4th Fret  
 **Singer:** Mt. 8848<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** D D UUD DDU  
 
 ---

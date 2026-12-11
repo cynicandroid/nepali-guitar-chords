@@ -2,8 +2,9 @@
 
 **Capo:** 2nd  
 **Singer:** Swapnil Sharma<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party, campfire , 4S  
+**Genre:** Party, campfire , 4S
 **Strumming:** D UUD UUD DUDU  
 
 ---

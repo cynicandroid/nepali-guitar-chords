@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Shaan<br>
+**Language:** Hindi<br>
 **Key:** Dm<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** D UDUD D DUDU  
 
 ---

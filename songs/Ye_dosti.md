@@ -2,8 +2,9 @@
 
 **Capo:**   
 **Singer:** Kishore Kumar<br>
+**Language:** Hindi<br>
 **Key:** A<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** D DU UDU  
 
 ---

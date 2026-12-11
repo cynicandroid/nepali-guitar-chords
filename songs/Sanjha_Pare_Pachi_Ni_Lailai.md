@@ -2,8 +2,9 @@
 
 **Capo:** 3rd Fret, Key : C  
 **Singer:** Anmol Gurung<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Campfire, 5S  
+**Genre:** Campfire, 5S
 **Strumming:** D–U-D-U — U-D-U  
 
 ---

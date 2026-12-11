@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kandara<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Campfire 4S  
+**Genre:** Campfire 4S
 **Strumming:** DUMU UMU  
 
 ---

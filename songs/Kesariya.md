@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Arijit Singh<br>
+**Language:** Hindi<br>
 **Key:** C<br>
-**Genre:** Party, Hindi  
+**Genre:** Party
 **Strumming:** D D UUD DDU  
 
 ---

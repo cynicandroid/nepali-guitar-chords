@@ -2,8 +2,9 @@
 
 **Capo:** 4th Fret  
 **Singer:** Dinesh Dhakal<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Camfire  
+**Genre:** Camfire
 **Strumming:** D DU UDU  
 
 ---

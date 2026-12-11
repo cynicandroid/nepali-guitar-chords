@@ -2,8 +2,9 @@
 
 **Capo:** 2nd fret  
 **Singer:** Udit Narayan<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Party, campfire  
+**Genre:** Party, campfire
 **Strumming:** D DU UDU / DM UUM  
 
 ---

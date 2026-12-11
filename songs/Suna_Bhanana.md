@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Udit Narayan<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Campfire, 5S  
+**Genre:** Campfire, 5S
 **Strumming:** D DDU  
 
 ---

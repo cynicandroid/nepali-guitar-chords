@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** 1974 AD<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** D DU UDU / DD UUD DUDU (if fast) Barre  
 
 ---

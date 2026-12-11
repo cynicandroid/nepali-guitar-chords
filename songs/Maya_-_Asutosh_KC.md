@@ -2,8 +2,9 @@
 
 **Capo:**   
 **Singer:** Ashutosh KC<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DUDD UDUDUDU  
 
 ---

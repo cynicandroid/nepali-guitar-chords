@@ -2,8 +2,9 @@
 
 **Capo:** 6th Fret  
 **Singer:** Pravesh Mallick<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:**   
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** 7th Fret  
 **Singer:** Yogeshwor Amatya<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D D UUD DUDU  
 
 ---

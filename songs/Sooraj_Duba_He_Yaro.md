@@ -2,8 +2,9 @@
 
 **Capo:** None
 **Singer:** Arijit Singh<br>
+**Language:** Hindi<br>
 **Key:** D<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DUD DUD DDU  
 
 ---

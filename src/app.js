@@ -6,8 +6,9 @@ import { getAudioContext } from './audio/audio-context.js';
 import { createDrumVoicePlayer } from './audio/drum-machine.js';
 import { createTablaSamplePlayer } from './audio/tabla-machine.js';
 import { createStrummingPlayer } from './audio/strumming-player.js';
-import { renderDirectory, renderFavorites } from './views/directory.js';
+import { renderDirectory, renderFavorites, updateActiveDirectoryLetter } from './views/directory.js';
 import { renderCircleOfFifthsModal, renderHelpView } from './views/help.js';
+import { renderConfig } from './views/config.js';
 import { createFavoritesStore } from './state/favorites.js';
 import { createSongHistoryStore } from './state/history.js';
 
@@ -17,17 +18,29 @@ const favoritesStore = createFavoritesStore(FAVORITES_STORAGE_KEY);
 const favoriteSongs = favoritesStore.indices;
 const songHistory = createSongHistoryStore('nepali-guitar-chords-song-history');
 const SAMPLER_SETTINGS_STORAGE_KEY = 'nepali-guitar-chords-sampler-settings';
+const APP_SETTINGS_STORAGE_KEY = 'nepali-guitar-chords-app-settings';
+const DEFAULT_APP_SETTINGS = { theme: 'light', defaultTextSize: 13, scrollDelaySeconds: 10, defaultScrollSpeed: 1, showControls: true, showRhythmSamplers: false };
+const appSettings = { ...DEFAULT_APP_SETTINGS, ...readJson(APP_SETTINGS_STORAGE_KEY, {}) };
+appSettings.theme = appSettings.theme === 'dark' ? 'dark' : 'light';
+appSettings.defaultTextSize = Math.max(10, Math.min(24, Number(appSettings.defaultTextSize) || 13));
+appSettings.scrollDelaySeconds = Math.max(5, Math.min(60, Number(appSettings.scrollDelaySeconds) || 10));
+appSettings.showControls = appSettings.showControls !== false;
+appSettings.showRhythmSamplers = appSettings.showRhythmSamplers !== false;
 let currentSongIndex = -1;
 let returnLetter = null;
 let helpReturnSongIndex = null;
 let transposeOffset = 0;
-let currentFontSize = 13; // px; matches the Markdown code-block baseline
+let currentFontSize = appSettings.defaultTextSize;
 let autoScrolling = false;
 const SCROLL_SPEEDS = [0.1, 0.25, 0.5, 0.75, 1, 2];
-const SCROLL_SPEED_SCALE = 0.25;
-let scrollSpeed = 1;
+appSettings.defaultScrollSpeed = SCROLL_SPEEDS.includes(Number(appSettings.defaultScrollSpeed)) ? Number(appSettings.defaultScrollSpeed) : 1;
+const SCROLL_SPEED_SCALE = 0.125;
+let scrollSpeed = appSettings.defaultScrollSpeed;
 let scrollPaused = false;
 let scrollInterval = null;
+let scrollStartTimeout = null;
+let scrollWasAtTop = true;
+let scrollHighlightLookahead = false;
 let scrollDistanceRemainder = 0;
 
 // Strumming player state
@@ -71,6 +84,9 @@ let waitingServiceWorker = null;
 let serviceWorkerRegistration = null;
 let reloadingForUpdate = false;
 let activeChordElement = null;
+let restoringAppRoute = false;
+let exitConfirmed = false;
+let activeLanguageFilter = null;
 
 const NOTES_SHARP = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B'];
 const NOTES_FLAT = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B'];
@@ -89,7 +105,23 @@ function cacheDom() {
 
 function bindEvents() {
     dom.searchInput.addEventListener('input', handleSearch);
+    document.getElementById('languageFilters').addEventListener('click', event => {
+        const button = event.target.closest('[data-language]');
+        if (!button) return;
+        const language = button.dataset.language;
+        activeLanguageFilter = activeLanguageFilter === language ? null : language;
+        updateLanguageFilterButtons();
+        applySearchFilters();
+        dom.searchInput.focus();
+    });
     dom.contentContainer.addEventListener('click', event => {
+        const letterLink = event.target.closest('.alphabet-btn');
+        if (letterLink) {
+            event.preventDefault();
+            const target = dom.contentContainer.querySelector(decodeURIComponent(letterLink.hash));
+            target?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            return;
+        }
         const chord = event.target.closest('.chord[data-chord]');
         if (chord) showChordDiagram(chord.dataset.chord, chord);
     });
@@ -100,11 +132,25 @@ function bindEvents() {
             showChordDiagram(chord.dataset.chord, chord);
         }
     });
+    const checkScrollTop = () => {
+        handleAutoScrollTopChange();
+        updateActiveDirectoryLetter(dom.contentContainer);
+    };
+    window.addEventListener('scroll', checkScrollTop, { passive: true });
+    dom.contentContainer.addEventListener('scroll', checkScrollTop, { passive: true });
+    window.addEventListener('popstate', handleAppPopState);
 }
 
 async function init() {
     cacheDom();
     bindEvents();
+    document.body.setAttribute('data-theme', appSettings.theme);
+    updateScrollSpeedLabel();
+    const initialRoute = history.state?.appRoute || { view: 'home' };
+    if (!history.state?.appRoute) history.replaceState({ appRoute: initialRoute, appDepth: 0 }, '', location.href);
+    if ((history.state?.appDepth || 0) === 0 && !history.state?.appExitGuard) {
+        history.pushState({ ...history.state, appExitGuard: true }, '', location.href);
+    }
     registerServiceWorker();
     setupInstallPrompt();
 
@@ -116,7 +162,7 @@ async function init() {
         loadFavoriteSongs();
         songHistory.load();
         renderSongList(songs);
-        showHome();
+        restoreAppRoute(initialRoute, history.state);
     } catch (e) {
         console.error("Failed to load songs.json", e);
         dom.contentContainer.innerHTML = `
@@ -126,6 +172,90 @@ async function init() {
             </div>
         `;
     }
+}
+
+function pushAppRoute(route) {
+    if (restoringAppRoute) return;
+    const state = history.state || {};
+    if (JSON.stringify(state.appRoute) === JSON.stringify(route)) return;
+    history.replaceState({
+        ...state,
+        appScroll: {
+            windowX: window.scrollX,
+            windowY: window.scrollY,
+            contentTop: dom.contentContainer?.scrollTop || 0,
+            sidebarTop: dom.songList?.scrollTop || 0
+        }
+    }, '', location.href);
+    history.pushState({ appRoute: route, appDepth: (state.appDepth || 0) + 1 }, '', location.href);
+}
+
+function restoreAppRoute(route, entryState = history.state) {
+    restoringAppRoute = true;
+    try {
+        if (route.view === 'song' && Number.isInteger(route.index) && songs[route.index]) {
+            selectSong(route.index, route.sourceLetter || null);
+        } else if (route.view === 'favorites') {
+            showFavorites();
+        } else if (route.view === 'help') {
+            showHelp(route.circleKey || null, route.returnSongIndex ?? null);
+        } else if (route.view === 'config') {
+            showConfig();
+        } else {
+            showHome();
+        }
+    } finally {
+        restoringAppRoute = false;
+    }
+    const savedScroll = entryState?.appScroll;
+    if (savedScroll) requestAnimationFrame(() => {
+        window.scrollTo(savedScroll.windowX || 0, savedScroll.windowY || 0);
+        if (dom.contentContainer) dom.contentContainer.scrollTop = savedScroll.contentTop || 0;
+        if (dom.songList) dom.songList.scrollTop = savedScroll.sidebarTop || 0;
+    });
+}
+
+function goToPreviousAppRoute(fallback) {
+    if ((history.state?.appDepth || 0) > 0) history.back();
+    else fallback();
+}
+
+function handleAppPopState(event) {
+    if (exitConfirmed) {
+        exitConfirmed = false;
+        history.back();
+        return;
+    }
+    const state = event.state;
+    const route = state?.appRoute || { view: 'home' };
+    if ((state?.appDepth || 0) === 0 && !state?.appExitGuard) {
+        restoreAppRoute(route, state);
+        history.pushState({ ...state, appRoute: route, appDepth: 0, appExitGuard: true }, '', location.href);
+        showExitAppPrompt();
+        return;
+    }
+    restoreAppRoute(route, state);
+}
+
+function showExitAppPrompt() {
+    const prompt = document.getElementById('exitAppPrompt');
+    if (!prompt) return;
+    prompt.hidden = false;
+    document.body.classList.add('exit-app-prompt-open');
+    prompt.querySelector('[data-exit-cancel]')?.focus();
+}
+
+function dismissExitAppPrompt() {
+    const prompt = document.getElementById('exitAppPrompt');
+    if (!prompt) return;
+    prompt.hidden = true;
+    document.body.classList.remove('exit-app-prompt-open');
+}
+
+function confirmExitApp() {
+    dismissExitAppPrompt();
+    exitConfirmed = true;
+    history.back();
 }
 
 function registerServiceWorker() {
@@ -288,29 +418,42 @@ function renderSongList(list) {
 }
 
 function handleSearch(e) {
-    const term = e.target.value.toLowerCase();
-    const filtered = songs.filter(s => 
-        s.title.toLowerCase().includes(term) || 
-        (s.genre && s.genre.toLowerCase().includes(term)) ||
-        (s.capo && s.capo.toLowerCase().includes(term)) ||
-        (s.singer && s.singer.toLowerCase().includes(term))
-    );
+    applySearchFilters(e.target.value);
+}
+
+function applySearchFilters(searchTerm = dom.searchInput.value) {
+    const term = searchTerm.trim().toLowerCase();
+    const filtered = songs.filter(song => {
+        const matchesLanguage = !activeLanguageFilter || (song.language || 'Nepali') === activeLanguageFilter;
+        const matchesText = !term || [song.title, song.genre, song.capo, song.singer]
+            .some(value => String(value || '').toLowerCase().includes(term));
+        return matchesLanguage && matchesText;
+    });
     renderSongList(filtered);
     if (currentSongIndex === -1) {
         renderSearchDirectory(filtered, term);
     }
 }
 
+function updateLanguageFilterButtons() {
+    document.querySelectorAll('#languageFilters [data-language]').forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.language === activeLanguageFilter));
+        button.classList.toggle('selected', button.dataset.language === activeLanguageFilter);
+    });
+}
+
 function renderSearchDirectory(list, term = '') {
     const container = dom.contentContainer;
     if (!container) return;
-    if (!term) {
+    if (!term && !activeLanguageFilter) {
         showHome();
         return;
     }
 
-    container.innerHTML = renderDirectory({ songs, listedSongs: list, escapeHtml, title: 'Search Results', description: `${list.length} song${list.length === 1 ? '' : 's'} found.`, searchable: true });
+    const languageDescription = activeLanguageFilter ? `${activeLanguageFilter} · ` : '';
+    container.innerHTML = renderDirectory({ songs, listedSongs: list, escapeHtml, title: 'Search Results', description: `${languageDescription}${list.length} song${list.length === 1 ? '' : 's'} found.`, searchable: true });
     container.scrollTop = 0;
+    updateActiveDirectoryLetter(container);
 }
 
 function escapeHtml(value) {
@@ -320,6 +463,7 @@ function escapeHtml(value) {
 }
 
 function showHome() {
+    pushAppRoute({ view: 'home' });
     helpReturnSongIndex = null;
     currentSongIndex = -1;
     stopStrummingPlayer();
@@ -328,6 +472,8 @@ function showHome() {
     document.getElementById('viewerHeader').style.display = 'none';
     document.getElementById('backToListBtn').hidden = true;
     dom.searchInput.value = '';
+    activeLanguageFilter = null;
+    updateLanguageFilterButtons();
     renderSongList(songs);
     
     document.querySelectorAll('.song-item').forEach(item => item.classList.remove('active'));
@@ -337,9 +483,58 @@ function showHome() {
 
     document.getElementById('contentContainer').innerHTML = renderDirectory({ songs, escapeHtml, title: 'Nepali Guitar Chords Collection', description: 'Welcome to the digital songbook containing chords and lyrics for over 200+ popular Nepali, and some Hindi, and English songs. Click any song below or search in the sidebar to view chords, transpose keys, and auto-scroll.' });
     document.getElementById('contentContainer').scrollTop = 0;
+    updateActiveDirectoryLetter(dom.contentContainer);
+}
+
+function showConfig() {
+    pushAppRoute({ view: 'config' });
+    stopStrummingPlayer();
+    stopDrumMachine();
+    stopTablaMachine();
+    if (autoScrolling) toggleAutoScroll();
+    stopMetronome();
+    releaseWakeLock();
+    document.getElementById('viewerHeader').style.display = 'none';
+    document.getElementById('backToListBtn').hidden = true;
+    dom.contentContainer.innerHTML = renderConfig(appSettings);
+    dom.contentContainer.scrollTop = 0;
+}
+
+function updateAppSetting(name, value) {
+    if (!(name in DEFAULT_APP_SETTINGS)) return;
+    if (name === 'defaultTextSize') value = Math.max(10, Math.min(24, Number(value) || 13));
+    if (name === 'scrollDelaySeconds') value = Math.max(5, Math.min(60, Number(value) || 5));
+    if (name === 'defaultScrollSpeed') value = SCROLL_SPEEDS.includes(Number(value)) ? Number(value) : 1;
+    appSettings[name] = value;
+    writeJson(APP_SETTINGS_STORAGE_KEY, appSettings);
+    if (name === 'theme') document.body.setAttribute('data-theme', value);
+    if (name === 'defaultTextSize') {
+        currentFontSize = value;
+        const pre = document.getElementById('songPre');
+        if (pre) pre.style.fontSize = `${currentFontSize}px`;
+    }
+    if (name === 'scrollDelaySeconds' && scrollStartTimeout !== null) scheduleAutoScrollStart();
+    if (name === 'scrollDelaySeconds') {
+        const slider = dom.contentContainer.querySelector('input[type="range"][aria-label="Scroll start delay in seconds"]');
+        const output = dom.contentContainer.querySelector('.scroll-delay-control output');
+        if (slider) slider.value = value;
+        if (output) output.value = `${value}s`;
+    }
+    if (name === 'defaultScrollSpeed') {
+        scrollSpeed = value;
+        updateScrollSpeedLabel();
+    }
+    if (name === 'showControls' || name === 'showRhythmSamplers') {
+        dom.contentContainer.innerHTML = renderConfig(appSettings);
+    }
+}
+
+function adjustScrollDelay(delta) {
+    updateAppSetting('scrollDelaySeconds', appSettings.scrollDelaySeconds + delta);
 }
 
 function showHelp(circleKey = null, returnSongIndex = null) {
+    pushAppRoute({ view: 'help', circleKey, returnSongIndex });
     helpReturnSongIndex = returnSongIndex;
     currentSongIndex = -1;
     stopStrummingPlayer();
@@ -437,6 +632,10 @@ function closeChordDiagram() {
 
 function returnToSong() {
     if (helpReturnSongIndex === null) return;
+    if ((history.state?.appDepth || 0) > 0) {
+        history.back();
+        return;
+    }
     const songIndex = helpReturnSongIndex;
     helpReturnSongIndex = null;
     currentSongIndex = songIndex;
@@ -450,6 +649,7 @@ function returnToSong() {
 }
 
 function showFavorites() {
+    pushAppRoute({ view: 'favorites' });
     helpReturnSongIndex = null;
     currentSongIndex = -1;
     stopStrummingPlayer();
@@ -495,6 +695,7 @@ function updateFavoriteButton() {
 }
 
 function selectSong(index, sourceLetter = null) {
+    pushAppRoute({ view: 'song', index, sourceLetter });
     currentSongIndex = index;
     songHistory.record(songs[index]);
     requestWakeLock();
@@ -524,10 +725,12 @@ function selectSong(index, sourceLetter = null) {
 
 function goBackToSongList() {
     const letter = returnLetter;
-    showHome();
-    if (!letter) return;
-    const section = document.getElementById(`letter-${letter}`);
-    if (section) section.scrollIntoView({ block: 'start' });
+    goToPreviousAppRoute(() => {
+        showHome();
+        if (!letter) return;
+        const section = document.getElementById(`letter-${letter}`);
+        if (section) section.scrollIntoView({ block: 'start' });
+    });
 }
 
 function renderCurrentSong() {
@@ -554,7 +757,15 @@ function renderCurrentSong() {
     }
 
     let htmlContent = '';
+    let scrollGroup = 0;
+    let linesInScrollGroup = 0;
     song.lines.forEach(lineObj => {
+        if (!lineObj.text.trim()) {
+            htmlContent += '<span class="song-line song-line-break" aria-hidden="true"> </span>\n';
+            scrollGroup++;
+            linesInScrollGroup = 0;
+            return;
+        }
         let text = lineObj.text;
         text = text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
         
@@ -565,13 +776,15 @@ function renderCurrentSong() {
                 return `<span class="chord" data-chord="${safeChord}" role="button" tabindex="0" aria-label="Show ${safeChord} chord diagram">${safeChord}</span>`;
             });
         }
-        htmlContent += text + '\n';
+        if (linesInScrollGroup === 4) { scrollGroup++; linesInScrollGroup = 0; }
+        htmlContent += `<span class="song-line" data-scroll-group="${scrollGroup}">${text}</span>\n`;
+        linesInScrollGroup++;
     });
 
     selectedDrumBeat = DRUM_BEATS[selectedDrumBeat] ? selectedDrumBeat : 'pop-44';
     drumBpm = Number.isFinite(drumBpm) ? drumBpm : 100;
     document.getElementById('contentContainer').innerHTML = `
-        <section class="performance-panel" aria-label="Performance controls">
+        <section class="performance-panel" aria-label="Performance controls"${appSettings.showControls ? '' : ' hidden'}>
             <div class="performance-heading" onclick="togglePerformanceControls()" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); togglePerformanceControls(); }" role="button" tabindex="0">
                 <h5>🎵 Controls</h5>
                 <div class="performance-heading-actions"><button class="drum-machine-toggle" id="performanceControlsToggle" onclick="event.stopPropagation(); togglePerformanceControls()" aria-label="Expand controls" aria-expanded="false" aria-controls="performanceControlsBody">+</button></div>
@@ -585,7 +798,7 @@ function renderCurrentSong() {
                 <button class="btn btn-primary" id="metronomePlayBtn" onclick="toggleMetronome()">▶ Start metronome</button>
             </div>
         </section>
-        <section class="drum-machine-panel rhythm-sampler-panel" aria-label="Rhythm samplers">
+        <section class="drum-machine-panel rhythm-sampler-panel" aria-label="Rhythm samplers"${appSettings.showRhythmSamplers ? '' : ' hidden'}>
             <div class="drum-machine-heading" onclick="toggleRhythmSamplerPanel()" onkeydown="if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); toggleRhythmSamplerPanel(); }" role="button" tabindex="0">
                 <h5>🥁 Rhythm Samplers</h5>
                 <button class="drum-machine-toggle" id="rhythmSamplerToggle" onclick="event.stopPropagation(); toggleRhythmSamplerPanel()" aria-label="${rhythmSamplerExpanded ? 'Collapse' : 'Expand'} rhythm samplers" aria-expanded="${rhythmSamplerExpanded}" aria-controls="rhythmSamplerBody">${rhythmSamplerExpanded ? '−' : '+'}</button>
@@ -1232,33 +1445,74 @@ function adjustFontSize(delta) {
     if (pre) pre.style.fontSize = `${currentFontSize}px`;
 }
 
-function toggleTheme() {
-    const body = document.body;
-    const currentTheme = body.getAttribute('data-theme');
-    body.setAttribute('data-theme', currentTheme === 'dark' ? 'light' : 'dark');
-}
-
 function toggleAutoScroll() {
     autoScrolling = !autoScrolling;
     const controls = document.getElementById('scrollControls');
     const btn = document.getElementById('scrollBtn');
     if (autoScrolling) {
+        scrollSpeed = appSettings.defaultScrollSpeed;
+        scrollHighlightLookahead = false;
+        updateScrollSpeedLabel();
         scrollPaused = false;
         controls.classList.add('active');
+        document.getElementById('scrollStatus').hidden = false;
         if (btn) btn.classList.add('btn-primary');
         updateScrollPlayPauseButton();
-        startAutoScrollInterval();
+        updateScrollEmphasis();
+        scrollWasAtTop = isAutoScrollAtTop();
+        scheduleAutoScrollStart();
     } else {
         controls.classList.remove('active');
+        document.getElementById('scrollStatus').hidden = true;
+        clearTimeout(scrollStartTimeout);
+        scrollStartTimeout = null;
         if (btn) btn.classList.remove('btn-primary');
         clearInterval(scrollInterval);
         scrollInterval = null;
+        document.querySelectorAll('.song-line.scroll-line-active').forEach(line => line.classList.remove('scroll-line-active'));
+    }
+}
+
+function isAutoScrollAtTop() {
+    const mobileWindowScroll = window.matchMedia('(max-width: 768px)').matches && !document.fullscreenElement;
+    return mobileWindowScroll ? window.scrollY <= 1 : dom.contentContainer.scrollTop <= 1;
+}
+
+function scheduleAutoScrollStart() {
+    clearTimeout(scrollStartTimeout);
+    scrollStartTimeout = null;
+    clearInterval(scrollInterval);
+    scrollInterval = null;
+    if (!autoScrolling || scrollPaused) return;
+    scrollStartTimeout = setTimeout(() => {
+        scrollStartTimeout = null;
+        startAutoScrollInterval();
+    }, appSettings.scrollDelaySeconds * 1000);
+}
+
+function handleAutoScrollTopChange() {
+    if (!autoScrolling) return;
+    const atTop = isAutoScrollAtTop();
+    if (!atTop) {
+        scrollWasAtTop = false;
+        return;
+    }
+    if (!scrollWasAtTop) {
+        scrollWasAtTop = true;
+        scrollPaused = false;
+        scrollHighlightLookahead = false;
+        scheduleAutoScrollStart();
+        updateScrollEmphasis();
+        updateScrollPlayPauseButton();
     }
 }
 
 function startAutoScrollInterval() {
     clearInterval(scrollInterval);
     if (!autoScrolling || scrollPaused) return;
+
+    scrollHighlightLookahead = true;
+    updateScrollEmphasis();
 
     const container = document.getElementById('contentContainer');
     scrollDistanceRemainder = 0;
@@ -1281,34 +1535,67 @@ function startAutoScrollInterval() {
             scrollInterval = null;
             updateScrollPlayPauseButton();
         }
+        updateScrollEmphasis();
     }, 50);
+}
+
+function updateScrollEmphasis() {
+    const pre = document.getElementById('songPre');
+    if (!pre) return;
+    const mobileWindowScroll = window.matchMedia('(max-width: 768px)').matches && !document.fullscreenElement;
+    const top = mobileWindowScroll ? 0 : document.getElementById('contentContainer').getBoundingClientRect().top;
+    const lines = [...pre.querySelectorAll('.song-line[data-scroll-group]')];
+    const groups = [...new Set(lines.map(line => line.dataset.scrollGroup))];
+    const groupStarts = groups.map(group => lines.find(line => line.dataset.scrollGroup === group));
+    const firstVisibleGroupStart = groupStarts.find(line => line.getBoundingClientRect().bottom > top + 2);
+    const visibleGroupIndex = groups.indexOf(firstVisibleGroupStart?.dataset.scrollGroup);
+    const selectedGroupIndex = scrollHighlightLookahead && visibleGroupIndex >= 0
+        ? Math.min(visibleGroupIndex + 1, groups.length - 1)
+        : visibleGroupIndex;
+    const group = groups[selectedGroupIndex];
+    lines.forEach(line => line.classList.toggle('scroll-line-active', group !== undefined && line.dataset.scrollGroup === group));
 }
 
 function toggleScrollPlayback() {
     if (!autoScrolling) return;
     scrollPaused = !scrollPaused;
     if (scrollPaused) {
+        clearTimeout(scrollStartTimeout);
+        scrollStartTimeout = null;
         clearInterval(scrollInterval);
         scrollInterval = null;
     } else {
-        startAutoScrollInterval();
+        scheduleAutoScrollStart();
     }
     updateScrollPlayPauseButton();
 }
 
 function updateScrollPlayPauseButton() {
     const btn = document.getElementById('scrollPlayPauseBtn');
-    if (!btn) return;
-    btn.innerText = scrollPaused ? '▶' : '⏸';
-    btn.title = scrollPaused ? 'Resume auto scroll' : 'Pause auto scroll';
+    if (btn) {
+        btn.innerText = scrollPaused ? '▶' : '⏸';
+        btn.title = scrollPaused ? 'Resume auto scroll' : 'Pause auto scroll';
+    }
+    const status = document.getElementById('scrollStatus');
+    if (status) {
+        status.setAttribute('aria-label', scrollPaused ? 'Resume auto scroll' : 'Pause auto scroll');
+        status.title = scrollPaused ? 'Resume auto scroll' : 'Pause auto scroll';
+        status.setAttribute('aria-pressed', String(scrollPaused));
+        status.classList.toggle('paused', scrollPaused);
+    }
 }
 
 function changeScrollSpeed(delta) {
     const currentIndex = SCROLL_SPEEDS.indexOf(scrollSpeed);
     const nextIndex = Math.max(0, Math.min(SCROLL_SPEEDS.length - 1, currentIndex + delta));
     scrollSpeed = SCROLL_SPEEDS[nextIndex];
-    document.getElementById('scrollSpeedLabel').innerText = `Speed: ${formatScrollSpeed(scrollSpeed)}x`;
+    updateScrollSpeedLabel();
     if (autoScrolling && !scrollPaused) startAutoScrollInterval();
+}
+
+function updateScrollSpeedLabel() {
+    const label = document.getElementById('scrollSpeedLabel');
+    if (label) label.innerText = `Speed: ${formatScrollSpeed(scrollSpeed)}x`;
 }
 
 function formatScrollSpeed(speed) {
@@ -1319,7 +1606,8 @@ function formatScrollSpeed(speed) {
 // the application is progressively split into modules.
 Object.assign(window, {
     showHome, showHelp, showCircleOfFifths, closeCircleOfFifths, showChordDiagram, closeChordDiagram, showFavorites, selectSong, goBackToSongList, returnToSong,
-    toggleFavorite, transpose, adjustFontSize, toggleTheme,
+    toggleFavorite, transpose, adjustFontSize, showConfig, updateAppSetting, adjustScrollDelay,
+    dismissExitAppPrompt, confirmExitApp,
     toggleAutoScroll, toggleScrollPlayback, changeScrollSpeed,
     toggleStrummingPlayer, toggleStrummingPlayback, adjustStrumBpm,
     toggleDrumMachinePanel, selectDrumBeat, setDrumBpm, toggleDrumMachine,
@@ -1332,6 +1620,7 @@ Object.assign(window, {
 document.addEventListener('visibilitychange', handleVisibilityChange);
 document.addEventListener('keydown', event => {
     if (event.key === 'Escape') {
+        if (!document.getElementById('exitAppPrompt')?.hidden) dismissExitAppPrompt();
         closeCircleOfFifths();
         closeChordDiagram();
     }

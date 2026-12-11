@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kuma Sagar<br>
+**Language:** Nepali<br>
 **Key:** Em<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DUM D  
 
 ---

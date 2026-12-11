@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** <br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Party, 5S  
+**Genre:** Party, 5S
 **Strumming:** (DUDU)MUDU Bar, slur the roll  
 
 ---

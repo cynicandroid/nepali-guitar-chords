@@ -2,8 +2,9 @@
 
 **Capo:** None
 **Singer:** Nabin K Bhattarai<br>
+**Language:** Nepali<br>
 **Key:** E<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DUMUD D DUDU / DM DUM  
 
 ---

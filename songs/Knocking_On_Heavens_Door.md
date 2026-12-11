@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Eric Clapton<br>
+**Language:** English<br>
 **Key:** G<br>
-**Genre:** Campfire Party, English  
+**Genre:** Campfire Party
 **Strumming:** d-d-D-du (G, D)  
 
 ---

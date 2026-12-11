@@ -2,8 +2,9 @@
 
 **Capo:** 6th Fret  
 **Singer:** Kumar Sanu<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DUMDU DUMDU  
 
 ---

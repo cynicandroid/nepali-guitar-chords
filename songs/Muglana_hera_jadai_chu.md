@@ -2,8 +2,9 @@
 
 **Capo:**   
 **Singer:** Sanjeev Singh<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** D UM UDU  
 
 ---

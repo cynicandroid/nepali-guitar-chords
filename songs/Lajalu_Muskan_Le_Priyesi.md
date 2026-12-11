@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kalind Band<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** campfire  
+**Genre:** campfire
 **Strumming:** DD UUD DUDU  
 
 ---

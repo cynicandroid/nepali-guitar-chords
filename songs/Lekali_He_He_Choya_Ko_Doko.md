@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Ram Thapa<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DUMDU  
 
 ---

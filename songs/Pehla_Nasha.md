@@ -2,8 +2,9 @@
 
 **Capo:** none, Key : F  
 **Singer:** Udit Narayan<br>
+**Language:** Hindi<br>
 **Key:** F<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DD UUD DUDU  
 
 ---

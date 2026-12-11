@@ -2,8 +2,9 @@
 
 **Capo:** 5th Fret  
 **Singer:** <br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DD UUD DUDU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Sanjay Shrestha<br>
+**Language:** Nepali<br>
 **Key:** Dm<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DD UUD DDU  
 
 ---

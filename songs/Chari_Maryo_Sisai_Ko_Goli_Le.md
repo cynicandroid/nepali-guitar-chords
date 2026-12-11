@@ -2,8 +2,9 @@
 
 **Capo:** None Key : A  
 **Singer:** Nepathya<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** duDu  duDu, barre  
 
 ---

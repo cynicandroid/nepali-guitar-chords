@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** Bachu Kailash<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** Campfire, 4S  
+**Genre:** Campfire, 4S
 **Strumming:** DDUMUDU  
 
 ---

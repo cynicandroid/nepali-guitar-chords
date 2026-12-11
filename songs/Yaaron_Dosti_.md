@@ -2,8 +2,9 @@
 
 **Capo:** None, Key: F  
 **Singer:** KK<br>
+**Language:** Hindi<br>
 **Key:** A#<br>
-**Genre:** Campfire Party  
+**Genre:** Campfire Party
 **Strumming:** DDU UDU  
 
 ---

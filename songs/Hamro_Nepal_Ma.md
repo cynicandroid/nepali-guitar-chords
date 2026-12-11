@@ -2,8 +2,9 @@
 
 **Capo:** 2nd Fret  
 **Singer:** Neetesh Jung Kunwar<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** D UDU M  DU  
 
 ---

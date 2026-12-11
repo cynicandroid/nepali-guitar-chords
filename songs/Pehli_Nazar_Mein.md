@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Atif Aslam<br>
+**Language:** Hindi<br>
 **Key:** D<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** N/A  
 
 ---

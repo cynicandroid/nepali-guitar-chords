@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Mukti And Revival<br>
+**Language:** Nepali<br>
 **Key:** F<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DUCUD DDU DUCUD  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** 1st Fret  
 **Singer:** Creative Brothers<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire, 5S  
+**Genre:** Campfire, 5S
 **Strumming:** DUM DU  
 
 ---

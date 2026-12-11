@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Aruna Lama<br>
+**Language:** Nepali<br>
 **Key:** F<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DU SU DU  
 
 ---

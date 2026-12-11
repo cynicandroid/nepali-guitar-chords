@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Sanjeep Pradhan<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** D UDDUD  
 
 ---

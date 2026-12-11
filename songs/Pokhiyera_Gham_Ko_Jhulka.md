@@ -2,8 +2,9 @@
 
 **Capo:** 5th Fret  
 **Singer:** Narayan Gopal<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D DUDU  
 
 ---

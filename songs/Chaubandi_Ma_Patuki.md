@@ -2,8 +2,9 @@
 
 **Capo:** 3rd fret  
 **Singer:** Aastha Raut<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Campfire, 4S  
+**Genre:** Campfire, 4S
 **Strumming:** DDUM DU  
 
 ---

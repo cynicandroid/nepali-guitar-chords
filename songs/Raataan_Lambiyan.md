@@ -2,8 +2,9 @@
 
 **Capo:** 3rd Fret  
 **Singer:** Jubin Nautiyal<br>
+**Language:** Hindi<br>
 **Key:** C<br>
-**Genre:** Campfire Party  
+**Genre:** Campfire Party
 **Strumming:** DUM D  
 
 ---

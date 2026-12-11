@@ -2,8 +2,9 @@
 
 **Capo:** 4th fret  
 **Singer:** Bhagawati Dangal<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** Oldschool  
+**Genre:** Oldschool
 **Strumming:** DUMDU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Sajjan Raj Vaidya<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** N/A  
 
 ---

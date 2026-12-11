@@ -2,8 +2,9 @@
 
 **Capo:** 3rd Fret  
 **Singer:** Sambhu Rai<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D MUDU D  
 
 ---

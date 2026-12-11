@@ -18,22 +18,28 @@
     <script src="assets/webaudiofont/0250_SoundBlasterOld_sf2.js"></script>
     <link rel="stylesheet" href="src/styles.css">
 </head>
-<body data-theme="dark">
+<body data-theme="light">
 
     <aside>
         <div class="sidebar-header">
             <h1 onclick="showHome()">Nepali Chords <span class="app-version">v7</span></h1>
             <div class="sidebar-nav-actions">
                 <button class="home-nav-btn" onclick="showHome()" title="Go to home"><span class="nav-icon">🏠</span><span>Home</span></button>
-                <button class="home-nav-btn" onclick="showFavorites()" title="Show favorite songs"><span class="nav-icon" aria-hidden="true">☆</span><span>Favorites</span></button>
-                <button class="home-nav-btn" onclick="showHelp()" title="Open chord help"><span class="nav-icon chord-icon">🎸</span><span>Chord Help</span></button>
-                <button class="home-nav-btn install-nav-btn" id="installBtn" onclick="installApp()" title="Install for offline mode" aria-label="Install for offline mode" hidden><span class="nav-icon">⬇</span><span>Install</span></button>
+                <button class="home-nav-btn icon-only-nav" onclick="showFavorites()" title="Show favorite songs" aria-label="Favorites"><span class="nav-icon" aria-hidden="true">☆</span></button>
+                <button class="home-nav-btn icon-only-nav" onclick="showConfig()" title="Open settings" aria-label="Settings"><span class="nav-icon" aria-hidden="true">⚙</span></button>
+                <button class="home-nav-btn icon-only-nav" onclick="showHelp()" title="Open chord help" aria-label="Chord Help"><span class="nav-icon chord-icon" aria-hidden="true">🎸</span></button>
+                <button class="home-nav-btn icon-only-nav install-nav-btn" id="installBtn" onclick="installApp()" title="Install for offline mode" aria-label="Install for offline mode" hidden><span class="nav-icon" aria-hidden="true">⬇</span></button>
             </div>
         </div>
         <div class="search-box">
             <div class="search-row">
                 <input type="text" id="searchInput" class="search-input" placeholder="Search Songs. Filter by Genre or Capo fret">
                 <button class="btn back-to-list-btn" id="backToListBtn" onclick="goBackToSongList()" title="Back to song list" aria-label="Back to song list" hidden><span aria-hidden="true">←</span><span>Back</span></button>
+            </div>
+            <div class="language-filters" id="languageFilters" role="group" aria-label="Filter by language">
+                <button class="language-filter" type="button" data-language="Nepali" aria-pressed="false"><span aria-hidden="true">🇳🇵</span> Nepali</button>
+                <button class="language-filter" type="button" data-language="Hindi" aria-pressed="false"><span aria-hidden="true">🇮🇳</span> Hindi</button>
+                <button class="language-filter" type="button" data-language="English" aria-pressed="false"><span aria-hidden="true">🌐</span> English</button>
             </div>
         </div>
         <div class="song-list" id="songList">
@@ -69,7 +75,6 @@
                 <button class="btn" id="metronomeBtn" onclick="toggleMetronome()" title="Start metronome">♩ Metronome</button>
                 <span id="fullscreenBtnHomeSlot" hidden></span>
                 <button class="btn" id="fullscreenBtn" onclick="toggleFullscreen()" title="Enter full-screen song mode">⛶ Fullscreen</button>
-                <button class="btn" onclick="toggleTheme()" title="Toggle Dark/Light Mode">🌓</button>
             </div>
         </div>
 
@@ -83,6 +88,11 @@
             <button class="btn" onclick="changeScrollSpeed(1)">+</button>
             <button class="btn btn-primary" id="scrollPlayPauseBtn" onclick="toggleScrollPlayback()" title="Pause auto scroll">⏸</button>
         </div>
+        <button class="scroll-status" id="scrollStatus" type="button" onclick="toggleScrollPlayback()" aria-label="Pause auto scroll" title="Pause auto scroll" aria-pressed="false" hidden>
+            <span class="scroll-belt" aria-hidden="true"></span>
+            <span class="scroll-cog scroll-cog-left" aria-hidden="true">⚙</span>
+            <span class="scroll-cog scroll-cog-right" aria-hidden="true">⚙</span>
+        </button>
     </main>
 
     <div class="app-update-banner" id="appUpdateBanner" role="status" aria-live="polite" hidden>
@@ -108,6 +118,16 @@
 
     <div id="circleOfFifthsModal" class="circle-fifths-modal" hidden></div>
     <div id="chordDiagramModal" class="chord-diagram-modal" hidden></div>
+    <div id="exitAppPrompt" class="exit-app-prompt" role="dialog" aria-modal="true" aria-labelledby="exitAppTitle" hidden>
+        <div class="exit-app-card">
+            <h2 id="exitAppTitle">Exit app?</h2>
+            <p>Are you sure you want to exit?</p>
+            <div class="exit-app-actions">
+                <button class="btn" type="button" data-exit-cancel onclick="dismissExitAppPrompt()">No</button>
+                <button class="btn btn-primary" type="button" onclick="confirmExitApp()">Yes</button>
+            </div>
+        </div>
+    </div>
 
     <script type="module" src="src/app.js"></script>
 </body>

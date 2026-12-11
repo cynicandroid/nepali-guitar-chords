@@ -2,8 +2,9 @@
 
 **Capo:** None
 **Singer:** Sudeep Rijal<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DUMDU
 
 ---

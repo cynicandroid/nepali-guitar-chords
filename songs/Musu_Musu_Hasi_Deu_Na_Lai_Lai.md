@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** The Himalayans<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Campfire & party  
+**Genre:** Campfire & party
 **Strumming:** DS UU SU  
 
 ---

@@ -1,9 +1,10 @@
 # Roop Tera Mastana
 
 **Capo:**   
-**Singer:** Sanam<br>
+**Singer:** Kishore Kumar<br>
+**Language:** Hindi<br>
 **Key:** C<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** D D UDUDUD  
 
 ---

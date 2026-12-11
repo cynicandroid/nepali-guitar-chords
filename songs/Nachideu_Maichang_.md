@@ -2,8 +2,9 @@
 
 **Capo:** None
 **Singer:** Sambhujit Baskota<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** DUM DU  
 
 ---

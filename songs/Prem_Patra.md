@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Anil Singh<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** D D UUD DDU  
 
 ---

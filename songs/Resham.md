@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Nepathya<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Party 5S  
+**Genre:** Party 5S
 **Strumming:** DUUDU DUUUDU (slurr) - All Barre  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** <br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DDUMUDU  
 
 ---

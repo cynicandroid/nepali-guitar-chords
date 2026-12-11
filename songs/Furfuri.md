@@ -2,8 +2,9 @@
 
 **Capo:** 6th Fret  
 **Singer:** Kuma Sagar<br>
+**Language:** Nepali<br>
 **Key:** Em<br>
-**Genre:** Party, 5S  
+**Genre:** Party, 5S
 **Strumming:** D UM DU  
 
 ---

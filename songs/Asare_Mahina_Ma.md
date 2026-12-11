@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Chhusang Dukpa<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DU DUDU  
 
 ---

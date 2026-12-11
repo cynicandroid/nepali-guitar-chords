@@ -2,8 +2,9 @@
 
 **Capo:**   
 **Singer:** Danny Denzongpa<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** Campfire, oldschool  
+**Genre:** Campfire, oldschool
 **Strumming:** DUUD DU  
 
 ---

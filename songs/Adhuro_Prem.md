@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Axix<br>
+**Language:** Nepali<br>
 **Key:** Am<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** D D UUD DUDU  
 
 ---

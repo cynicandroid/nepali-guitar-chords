@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Sur Sudha<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Campfire Party  
+**Genre:** Campfire Party
 **Strumming:** ddUmudu, Barre  
 
 ---

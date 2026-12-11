@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Thupten Bhutia<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** D U DUDU  
 
 ---

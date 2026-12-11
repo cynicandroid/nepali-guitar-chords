@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kandara<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party, 4S  
+**Genre:** Party, 4S
 **Strumming:** DDUU DU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Karma Band<br>
+**Language:** Nepali<br>
 **Key:** E<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** DUM—–DU  
 
 ---

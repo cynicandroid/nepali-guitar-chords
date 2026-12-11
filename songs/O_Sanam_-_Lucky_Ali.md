@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Lucky Ali<br>
+**Language:** Hindi<br>
 **Key:** D<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D D UUD DUDU  
 
 ---

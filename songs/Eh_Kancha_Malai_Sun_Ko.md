@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Aruna Lama<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DDU MUDU  
 
 ---

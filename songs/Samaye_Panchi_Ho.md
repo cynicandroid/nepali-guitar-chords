@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Danny<br>
+**Language:** Nepali<br>
 **Key:** F<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D DuDu  
 
 ---

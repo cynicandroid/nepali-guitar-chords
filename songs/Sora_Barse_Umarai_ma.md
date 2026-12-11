@@ -2,8 +2,9 @@
 
 **Capo:** None,51 low max  
 **Singer:** Kalyan Sherchan<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** DUMUDU  
 
 ---

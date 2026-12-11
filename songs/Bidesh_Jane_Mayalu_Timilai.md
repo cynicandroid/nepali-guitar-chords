@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** Dipak Thapa<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Oldschool  
+**Genre:** Oldschool
 **Strumming:** D DU MUDU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** Sunij Parajuli<br>
+**Language:** Nepali<br>
 **Key:** Em<br>
-**Genre:** Party, 5S  
+**Genre:** Party, 5S
 **Strumming:** D UMUD  
 
 ---

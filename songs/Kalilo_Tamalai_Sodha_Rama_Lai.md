@@ -2,8 +2,9 @@
 
 **Capo:** None, all Barre Chords  
 **Singer:** Padam Bista<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party, 4S, OldSchool  
+**Genre:** Party, 4S, OldSchool
 **Strumming:** DDUMDU  
 
 ---

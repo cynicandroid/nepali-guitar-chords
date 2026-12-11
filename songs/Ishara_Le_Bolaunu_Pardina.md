@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Deepa Jha<br>
+**Language:** Nepali<br>
 **Key:** F<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DUMUDU  
 
 ---

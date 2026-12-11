@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Lata Mangeshkar<br>
+**Language:** Hindi<br>
 **Key:** D<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D DUDU  
 
 ---

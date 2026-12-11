@@ -1,9 +1,10 @@
 # Dum Maru Dum
 
 **Capo:**   
-**Singer:** Robin N' Looza<br>
+**Singer:** Asha Bhosle<br>
+**Language:** Hindi<br>
 **Key:** Am<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DDUUD DUDU  
 
 ---

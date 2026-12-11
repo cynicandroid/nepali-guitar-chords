@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Hemant Rana<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D U DUDU  
 
 ---

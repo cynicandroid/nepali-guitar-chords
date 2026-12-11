@@ -2,8 +2,9 @@
 
 **Capo:** 3rd Fret  
 **Singer:** Lobo<br>
+**Language:** English<br>
 **Key:** G<br>
-**Genre:** Campfire, English  
+**Genre:** Campfire
 **Strumming:** D D UUD DUDU  
 
 ---

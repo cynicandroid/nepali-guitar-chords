@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Shayal Limbu<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party oldschool  
+**Genre:** Party oldschool
 **Strumming:** DUMUDU  
 
 ---

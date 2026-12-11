@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kishore Kumar<br>
+**Language:** Hindi<br>
 **Key:** F<br>
-**Genre:** Campfire, Hindi 4S  
+**Genre:** Campfire, 4S
 **Strumming:** D DU UDU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** Deepak Bajracharya<br>
+**Language:** Nepali<br>
 **Key:** Cm<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DDUMD  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Prem Dhoj Pradhan<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DUMD / D DD  
 
 ---

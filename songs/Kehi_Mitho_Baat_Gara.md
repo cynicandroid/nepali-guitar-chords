@@ -2,8 +2,9 @@
 
 **Capo:** None, Narayan  
 **Singer:** Narayan Gopal<br>
+**Language:** Nepali<br>
 **Key:** F<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** N/A  
 
 ---

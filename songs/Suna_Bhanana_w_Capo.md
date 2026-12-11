@@ -2,8 +2,9 @@
 
 **Capo:** 2nd Fret  
 **Singer:** Udit Narayan<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire 4S  
+**Genre:** Campfire 4S
 **Strumming:** D DDU  
 
 ---

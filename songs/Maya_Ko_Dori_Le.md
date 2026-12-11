@@ -2,8 +2,9 @@
 
 **Capo:** none, barre chords  
 **Singer:** Deepak Bajracharya<br>
+**Language:** Nepali<br>
 **Key:** Bm<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DDUUDU  
 
 ---

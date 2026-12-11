@@ -2,8 +2,9 @@
 
 **Capo:** 3rd Fret  
 **Singer:** 1974 AD<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** DUMDU  
 
 ---

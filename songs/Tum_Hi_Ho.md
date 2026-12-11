@@ -2,8 +2,9 @@
 
 **Capo:**   
 **Singer:** Andmesh Kamaleng<br>
+**Language:** Hindi<br>
 **Key:** C<br>
-**Genre:** Campfire, Hindi, 4S  
+**Genre:** Campfire, 4S
 **Strumming:** DDUUD DUDU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Udit Narayan<br>
+**Language:** Hindi<br>
 **Key:** G<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D D UUD DUDU  
 
 ---

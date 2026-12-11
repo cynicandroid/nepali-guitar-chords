@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Arun Thapa<br>
+**Language:** Nepali<br>
 **Key:** E<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DDUMUDU  
 
 ---

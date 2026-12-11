@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** The Himalayan Band<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire, Party  
+**Genre:** Campfire, Party
 **Strumming:** D UMUDU, Barre  
 
 ---

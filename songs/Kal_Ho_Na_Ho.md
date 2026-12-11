@@ -2,8 +2,9 @@
 
 **Capo:** 4th Fret  
 **Singer:** Sonu Nigam<br>
+**Language:** Hindi<br>
 **Key:** G<br>
-**Genre:** Campfire, Hindi  
+**Genre:** Campfire
 **Strumming:** DUDUM du  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kranti Ale<br>
+**Language:** Nepali<br>
 **Key:** Am<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** DUM DU, Barre  
 
 ---

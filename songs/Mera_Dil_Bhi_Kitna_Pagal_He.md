@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kumar Sanu<br>
+**Language:** Hindi<br>
 **Key:** A<br>
-**Genre:** Campfire, Hindi  
+**Genre:** Campfire
 **Strumming:** D D UUD DUDU  
 
 ---

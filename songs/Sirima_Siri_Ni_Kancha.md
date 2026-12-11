@@ -2,8 +2,9 @@
 
 **Capo:** 1st Fret or none  
 **Singer:** Gyanu Rana<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DUMUDU  
 
 ---

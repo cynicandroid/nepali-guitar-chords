@@ -2,8 +2,9 @@
 
 **Capo:**   
 **Singer:** Neil Diamond<br>
+**Language:** English<br>
 **Key:** D<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** D-DUMUDU /DD-DUDU-DUDU-DUDU  
 
 ---

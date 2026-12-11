@@ -2,8 +2,9 @@
 
 **Capo:** 1st fret  
 **Singer:** Kishore Kumar<br>
+**Language:** Hindi<br>
 **Key:** G<br>
-**Genre:** campfire, Hindi  
+**Genre:** campfire
 **Strumming:** D DUDU  
 
 ---

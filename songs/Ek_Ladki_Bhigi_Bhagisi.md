@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kishore Kumar<br>
+**Language:** Hindi<br>
 **Key:** Em<br>
-**Genre:** Campfire, Hindi  
+**Genre:** Campfire
 **Strumming:** DDU--UDU (fast) /D-MUUDU (slow)  
 
 ---

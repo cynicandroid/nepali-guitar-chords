@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Eagles<br>
+**Language:** English<br>
 **Key:** E<br>
-**Genre:** Campfire, English  
+**Genre:** Campfire
 **Strumming:** DD UUD DUDU  
 
 ---

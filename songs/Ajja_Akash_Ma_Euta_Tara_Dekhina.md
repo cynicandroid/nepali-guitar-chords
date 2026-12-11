@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Dambar Nepali<br>
+**Language:** Nepali<br>
 **Key:** Am<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** D D UUD DDU  
 
 ---

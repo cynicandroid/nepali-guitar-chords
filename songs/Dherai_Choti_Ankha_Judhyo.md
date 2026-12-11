@@ -2,8 +2,9 @@
 
 **Capo:** None
 **Singer:** <br>
+**Language:** Nepali<br>
 **Key:** Em<br>
-**Genre:** Campfire, 4S  
+**Genre:** Campfire, 4S
 **Strumming:** DDU UDU  
 
 ---

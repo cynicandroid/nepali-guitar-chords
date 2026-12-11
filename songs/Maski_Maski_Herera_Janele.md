@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Mt 8848<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** DU DDU  
 
 ---

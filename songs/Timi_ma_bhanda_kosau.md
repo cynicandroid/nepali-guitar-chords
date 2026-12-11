@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** Sugam Pokhrel<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D DUDU  
 
 ---

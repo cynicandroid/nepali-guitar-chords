@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** Rahat Fateh Ali<br>
+**Language:** Hindi<br>
 **Key:** A<br>
-**Genre:** Campfire, Hindi 5S  
+**Genre:** Campfire, 5S
 **Strumming:** DM UUM  
 
 ---

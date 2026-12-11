@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Joni Mitchell<br>
+**Language:** English<br>
 **Key:** D<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** N/A  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** None/ 1st fret  
 **Singer:** Bipul Chettri<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire 4S  
+**Genre:** Campfire 4S
 **Strumming:** D (dudu D)  
 
 ---

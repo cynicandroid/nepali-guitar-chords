@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Eagles<br>
+**Language:** English<br>
 **Key:** G<br>
-**Genre:** Campfire Party English  
+**Genre:** Campfire Party
 **Strumming:** D DUDUDU  
 
 ---

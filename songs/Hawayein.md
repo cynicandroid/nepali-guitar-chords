@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Arijit Singh<br>
+**Language:** Hindi<br>
 **Key:** D<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** d dU udu  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** Udit Narayan<br>
+**Language:** Hindi<br>
 **Key:** C<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** N/A  
 
 ---

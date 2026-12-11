@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Ani Cho Dolma<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** D 1 2 3 [Finger]  
 
 ---

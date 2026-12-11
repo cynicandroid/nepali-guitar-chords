@@ -1,9 +1,10 @@
 # Country Road
 
 **Capo:**   
-**Singer:** James Taylor<br>
+**Singer:** John Denver<br>
+**Language:** English<br>
 **Key:** G<br>
-**Genre:** Campfire, English  
+**Genre:** Campfire
 **Strumming:** DD-U-UDU / D(root) D dudu  
 
 ---

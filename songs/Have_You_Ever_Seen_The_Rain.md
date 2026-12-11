@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Creedence Clearwater Revival<br>
+**Language:** English<br>
 **Key:** C<br>
-**Genre:** Campfire Party English  
+**Genre:** Campfire Party
 **Strumming:** DUMU DUMU  
 
 ---

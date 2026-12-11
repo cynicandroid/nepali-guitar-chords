@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Nepathya<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Party, 4S  
+**Genre:** Party, 4S
 **Strumming:** D U SUDU  
 
 ---

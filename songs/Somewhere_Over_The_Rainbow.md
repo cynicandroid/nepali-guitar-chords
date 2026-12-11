@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Jason Castro<br>
+**Language:** English<br>
 **Key:** F<br>
-**Genre:** Campfire, English  
+**Genre:** Campfire
 **Strumming:** D DUX DU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** 3rd Fret  
 **Singer:** Buddha Lama<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Emotional  
+**Genre:** Emotional
 **Strumming:** DUM DU  
 
 ---

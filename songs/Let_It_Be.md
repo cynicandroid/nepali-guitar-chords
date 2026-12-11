@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** The Beatles<br>
+**Language:** English<br>
 **Key:** G<br>
-**Genre:** Campfire English  
+**Genre:** Campfire
 **Strumming:** D du D  
 
 ---

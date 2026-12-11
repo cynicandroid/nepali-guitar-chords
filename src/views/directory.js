@@ -38,12 +38,33 @@ export function renderDirectory({ songs, listedSongs = songs, escapeHtml, title,
         return `<div class="directory-section" id="${searchable ? 'mobile-search-' : ''}letter-${letter}">
             <div class="directory-letter">${letter}</div><div class="directory-songs-grid">${cards}</div></div>`;
     }).join('');
-    const navigation = searchable ? '' : `<div class="alphabet-nav">${letters.map(letter => `<a href="#letter-${letter}" class="alphabet-btn">${letter}</a>`).join('')}</div>`;
+    const sectionPrefix = searchable ? 'mobile-search-' : '';
+    const letterLinks = letters.map(letter => `<a href="#${sectionPrefix}letter-${letter}" class="alphabet-btn">${letter}</a>`).join('');
+    const navigation = `<div class="alphabet-nav">${letterLinks}</div>
+        <nav class="alphabet-nav alphabet-nav-overlay" aria-label="Jump to song letter">${letterLinks}</nav>`;
     return `<div class="content-card" style="max-width: 1000px;">
         <div class="home-hero"><h2>${title}</h2><p>${description}</p></div>
         ${navigation}<div class="directory-container">${sections || '<p class="favorites-empty">No matching songs found.</p>'}</div>
         ${searchable ? '' : '<footer class="collection-credit">Collection from Saroj Poudyal.</footer>'}
     </div>`;
+}
+
+export function updateActiveDirectoryLetter(container = document.getElementById('contentContainer')) {
+    const overlay = container?.querySelector('.alphabet-nav-overlay');
+    const sections = [...(container?.querySelectorAll('.directory-section[id^="letter-"], .directory-section[id^="mobile-search-letter-"]') || [])];
+    if (!overlay || !sections.length) return;
+
+    const mobilePageScroll = window.matchMedia('(max-width: 768px)').matches;
+    const topEdge = mobilePageScroll ? 0 : container.getBoundingClientRect().top;
+    const activeSection = [...sections].reverse().find(section => section.getBoundingClientRect().top <= topEdge + 24) || sections[0];
+    const activeLetter = activeSection.id.split('-').at(-1);
+
+    overlay.querySelectorAll('.alphabet-btn').forEach(button => {
+        const active = button.textContent.trim() === activeLetter;
+        button.classList.toggle('is-active', active);
+        if (active) button.setAttribute('aria-current', 'location');
+        else button.removeAttribute('aria-current');
+    });
 }
 
 export function renderFavorites({ songs, favoriteSongs, escapeHtml, songHistory }) {

@@ -2,8 +2,9 @@
 
 **Capo:** 1st Fret  
 **Singer:** Atif Aslam<br>
+**Language:** Hindi<br>
 **Key:** G<br>
-**Genre:** Campfire, Hindi  
+**Genre:** Campfire
 **Strumming:** DDU UDU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Kishore Kumar<br>
+**Language:** Hindi<br>
 **Key:** G<br>
-**Genre:** Campfire Party Hindi  
+**Genre:** Campfire Party
 **Strumming:** D D UUD DDU  
 
 ---

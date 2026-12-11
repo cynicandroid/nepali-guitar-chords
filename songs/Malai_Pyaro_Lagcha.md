@@ -2,8 +2,9 @@
 
 **Capo:** None
 **Singer:** Yogeshwor Amatya<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** D D UM D  
 
 ---

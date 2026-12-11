@@ -2,8 +2,9 @@
 
 **Capo:** none  
 **Singer:** Aruna Lama<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** Campfire, oldschool  
+**Genre:** Campfire, oldschool
 **Strumming:** DDUMUDU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Yogeshwar Amatya<br>
+**Language:** Nepali<br>
 **Key:** Am<br>
-**Genre:** Party  
+**Genre:** Party
 **Strumming:** DD UUD DUDU - Barre all  
 
 ---

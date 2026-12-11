@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Bro-Sis<br>
+**Language:** Nepali<br>
 **Key:** D<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DM DM  
 
 ---

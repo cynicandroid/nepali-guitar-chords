@@ -2,8 +2,9 @@
 
 **Capo:**   
 **Singer:** Sabin Rai<br>
+**Language:** Nepali<br>
 **Key:** Bm<br>
-**Genre:** Party, Campfire  
+**Genre:** Party, Campfire
 **Strumming:** D D UUD DUDU  
 
 ---

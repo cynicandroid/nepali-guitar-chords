@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Ben E. King<br>
+**Language:** English<br>
 **Key:** G<br>
-**Genre:** Campfire, English  
+**Genre:** Campfire
 **Strumming:** DMU UDU  
 
 ---

@@ -2,8 +2,9 @@
 
 **Capo:** 9th Fret  
 **Singer:** Bipul Chhetri<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** D UDUD UUD DU  
 
 ---

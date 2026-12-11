@@ -2,8 +2,9 @@
 
 **Capo:** 2nd fret  
 **Singer:** Mahesh Budhathoki<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Party,oldschool, 4S 
+**Genre:** Party,oldschool, 4S
 **Strumming:** DUMD 
 
 ---

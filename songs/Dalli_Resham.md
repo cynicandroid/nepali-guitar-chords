@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Mukti And Revival<br>
+**Language:** Nepali<br>
 **Key:** Em<br>
-**Genre:** Party, 4S  
+**Genre:** Party, 4S
 **Strumming:** ddUmudu  
 
 ---

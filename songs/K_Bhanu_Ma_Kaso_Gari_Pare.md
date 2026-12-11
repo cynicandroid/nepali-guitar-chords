@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Abhijeet<br>
+**Language:** Nepali<br>
 **Key:** Am<br>
-**Genre:** Campfire ,4S  
+**Genre:** Campfire ,4S
 **Strumming:** D D UUD DUDU  
 
 ---

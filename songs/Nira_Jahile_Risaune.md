@@ -2,8 +2,9 @@
 
 **Capo:**   
 **Singer:** Kali Prasad Rijal<br>
+**Language:** Nepali<br>
 **Key:** A<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DUMDU  
 
 ---

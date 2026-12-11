@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Jhalak Man Gandarbha<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** campfire, 4S  
+**Genre:** campfire, 4S
 **Strumming:** DUM DU  
 
 ---

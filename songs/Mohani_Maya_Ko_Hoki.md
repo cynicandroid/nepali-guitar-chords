@@ -2,8 +2,9 @@
 
 **Capo:** 7th fret  
 **Singer:** Kumar Kancha<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DUM—-DUD–UM  
 
 ---

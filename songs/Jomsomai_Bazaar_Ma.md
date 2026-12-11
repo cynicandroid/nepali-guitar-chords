@@ -2,8 +2,9 @@
 
 **Capo:** None  
 **Singer:** Nepathya<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DUMDU  
 
 ---

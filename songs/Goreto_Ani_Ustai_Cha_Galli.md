@@ -2,8 +2,9 @@
 
 **Capo:** 3rd Fret  
 **Singer:** Sunil Bardewa<br>
+**Language:** Nepali<br>
 **Key:** G<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DUDD D DUDU  
 
 ---

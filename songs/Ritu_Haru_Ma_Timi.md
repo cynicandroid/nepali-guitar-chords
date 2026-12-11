@@ -2,8 +2,9 @@
 
 **Capo:** 5th fret  
 **Singer:** Arun Thapa<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DDU UDU  
 
 ---

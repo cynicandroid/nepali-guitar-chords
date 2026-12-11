@@ -2,8 +2,9 @@
 
 **Capo:** 4th Fret  
 **Singer:** Udit Narayan<br>
+**Language:** Hindi<br>
 **Key:** C<br>
-**Genre:** Campfire  
+**Genre:** Campfire
 **Strumming:** DMU UMU  
 
 ---

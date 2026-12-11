@@ -2,8 +2,9 @@
 
 **Capo:** 2nd Fret  
 **Singer:** The Firantee<br>
+**Language:** Nepali<br>
 **Key:** E<br>
-**Genre:** Campfire Party  
+**Genre:** Campfire Party
 **Strumming:** DUDUD D DUD  
 
 ---

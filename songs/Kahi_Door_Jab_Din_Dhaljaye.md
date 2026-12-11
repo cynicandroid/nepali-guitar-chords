@@ -2,8 +2,9 @@
 
 **Capo:** 4th Fret  
 **Singer:** Mukesh<br>
+**Language:** Hindi<br>
 **Key:** C<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** D DUDUD D D  
 
 ---

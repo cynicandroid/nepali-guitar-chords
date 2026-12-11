@@ -2,8 +2,9 @@
 
 **Capo:** 4th  
 **Singer:** 1974 AD<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** N/A  
+**Genre:** N/A
 **Strumming:** DMD UM  
 
 ---

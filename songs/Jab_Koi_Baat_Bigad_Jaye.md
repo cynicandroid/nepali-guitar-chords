@@ -2,8 +2,9 @@
 
 **Capo:** 3rd Fret  
 **Singer:** Kumar Sanu<br>
+**Language:** Hindi<br>
 **Key:** D<br>
-**Genre:** Campfire, Hindi  
+**Genre:** Campfire
 **Strumming:** D DU UDU  
 
 ---

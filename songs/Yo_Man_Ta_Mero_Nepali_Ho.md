@@ -2,8 +2,9 @@
 
 **Capo:** None, 16  
 **Singer:** 1974 AD<br>
+**Language:** Nepali<br>
 **Key:** C<br>
-**Genre:** Party, 5S  
+**Genre:** Party, 5S
 **Strumming:** DD UUD DUDU / D DU UDU  
 
 ---

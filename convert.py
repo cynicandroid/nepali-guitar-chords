@@ -14,6 +14,25 @@ CHORD_REGEX = re.compile(
 KEY_CHORD_REGEX = re.compile(r'^([A-G](?:#|b)?)(m|min|maj|dim|aug|sus|add|m7|maj7|7|9|11|13|add9|sus2|sus4|2|4|5|6)*(?:/[A-G](?:#|b)?)?$')
 NOTE_FLATS = {'Db': 'C#', 'Eb': 'D#', 'Gb': 'F#', 'Ab': 'G#', 'Bb': 'A#'}
 
+def infer_language(singer, genre):
+    genre_text = str(genre or '')
+    if str(singer or '').strip().casefold() == 'kishore kumar':
+        return 'Hindi'
+    if re.search(r'\bhindi\b', genre_text, re.IGNORECASE):
+        return 'Hindi'
+    if re.search(r'\benglish\b', genre_text, re.IGNORECASE):
+        return 'English'
+    return 'Nepali'
+
+def genre_for_display(singer, genre):
+    genre_text = str(genre or '')
+    if infer_language(singer, genre_text) != 'Hindi':
+        return genre_text
+    genre_text = re.sub(r'\bhindi\b', '', genre_text, flags=re.IGNORECASE)
+    genre_text = re.sub(r'\s*,\s*', ', ', genre_text)
+    genre_text = re.sub(r',\s*,+', ',', genre_text)
+    return genre_text.strip(' ,')
+
 def infer_key(body_lines):
     counts = {}
     qualities = {}
@@ -159,18 +178,20 @@ def main():
     for s in songs:
         lines_data = []
         for line in s['body_lines']:
-            lines_data.append({
-                'text': line,
-                'is_chord': is_chord_line(line)
-            })
+            line_data = {'text': line}
+            if is_chord_line(line):
+                line_data['is_chord'] = True
+            lines_data.append(line_data)
+        singer = singer_credits.get(s['filename'], 'None')
         json_songs.append({
             'title': s['title'],
             'filename': s['filename'],
-            'singer': singer_credits.get(s['filename'], 'None'),
             'capo': s['metadata']['capo'],
-            'key': s['metadata']['key'],
-            'genre': s['metadata']['genre'],
+            'genre': genre_for_display(singer, s['metadata']['genre']),
             'strumming': s['metadata']['strumming'],
+            'key': s['metadata']['key'],
+            'singer': singer,
+            'language': infer_language(singer, s['metadata']['genre']),
             'lines': lines_data
         })
         
@@ -185,9 +206,11 @@ def main():
         
         # Metadata
         md_content.append(f"**Capo:** {s['metadata']['capo']}  ")
-        md_content.append(f"**Singer:** {singer_credits.get(s['filename'], 'None')}<br>")
+        singer = singer_credits.get(s['filename'], 'None')
+        md_content.append(f"**Singer:** {singer}<br>")
+        md_content.append(f"**Language:** {infer_language(singer, s['metadata']['genre'])}<br>")
         md_content.append(f"**Key:** {s['metadata']['key']}<br>")
-        md_content.append(f"**Genre:** {s['metadata']['genre']}  ")
+        md_content.append(f"**Genre:** {genre_for_display(singer, s['metadata']['genre'])}")
         md_content.append(f"**Strumming:** {s['metadata']['strumming']}  \n")
         md_content.append("---\n")
         
