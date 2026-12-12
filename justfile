@@ -10,6 +10,11 @@ serve-port port='8080':
 serve-lan:
     lsof -tiTCP:8000 -sTCP:LISTEN 2>/dev/null | xargs kill 2>/dev/null || true; sleep 0.2; python3 server.py --host 0.0.0.0 & sleep 1; open http://localhost:8000; wait
 
-# Regenerate songs.json, Markdown songs, and README.md from Guitar Tabs/*.docx
+# Regenerate the songbook from Guitar Tabs/*.docx and import downloaded personal songs from songs/
 generate:
     python3 convert.py
+    python3 import_personal_songs.py
+
+# Import downloaded personal song Markdown files from songs/ into songs.json
+import-personal-songs:
+    python3 import_personal_songs.py

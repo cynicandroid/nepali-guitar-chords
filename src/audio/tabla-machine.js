@@ -15,7 +15,7 @@ export function createTablaSamplePlayer({ sampleFiles, bolSamples, assetPath = '
         return loadingPromise;
     }
 
-    function playBol(bol, context, time, playbackRate = 1) {
+    function playBol(bol, context, time, playbackRate = 1, volume = 1) {
         const samples = bolSamples[bol] || bolSamples.Ta;
         samples.forEach((sampleName, index) => {
             const buffer = buffers[sampleName];
@@ -24,7 +24,7 @@ export function createTablaSamplePlayer({ sampleFiles, bolSamples, assetPath = '
             const gain = context.createGain();
             source.buffer = buffer;
             source.playbackRate.value = playbackRate;
-            gain.gain.value = index === 0 ? 0.85 : 0.7;
+            gain.gain.value = (index === 0 ? 0.85 : 0.7) * volume;
             source.connect(gain).connect(context.destination);
             source.start(time);
         });

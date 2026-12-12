@@ -42,10 +42,12 @@ These charts are also available in the app’s help section:
 
 ## Song charts
 
-The individual charts are in [`songs/`](songs/). To regenerate them and `songs.json` after adding or editing `.docx` charts in `Guitar Tabs/`, run:
+The individual charts are in [`songs/`](songs/). After adding or editing `.docx` charts in `Guitar Tabs/`, or placing a downloaded personal song `.md` file in `songs/`, regenerate the song data with:
 
 ```bash
-python3 convert.py
+just generate
 ```
+
+This runs `convert.py` and then imports personal Markdown charts into `songs.json`. To import personal charts without regenerating the `.docx` charts, run `just import-personal-songs`.
 
 The web app uses a service worker to cache its app files and practice audio. When changing files listed in the precache in `sw.js`, update `CACHE_NAME` so users can receive the new version.

@@ -24,11 +24,11 @@
         <div class="sidebar-header">
             <h1 onclick="showHome()">Nepali Chords <span class="app-version">v7</span></h1>
             <div class="sidebar-nav-actions">
-                <button class="home-nav-btn" onclick="showHome()" title="Go to home"><span class="nav-icon">🏠</span><span>Home</span></button>
+                <button class="home-nav-btn" onclick="showHome()" title="Go to home"><span class="nav-icon nepal-home-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path class="flag-field" d="M3 2v20l18-5-7-4 7-4L3 2Z"/><path class="flag-moon" d="M8 6.2a2.35 2.35 0 1 0 3.9 2.7A2.8 2.8 0 0 1 8 6.2Z"/><path class="flag-sun" d="M9.6 13.2v3.2m-1.6-1.6h3.2m-2.7-1.1 2.2 2.2m0-2.2-2.2 2.2"/></svg></span><span>Home</span></button>
                 <button class="home-nav-btn icon-only-nav" onclick="showFavorites()" title="Show favorite songs" aria-label="Favorites"><span class="nav-icon" aria-hidden="true">☆</span></button>
                 <button class="home-nav-btn icon-only-nav" onclick="showTools()" title="Tool" aria-label="Tool"><span class="nav-icon tabla-tool-icon" aria-hidden="true">🪘</span></button>
-                <button class="home-nav-btn icon-only-nav" onclick="showHelp()" title="Open chord help" aria-label="Chord Help"><span class="nav-icon chord-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M5 5v14M8 5v14M11 5v14M14 5v14M17 5v14M20 5v14M4 8h17M4 11h17M4 14h17M4 17h17"/><circle cx="8" cy="9.5" r="1.25"/><circle cx="14" cy="12.5" r="1.25"/><circle cx="20" cy="15.5" r="1.25"/></svg></span></button>
-                <button class="home-nav-btn icon-only-nav" onclick="showConfig()" title="Open settings" aria-label="Settings"><span class="nav-icon" aria-hidden="true">⚙</span></button>
+                <button class="home-nav-btn icon-only-nav" onclick="showHelp()" title="Open chord help" aria-label="Chord Help"><span class="nav-icon chord-app-icon" aria-hidden="true"><img src="assets/icons/icon-192.png" alt=""></span></button>
+                <button class="home-nav-btn icon-only-nav" onclick="showConfig()" title="Open settings" aria-label="Settings"><span class="nav-icon" aria-hidden="true">🛠️</span></button>
                 <button class="home-nav-btn icon-only-nav install-nav-btn" id="installBtn" onclick="installApp()" title="Install for offline mode" aria-label="Install for offline mode" hidden><span class="nav-icon" aria-hidden="true">⬇</span></button>
             </div>
         </div>
@@ -73,6 +73,8 @@
                 <button class="btn" onclick="adjustFontSize(-1)" title="Decrease Font Size">A-</button>
                 <span id="scrollBtnHomeSlot" hidden></span>
                 <button class="btn" id="scrollBtn" onclick="toggleAutoScroll()" title="Auto Scroll">📜 Scroll</button>
+                <span id="screenAwakeBtnHomeSlot" hidden></span>
+                <button class="btn screen-awake-btn" id="screenAwakeBtn" type="button" onclick="toggleScreenAwake()" aria-label="Enable keep screen awake" aria-pressed="false" title="Enable keep screen awake"><span class="screen-awake-icon" aria-hidden="true">📵</span><span class="screen-awake-label">Awake</span></button>
                 <button class="btn" id="metronomeBtn" onclick="toggleMetronome()" title="Start metronome">♩ Metronome</button>
                 <span id="fullscreenBtnHomeSlot" hidden></span>
                 <button class="btn" id="fullscreenBtn" onclick="toggleFullscreen()" title="Enter full-screen song mode">⛶ Fullscreen</button>
@@ -95,6 +97,10 @@
             <span class="scroll-cog scroll-cog-right" aria-hidden="true">⚙</span>
         </button>
     </main>
+
+    <div class="screen-awake-notice" id="screenAwakeNotice" role="status" aria-live="polite" hidden>
+        Screen stays awake while this is on. Turn it off when you’re done.
+    </div>
 
     <div class="app-update-banner" id="appUpdateBanner" role="status" aria-live="polite" hidden>
         <span>A new version is ready.</span>
