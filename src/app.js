@@ -187,7 +187,15 @@ async function init() {
         loadFavoriteSongs();
         songHistory.load();
         renderSongList(songs);
-        appRouter.restore(initialRoute, initialState);
+        const sharedFilename = new URLSearchParams(location.search).get('song');
+        const sharedSongIndex = sharedFilename ? songs.findIndex(song => song.filename === sharedFilename) : -1;
+        if (sharedSongIndex >= 0) {
+            const sharedRoute = { view: 'song', index: sharedSongIndex };
+            history.replaceState({ ...history.state, appRoute: sharedRoute, appDepth: 0 }, '', location.href);
+            appRouter.restore(sharedRoute, history.state);
+        } else {
+            appRouter.restore(initialRoute, initialState);
+        }
     } catch (e) {
         console.error("Failed to load songs.json", e);
         dom.contentContainer.innerHTML = `
@@ -242,7 +250,6 @@ function confirmExitApp() {
 }
 
 function registerServiceWorker() { appLifecycle.registerServiceWorker(); }
-function checkForAppUpdate() { appLifecycle.checkForAppUpdate(); }
 function setupInstallPrompt() { appLifecycle.setupInstallPrompt(); }
 function installApp() { return appLifecycle.installApp(); }
 function showInstallHelp() { appLifecycle.showInstallHelp(); }
@@ -568,13 +575,23 @@ function toggleFullscreen() {
     else showFullscreenFallback();
 }
 
+function shareCurrentSong() {
+    const song = songs[currentSongIndex];
+    if (!song) return;
+    const shareUrl = new URL(location.href);
+    shareUrl.searchParams.set('song', song.filename);
+    const message = `Check out “${song.title}” on Nepali Guitar Chords:\n${shareUrl.href}`;
+    const smsPrefix = /iPhone|iPad|iPod/i.test(navigator.userAgent) ? 'sms:&body=' : 'sms:?body=';
+    window.location.href = `${smsPrefix}${encodeURIComponent(message)}`;
+}
+
 function showFullscreenFallback() {
     console.warn('Fullscreen is unavailable; use the browser menu instead.');
 }
 
 function handleVisibilityChange() {
     if (document.visibilityState !== 'visible') return;
-    checkForAppUpdate();
+    appLifecycle.checkForAppUpdate();
     if (currentSongIndex >= 0) requestWakeLock();
 }
 
@@ -582,7 +599,6 @@ function selectDrumBeat(value) { rhythmSamplerController.selectDrumBeat(value); 
 function setDrumBpm(value) { rhythmSamplerController.setDrumBpm(value); }
 function renderDrumBeatIndicator(activeBeat = -1) { rhythmSamplerController.renderDrumIndicator(activeBeat); }
 function toggleDrumMachine() { rhythmSamplerController.toggleDrum(); }
-function startDrumMachine() { rhythmSamplerController.startDrum(); }
 function stopDrumMachine() { rhythmSamplerController.stopDrum(); }
 
 function renderTanpuraTool() { return `${tanpuraController.renderTool()}${rhythmSamplerController.renderTablaTool()}`; }
@@ -592,7 +608,6 @@ function downloadTanpuraSamples() { return tanpuraController.downloadSamples(); 
 function setTanpuraNote(note) { tanpuraController.setNote(note); }
 function setTanpuraVolume(value) { tanpuraController.setVolume(value); }
 function toggleTanpura() { return tanpuraController.toggle(); }
-function stopTanpura() { tanpuraController.stop(); }
 
 function setTablaBpm(value) { rhythmSamplerController.setTablaBpm(value); }
 function setTablaNote(value) { rhythmSamplerController.setTablaNote(value); }
@@ -621,7 +636,6 @@ function adjustFontSize(delta) {
 }
 
 function toggleAutoScroll() { autoScrollController.toggle(); }
-function handleAutoScrollTopChange() { autoScrollController.handleTopChange(); }
 function toggleScrollPlayback() { autoScrollController.togglePlayback(); }
 function changeScrollSpeed(delta) { autoScrollController.changeSpeed(delta); }
 function updateScrollSpeedLabel() { autoScrollController.updateSpeedLabel(); }
@@ -639,6 +653,7 @@ Object.assign(window, {
     setTablaTaal, setTablaVolume, installApp, showInstallHelp, closeInstallHelp,
     showTools, showPersonalSongPage, toggleTanpura, setTanpuraNote, setTanpuraVolume, downloadTanpuraSamples,
     toggleMetronome, setMetronomeBpm, setMetronomeAccent, toggleFullscreen,
+    shareCurrentSong,
     togglePerformanceControls, toggleScreenAwake,
     previewPersonalSong, savePersonalSong, submitPersonalSongForReview
 });
@@ -665,12 +680,14 @@ function arrangeMobileFullscreenControls() {
     const screenAwakeButton = document.getElementById('screenAwakeBtn');
     const screenAwakeSlot = document.getElementById('screenAwakeBtnHomeSlot');
     const fullscreenSlot = document.getElementById('fullscreenBtnHomeSlot');
-    if (!scrollButton || !screenAwakeButton || !fullscreenButton || !scrollControls || !scrollSlot || !screenAwakeSlot || !fullscreenSlot) return;
+    const shareButton = document.getElementById('shareSongBtn');
+    const shareSlot = document.getElementById('shareSongBtnHomeSlot');
+    if (!scrollButton || !screenAwakeButton || !fullscreenButton || !shareButton || !scrollControls || !scrollSlot || !screenAwakeSlot || !fullscreenSlot || !shareSlot) return;
 
     const mobileFullscreen = Boolean(document.fullscreenElement)
         && window.matchMedia('(max-width: 768px)').matches;
     if (mobileFullscreen) {
-        scrollControls.append(scrollButton, screenAwakeButton, fullscreenButton);
+        scrollControls.append(scrollButton, screenAwakeButton, fullscreenButton, shareButton);
         scrollControls.classList.add('mobile-fullscreen-controls');
         return;
     }
@@ -678,6 +695,7 @@ function arrangeMobileFullscreenControls() {
     scrollSlot.before(scrollButton);
     screenAwakeSlot.before(screenAwakeButton);
     fullscreenSlot.before(fullscreenButton);
+    shareSlot.before(shareButton);
     scrollControls.classList.remove('mobile-fullscreen-controls');
 }
 window.addEventListener('resize', arrangeMobileFullscreenControls);

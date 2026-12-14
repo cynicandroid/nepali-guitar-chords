@@ -255,6 +255,11 @@ aside {
     margin: 0 0 2px -5px;
 }
 
+.share-song-btn { display: inline-flex; align-items: center; gap: 6px; }
+.share-song-icon { width: 18px; height: 18px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+[data-theme="light"] .share-song-icon { color: #334155; }
+[data-theme="dark"] .share-song-icon { color: #f1f5f9; }
+
 .home-nav-btn {
     background: var(--code-bg);
     border: 1px solid var(--border-color);
@@ -333,7 +338,10 @@ aside {
 }
 
 .sidebar-nav-actions .tabla-tool-icon {
-    transform: rotate(25deg);
+    width: 1em;
+    height: 1em;
+    margin: 0;
+    vertical-align: middle;
 }
 
 .sidebar-nav-actions {
@@ -447,6 +455,11 @@ aside {
     display: flex;
     gap: 10px;
 }
+
+.singer-icon { width: 1em; height: 1em; flex: 0 0 auto; fill: currentColor; stroke: currentColor; stroke-width: 0.7; stroke-linecap: round; stroke-linejoin: round; vertical-align: -0.15em; }
+.singer-icon .mic-grille { fill: none; stroke: var(--card-bg); stroke-width: 1.1; }
+.song-item.active .singer-icon .mic-grille { stroke: var(--primary); }
+.song-meta-info .singer-icon { margin-right: 3px; }
 
 /* Main Content Viewer */
 main {
@@ -684,30 +697,6 @@ main {
     box-shadow: var(--shadow);
 }
 
-.tabla-machine-panel {
-    width: 100%;
-    max-width: 900px;
-    margin-bottom: 16px;
-    padding: 16px 20px;
-    border: 1px solid var(--border-color);
-    border-radius: 12px;
-    background: var(--card-bg);
-    box-shadow: var(--shadow);
-}
-
-.rhythm-sampler-body[hidden] {
-    display: none;
-}
-
-.rhythm-sampler-subsection {
-    padding-top: 12px;
-}
-
-.rhythm-sampler-subsection + .rhythm-sampler-subsection {
-    margin-top: 12px;
-    border-top: 1px solid var(--border-color);
-}
-
 .tanpura-body {
     display: grid;
     gap: 16px;
@@ -776,6 +765,17 @@ main {
     text-align: center;
 }
 
+.tuning-fork-icon {
+    display: inline-block;
+    width: 1.15em;
+    height: 1.15em;
+    margin-right: .2em;
+    vertical-align: -.2em;
+    background-color: currentColor;
+    -webkit-mask: url('../assets/icons/music-tuning-fork.svg') center / contain no-repeat;
+    mask: url('../assets/icons/music-tuning-fork.svg') center / contain no-repeat;
+}
+
 .tanpura-download-toggle {
     justify-content: center;
     min-height: 44px;
@@ -794,10 +794,6 @@ main {
 
 @media (max-width: 480px) {
     .tanpura-note-grid { grid-template-columns: repeat(4, minmax(44px, 1fr)); }
-}
-
-.subsection-heading h5 {
-    font-size: .9rem;
 }
 
 .performance-panel {
@@ -862,7 +858,6 @@ main {
 .personal-song-preview { padding: 14px; border: 1px solid var(--border-color); border-radius: 10px; overflow: hidden; }
 .personal-song-preview h3 { margin-top: 0; }
 .personal-song-preview pre { max-width: 100%; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
-.config-inline-input { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
 .theme-switch { position: relative; display: inline-flex; flex: 0 0 auto; cursor: pointer; }
 .theme-switch input { position: absolute; width: 1px; height: 1px; opacity: 0; }
 .theme-switch-track { position: relative; display: flex; align-items: center; justify-content: space-between; width: 104px; height: 38px; padding: 0 10px; border: 1px solid var(--border-color); border-radius: 22px; background: #343a46; color: #fff; font-size: .72rem; }
@@ -1053,13 +1048,8 @@ main:fullscreen .toolbar {
     width: auto;
 }
 
-main:fullscreen .content-container > .performance-panel,
-main:fullscreen .content-container > .rhythm-sampler-panel {
+main:fullscreen .content-container > .performance-panel {
     display: none;
-}
-
-.drum-machine-heading h3 {
-    margin: 0;
 }
 
 .drum-machine-heading {
@@ -1067,7 +1057,6 @@ main:fullscreen .content-container > .rhythm-sampler-panel {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    cursor: pointer;
 }
 
 .drum-machine-toggle {
@@ -1087,16 +1076,6 @@ main:fullscreen .content-container > .rhythm-sampler-panel {
 
 .drum-machine-toggle:hover {
     border-color: var(--primary);
-}
-
-.drum-machine-body[hidden] {
-    display: none;
-}
-
-.drum-machine-description {
-    margin-top: 5px;
-    color: var(--text-muted);
-    font-size: .85rem;
 }
 
 .drum-machine-controls {
@@ -1465,6 +1444,7 @@ main:fullscreen .content-container > .rhythm-sampler-panel {
 }
 
 .directory-song-meta span { overflow: hidden; text-overflow: ellipsis; }
+.directory-song-meta .singer-icon { margin-right: 3px; }
 .directory-song-meta-divider { flex: 0 0 auto; }
 
 .directory-song-capo {

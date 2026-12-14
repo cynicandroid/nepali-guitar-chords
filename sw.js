@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nepali-guitar-chords-v1.1';
+const CACHE_NAME = 'nepali-guitar-chords-v1.3';
 const TANPURA_CACHE_NAME = 'nepali-guitar-chords-tanpura-v1';
 const APP_SHELL = [
     './',
@@ -37,6 +37,7 @@ const APP_SHELL = [
     './songs.json',
     './assets/icons/icon-192.png',
     './assets/icons/icon-512.png',
+    './assets/icons/music-tuning-fork.svg',
     './assets/webaudiofont/WebAudioFontPlayer.js',
     './assets/webaudiofont/0250_SoundBlasterOld_sf2.js',
     './assets/tabla/ghe.wav',

@@ -8,11 +8,11 @@ Welcome to the **Nepali Guitar Chords & Tabs Collection**! A collection of guita
 
 Search by song title, genre, or capo, or filter by Nepali, Hindi, or English. Browse the song list alphabetically; on mobile, the letter selector stays at the side and follows the section you’re reading.
 
-Open a chart to transpose its chords. The displayed key and Circle of Fifths update with the transposition. Auto-scroll has adjustable start delay and speed, can be paused from the scroll controls or the gear indicator, and highlights the upcoming song lines as you play.
+Open a chart to transpose its chords. The displayed key and Circle of Fifths update with the transposition. Auto-scroll has an adjustable start delay and speed, can be paused or resumed from the scroll controls, and highlights the upcoming song lines as you play.
 
-The Config page lets you choose the light or dark theme, default text size and scroll speed, set the scroll delay, and show or hide practice controls and rhythm samplers. The app also includes a metronome, favorites, listening history, and mobile-friendly controls. Browser back navigation returns to the previous song or page; at the end of the app history, it asks before exiting.
+Settings lets you choose the light or dark theme, default song text size and scroll speed, set the scroll delay, and show or hide the Metronome and Drum Beat Sampler controls on song pages. Song pages also include strumming playback, favorites, and recently opened songs. The Tools page has background Tanpura and Tabla players. You can keep the screen awake, use fullscreen mode, and share a link to a song. Browser back navigation returns to the previous song or page; at the end of the app history, it asks before exiting.
 
-You can install the app on supported browsers. It keeps the app and practice audio available offline; song-list updates require a connection.
+You can install the app on supported browsers. It keeps the app and practice audio available offline; Tanpura samples can be downloaded separately, and song-list updates require a connection. Personal songs can be downloaded as Markdown and saved locally in the browser.
 
 ## Run it locally
 

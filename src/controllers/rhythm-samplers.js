@@ -27,7 +27,6 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
     let drumPlaying = false;
     let drumBeat = 'pop-44';
     let drumBpm = 100;
-    let performanceExpanded = false;
     let tablaPlaying = false;
     let tablaInterval = null;
     let tablaStep = 0;
@@ -93,7 +92,7 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
     function renderTablaTool() {
         return `
         <section class="drum-machine-panel tabla-tool-card" aria-label="Tabla">
-            <div class="drum-machine-heading"><h2>🪘 Tabla:</h2></div>
+            <div class="drum-machine-heading"><h2>Tabla</h2></div>
             <div class="drum-machine-controls tabla-tool-controls">
                 <label>Note
                     <select id="tablaNoteSelect" onchange="setTablaNote(this.value)">
@@ -147,7 +146,6 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
         if (!body || !toggle) return;
         const expanded = body.hidden;
         body.hidden = !expanded;
-        performanceExpanded = expanded;
         toggle.textContent = expanded ? '−' : '+';
         toggle.setAttribute('aria-expanded', String(expanded));
         toggle.setAttribute('aria-label', `${expanded ? 'Collapse' : 'Expand'} performance controls`);
@@ -280,7 +278,7 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
     return {
         getSettings, loadSettings, saveSettings, syncControls, renderDrumIndicator, renderTablaIndicator,
         togglePerformancePanel, renderTablaTool,
-        selectDrumBeat, setDrumBpm, toggleDrum, startDrum, stopDrum,
-        setTablaBpm, setTablaNote, setTablaTaal, setTablaVolume, toggleTabla, startTabla, stopTabla
+        selectDrumBeat, setDrumBpm, toggleDrum, stopDrum,
+        setTablaBpm, setTablaNote, setTablaTaal, setTablaVolume, toggleTabla
     };
 }

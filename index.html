@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="app-version" content="1.1">
+    <meta name="app-version" content="1.3">
     <title>Nepali Guitar Chords</title>
     <meta name="theme-color" content="#0f172a">
     <meta name="mobile-web-app-capable" content="yes">
@@ -23,11 +23,11 @@
 
     <aside>
         <div class="sidebar-header">
-            <h1 onclick="showHome()">Nepali Chords <span class="app-version">v1.1</span></h1>
+            <h1 onclick="showHome()">Nepali Chords <span class="app-version">v1.3</span></h1>
             <div class="sidebar-nav-actions">
                 <button class="home-nav-btn" onclick="showHome()" title="Go to home"><span class="nav-icon nepal-home-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path class="flag-field" d="M3 2v20l18-5-7-4 7-4L3 2Z"/><path class="flag-moon" d="M8 6.2a2.35 2.35 0 1 0 3.9 2.7A2.8 2.8 0 0 1 8 6.2Z"/><path class="flag-sun" d="M9.6 13.2v3.2m-1.6-1.6h3.2m-2.7-1.1 2.2 2.2m0-2.2-2.2 2.2"/></svg></span><span>Home</span></button>
                 <button class="home-nav-btn icon-only-nav" onclick="showFavorites()" title="Show favorite songs" aria-label="Favorites"><span class="nav-icon" aria-hidden="true">☆</span></button>
-                <button class="home-nav-btn icon-only-nav" onclick="showTools()" title="Tool" aria-label="Tool"><span class="nav-icon tabla-tool-icon" aria-hidden="true">🪘</span></button>
+                <button class="home-nav-btn icon-only-nav" onclick="showTools()" title="Tool" aria-label="Tool"><span class="nav-icon tabla-tool-icon tuning-fork-icon" aria-hidden="true"></span></button>
                 <button class="home-nav-btn icon-only-nav" onclick="showHelp()" title="Open chord help" aria-label="Chord Help"><span class="nav-icon chord-app-icon" aria-hidden="true"><img src="assets/icons/icon-192.png" alt=""></span></button>
                 <button class="home-nav-btn icon-only-nav" onclick="showConfig()" title="Open settings" aria-label="Settings"><span class="nav-icon" aria-hidden="true">🛠️</span></button>
                 <button class="home-nav-btn icon-only-nav install-nav-btn" id="installBtn" onclick="installApp()" title="Install for offline mode" aria-label="Install for offline mode" hidden><span class="nav-icon" aria-hidden="true">⬇</span></button>
@@ -79,6 +79,8 @@
                 <button class="btn" id="metronomeBtn" onclick="toggleMetronome()" title="Start metronome">♩ Metronome</button>
                 <span id="fullscreenBtnHomeSlot" hidden></span>
                 <button class="btn" id="fullscreenBtn" onclick="toggleFullscreen()" title="Enter full-screen song mode">⛶ Fullscreen</button>
+                <span id="shareSongBtnHomeSlot" hidden></span>
+                <button class="btn share-song-btn" id="shareSongBtn" onclick="shareCurrentSong()" title="Share this song" aria-label="Share this song"><svg class="share-song-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 12 8-5M8 12l8 5"/><circle cx="5" cy="12" r="3"/><circle cx="19" cy="5" r="3"/><circle cx="19" cy="19" r="3"/></svg><span>Share</span></button>
             </div>
         </div>
 

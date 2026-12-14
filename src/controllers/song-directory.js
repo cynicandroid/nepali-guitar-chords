@@ -1,4 +1,4 @@
-import { renderDirectory, updateActiveDirectoryLetter } from '../views/directory.js';
+import { renderDirectory, singerIcon, updateActiveDirectoryLetter } from '../views/directory.js';
 
 export function createSongDirectoryController({ getSongs, getCurrentSongIndex, getSongList, getContentContainer, getSearchInput, selectSong, escapeHtml, showHome }) {
     let languageFilter = null;
@@ -11,7 +11,7 @@ export function createSongDirectoryController({ getSongs, getCurrentSongIndex, g
             const genre = String(song.genre || '').trim();
             const genreMeta = genre && !['none', 'n/a'].includes(genre.toLowerCase()) ? `<span>🎵 ${escapeHtml(genre)}</span>` : '';
             const singer = String(song.singer || '').trim();
-            const singerMeta = singer && !['unknown', 'none', 'n/a'].includes(singer.toLowerCase()) ? `<span>🎤 ${escapeHtml(singer)}</span>` : '';
+            const singerMeta = singer && !['unknown', 'none', 'n/a'].includes(singer.toLowerCase()) ? `<span>${singerIcon} ${escapeHtml(singer)}</span>` : '';
             const capo = String(song.capo || '').trim();
             const capoMeta = capo && !/^(?:none|no\s*capo|n\/a)\b/i.test(capo) ? `<span>👆 ${escapeHtml(capo)}</span>` : '';
             const item = document.createElement('div');

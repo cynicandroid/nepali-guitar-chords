@@ -37,7 +37,7 @@ export function createTanpuraController({ notes, cacheName, saveSettings }) {
     function renderTool() {
         return `
         <section class="drum-machine-panel tanpura-tool-card" aria-label="Tanpura">
-            <div class="drum-machine-heading"><h2>🎶 Tanpura</h2></div>
+            <div class="drum-machine-heading"><h2>Tanpura</h2></div>
             <div class="tanpura-body">
                 <div class="tanpura-note-grid" role="group" aria-label="Select tanpura note">
                     ${notes.map(value => `<button type="button" class="tanpura-note${value === note ? ' selected' : ''}" data-note="${value}" aria-pressed="${value === note}" ${availability === 'ready' ? '' : 'disabled'} onclick="setTanpuraNote('${value}')">${value}</button>`).join('')}
@@ -189,5 +189,5 @@ export function createTanpuraController({ notes, cacheName, saveSettings }) {
 
     function getSettings() { return { tanpuraNote: note, tanpuraVolume: volume }; }
 
-    return { renderTool, syncControls, checkSamples, downloadSamples, setNote, setVolume, toggle, stop, loadSettings, getSettings, getAvailability: () => availability };
+    return { renderTool, syncControls, checkSamples, downloadSamples, setNote, setVolume, toggle, loadSettings, getSettings, getAvailability: () => availability };
 }

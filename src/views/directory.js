@@ -1,3 +1,5 @@
+export const singerIcon = '<svg class="singer-icon" viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(45 12 12)"><path d="M7 7a5 5 0 0 1 10 0v5a5 5 0 0 1-10 0V7ZM9 15h6v7H9z"/><path class="mic-grille" d="M8.5 8.5h7m-7 2.5h7m-7 2.5h7"/></g></svg>';
+
 function songLetter(song) {
     const first = song.title?.[0]?.toUpperCase() || '#';
     return /^[A-Z]$/.test(first) ? first : '#';
@@ -18,7 +20,7 @@ function songCard(song, index, letter, escapeHtml, timesPlayed = null, compact =
     const songMeta = [
         capoText ? `${capoIcon} ${escapeHtml(capoText)}` : '',
         genreText ? `🎵 ${escapeHtml(genreText)}` : '',
-        singerText ? `🎤 ${escapeHtml(singerText)}` : ''
+        singerText ? `${singerIcon} ${escapeHtml(singerText)}` : ''
     ]
         .filter(Boolean).map(item => `<span>${item}</span>`).join('<span class="directory-song-meta-divider">·</span>');
     return `<div class="directory-song-card${compact ? ' recent-song-card' : ''}${showGenre ? ' song-directory-card' : ''}" onclick="selectSong(${index}, '${letter}')">
@@ -72,5 +74,5 @@ export function renderFavorites({ songs, favoriteSongs, escapeHtml, songHistory 
     const recent = songHistory.getRecent(songs);
     const cards = favorites.map(song => songCard(song, songs.indexOf(song), songLetter(song), escapeHtml, songHistory.getCount(song))).join('');
     const recentCards = recent.map((song, index) => songCard(song, songs.indexOf(song), songLetter(song), escapeHtml, songHistory.getCount(song), true, index + 1)).join('');
-    return { favorites, html: `<div class="content-card favorites-card"><div class="help-header"><div><h1>☆ Favorite Songs</h1><p>${favorites.length} song${favorites.length === 1 ? '' : 's'} selected for this session.</p></div><div class="favorites-header-actions"><button class="btn btn-primary request-songs-btn" onclick="showPersonalSongPage()" title="Add your own songs">✉️ Add Your Own Songs</button><button class="btn btn-primary" onclick="showHome()" title="Return to the song list">🏠 Home</button></div></div>${cards ? `<div class="directory-songs-grid">${cards}</div>` : '<p class="favorites-empty">No favorite songs yet. Open a song and tap ☆ to add it here.</p>'}<section class="recent-songs-section"><h2>Recently Opened</h2>${recentCards ? `<div class="directory-songs-grid">${recentCards}</div>` : '<p class="favorites-empty">Open songs to build your recent list.</p>'}</section></div>` };
+    return { favorites, html: `<div class="content-card favorites-card"><div class="help-header"><div><h1>☆ Favorite Songs</h1><p>${favorites.length} song${favorites.length === 1 ? '' : 's'} saved as favorites on this device.</p></div><div class="favorites-header-actions"><button class="btn btn-primary request-songs-btn" onclick="showPersonalSongPage()" title="Add your own songs">✉️ Add Your Own Songs</button><button class="btn btn-primary" onclick="showHome()" title="Return to the song list">🏠 Home</button></div></div>${cards ? `<div class="directory-songs-grid">${cards}</div>` : '<p class="favorites-empty">No favorite songs yet. Open a song and tap ☆ to add it here.</p>'}<section class="recent-songs-section"><h2>Recently Opened</h2>${recentCards ? `<div class="directory-songs-grid">${recentCards}</div>` : '<p class="favorites-empty">Open songs to build your recent list.</p>'}</section></div>` };
 }
