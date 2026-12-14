@@ -18,7 +18,7 @@ export function createSongDirectoryController({ getSongs, getCurrentSongIndex, g
             item.className = `song-item ${originalIndex === getCurrentSongIndex() && getCurrentSongIndex() !== -1 ? 'active' : ''}`;
             item.dataset.songIndex = String(originalIndex);
             item.onclick = () => selectSong(originalIndex);
-            item.innerHTML = `<div class="song-item-title">${escapeHtml(song.title)}</div><div class="song-meta-info">${capoMeta}${genreMeta}${singerMeta}</div>`;
+            item.innerHTML = `<div class="song-item-title">${escapeHtml(song.title)}</div><div class="song-meta-info">${singerMeta}${genreMeta}${capoMeta}</div>`;
             songList.appendChild(item);
         });
     }

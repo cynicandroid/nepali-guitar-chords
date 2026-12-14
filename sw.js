@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nepali-guitar-chords-v26';
+const CACHE_NAME = 'nepali-guitar-chords-v1.1';
 const TANPURA_CACHE_NAME = 'nepali-guitar-chords-tanpura-v1';
 const APP_SHELL = [
     './',

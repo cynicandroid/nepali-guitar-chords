@@ -2544,6 +2544,162 @@
     ]
   },
   {
+    "title": "Bheda Ko Unn Jasto",
+    "filename": "Bheda_Ko_Unn_Jasto.md",
+    "capo": "None",
+    "genre": "Party",
+    "strumming": "D UD D D DD",
+    "key": "F",
+    "singer": "Nepathya",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": " F          Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Ho Ho Ho Ho Ho X3"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Aakasha Bata Ke Udi Aayo X2"
+      },
+      {
+        "text": "E\t\t\t\t\t\t\t\t Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Bhedako Una Jasto Bhedako Una Jasto X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Mayako Foto mai Khichi Lanchha X2"
+      },
+      {
+        "text": "E                                  Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Purneko Juna Jasto Purneko Juna Jasto X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "F           Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Ho Ho Ho Ho Ho X2 "
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Hiuko Dharsoo Paglera Aayo X2"
+      },
+      {
+        "text": "E",
+        "is_chord": true
+      },
+      {
+        "text": "Cauriko dudh Jasto ho ho .. X4"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Aajko Sait mai Boki Aauchu X2"
+      },
+      {
+        "text": "E                                  Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Julkeko Gham Jasto Julkeko Gham Jasto"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " F          Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Ho Ho Ho Ho Ho X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Danfele Vanchha Korali Lyayo X2"
+      },
+      {
+        "text": "E                              Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Bukiko Ful Jasto Bukiko Ful Jasto X2"
+      },
+      {
+        "text": "Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Dhungako Murti Ma Khoji Janchhu"
+      },
+      {
+        "text": "E",
+        "is_chord": true
+      },
+      {
+        "text": "Timrai Rupa Jasto"
+      },
+      {
+        "text": "E                                Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Timrai Rupa Jasto Timrai Rupa Jasto"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "F           Bm",
+        "is_chord": true
+      },
+      {
+        "text": "Ho Ho Ho Ho Ho X4"
+      }
+    ]
+  },
+  {
     "title": "Bidesh Jane Mayalu Timilai",
     "filename": "Bidesh_Jane_Mayalu_Timilai.md",
     "capo": "none",
@@ -3021,6 +3177,312 @@
       },
       {
         "text": "X"
+      }
+    ]
+  },
+  {
+    "title": "Bir Gorkhali",
+    "filename": "Bir_Gorkhali.md",
+    "capo": "None",
+    "genre": "Party",
+    "strumming": "DDUDU",
+    "key": "D",
+    "singer": "Mantra",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "A           D",
+        "is_chord": true
+      },
+      {
+        "text": "Gorkhali Ko Choro Hu Ma"
+      },
+      {
+        "text": "A           D",
+        "is_chord": true
+      },
+      {
+        "text": "Gorkhe Mero Naam"
+      },
+      {
+        "text": "A         D",
+        "is_chord": true
+      },
+      {
+        "text": "Aai Lagne Saturko"
+      },
+      {
+        "text": "A             D",
+        "is_chord": true
+      },
+      {
+        "text": "Ma Garchu Kam Tamam"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "D          E",
+        "is_chord": true
+      },
+      {
+        "text": "Itihas Paltai Hera"
+      },
+      {
+        "text": "A  G#        F#m",
+        "is_chord": true
+      },
+      {
+        "text": "Ya Purlhalai Sodha"
+      },
+      {
+        "text": "B       D          E",
+        "is_chord": true
+      },
+      {
+        "text": "Jitekai Chau Sansarlai"
+      },
+      {
+        "text": "D       E",
+        "is_chord": true
+      },
+      {
+        "text": "Aru Ko Jastai"
+      },
+      {
+        "text": "A     G#      F#m",
+        "is_chord": true
+      },
+      {
+        "text": "Dukha Cha Hamilai"
+      },
+      {
+        "text": "B          D",
+        "is_chord": true
+      },
+      {
+        "text": "Nirdayi Ta Hoinau"
+      },
+      {
+        "text": "     E",
+        "is_chord": true
+      },
+      {
+        "text": "Hami Pani"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "D   C#m    Bm        E",
+        "is_chord": true
+      },
+      {
+        "text": "Bir Bir Bir Gorkhali"
+      },
+      {
+        "text": "D   C#m    Bm       A   E",
+        "is_chord": true
+      },
+      {
+        "text": "Bir Bir Bir Gorkhali.."
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "A           D",
+        "is_chord": true
+      },
+      {
+        "text": "Pahada Ko Choro Hu Ma"
+      },
+      {
+        "text": "A           D",
+        "is_chord": true
+      },
+      {
+        "text": "Gorkhe Mero Naam"
+      },
+      {
+        "text": "A           D",
+        "is_chord": true
+      },
+      {
+        "text": "Kaile Pani Kaile Gham"
+      },
+      {
+        "text": "A           D",
+        "is_chord": true
+      },
+      {
+        "text": "Khole Sisnu Hamro Maam"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "D          E",
+        "is_chord": true
+      },
+      {
+        "text": "Aangalchu Jati Lai"
+      },
+      {
+        "text": "A  G#        F#m",
+        "is_chord": true
+      },
+      {
+        "text": "Sangeet Ra Sanskar Lai"
+      },
+      {
+        "text": "B         D          E",
+        "is_chord": true
+      },
+      {
+        "text": "Garva Cha Malai Aafnai Panma"
+      },
+      {
+        "text": "D       E",
+        "is_chord": true
+      },
+      {
+        "text": "Gauchu Pahadaima"
+      },
+      {
+        "text": "A     G#        F#m",
+        "is_chord": true
+      },
+      {
+        "text": "Deusi Ra Bhailo Ma"
+      },
+      {
+        "text": "B       D                E",
+        "is_chord": true
+      },
+      {
+        "text": "Maato Ko Maya Chadai Cha Ni"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "D   C#m    Bm        E",
+        "is_chord": true
+      },
+      {
+        "text": "Bir Bir Bir Gorkhali"
+      },
+      {
+        "text": "D   C#m    Bm       A   E",
+        "is_chord": true
+      },
+      {
+        "text": "Bir Bir Bir Gorkhali"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "A           D",
+        "is_chord": true
+      },
+      {
+        "text": "Gorkhali Ko Choro Hu Ma"
+      },
+      {
+        "text": "A           D",
+        "is_chord": true
+      },
+      {
+        "text": "Gorkhe Mero Naam"
+      },
+      {
+        "text": "A           D",
+        "is_chord": true
+      },
+      {
+        "text": "Aai Lagne Saturko"
+      },
+      {
+        "text": "A           D",
+        "is_chord": true
+      },
+      {
+        "text": "Ma Garchu Kam Tamam"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "D          E",
+        "is_chord": true
+      },
+      {
+        "text": "Itihas Paltai Hera"
+      },
+      {
+        "text": "A  G#        F#m",
+        "is_chord": true
+      },
+      {
+        "text": "Ya Purkhalai Sodha"
+      },
+      {
+        "text": "B       D          E",
+        "is_chord": true
+      },
+      {
+        "text": "Jitekai Chau Sansarlai"
+      },
+      {
+        "text": "D          E",
+        "is_chord": true
+      },
+      {
+        "text": "Aru Ko Jasti"
+      },
+      {
+        "text": "A  G#        F#m",
+        "is_chord": true
+      },
+      {
+        "text": "Dukha Cha Hamilai"
+      },
+      {
+        "text": "Ya Purkhalai Sodha"
+      },
+      {
+        "text": "B       D",
+        "is_chord": true
+      },
+      {
+        "text": "Nirdayi Ta Chainau"
+      },
+      {
+        "text": "     E",
+        "is_chord": true
+      },
+      {
+        "text": "Hami Pani"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "D       Bm        E",
+        "is_chord": true
+      },
+      {
+        "text": "Bir Bir Bir Gorkhali"
+      },
+      {
+        "text": "D       E         A",
+        "is_chord": true
+      },
+      {
+        "text": "Bir Bir Bir Gorkhali"
       }
     ]
   },
@@ -5533,6 +5995,275 @@
       },
       {
         "text": "Malai ma jastai maya chaincha] X2"
+      }
+    ]
+  },
+  {
+    "title": "Chhekyo Chhekyo",
+    "filename": "Chhekyo_Chhekyo.md",
+    "capo": "None",
+    "genre": "Party Campfire",
+    "strumming": "D DU UDU",
+    "key": "E",
+    "singer": "Nepathya",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "E      B7      E      B7",
+        "is_chord": true
+      },
+      {
+        "text": "Chekyo Chekyo, Deurali Danda"
+      },
+      {
+        "text": "A               E",
+        "is_chord": true
+      },
+      {
+        "text": "Hussu ra kuhiro le"
+      },
+      {
+        "text": "E       B7      E        B7",
+        "is_chord": true
+      },
+      {
+        "text": "Chodena kahile, jaha gaye pani"
+      },
+      {
+        "text": "A              E",
+        "is_chord": true
+      },
+      {
+        "text": "Maya ko duhiro le"
+      },
+      {
+        "text": "E                 A ",
+        "is_chord": true
+      },
+      {
+        "text": "Jhyalei ma baseraaa - la hai!"
+      },
+      {
+        "text": "E",
+        "is_chord": true
+      },
+      {
+        "text": "jiskaunu pardeina"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "E      B7      E      B7",
+        "is_chord": true
+      },
+      {
+        "text": "Chekyo Chekyo, Deurali Danda"
+      },
+      {
+        "text": "A               E",
+        "is_chord": true
+      },
+      {
+        "text": "Hussu ra kuhiro le"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "E",
+        "is_chord": true
+      },
+      {
+        "text": "Jharna ko paani, k saaro chiso"
+      },
+      {
+        "text": "F#m            E",
+        "is_chord": true
+      },
+      {
+        "text": "Gala nai chisaune"
+      },
+      {
+        "text": "A",
+        "is_chord": true
+      },
+      {
+        "text": "Bo Bo Bo"
+      },
+      {
+        "text": "E",
+        "is_chord": true
+      },
+      {
+        "text": "Jharna ko paani, k saaro chiso"
+      },
+      {
+        "text": "F#m            E",
+        "is_chord": true
+      },
+      {
+        "text": "Gala nai chisaune"
+      },
+      {
+        "text": "E",
+        "is_chord": true
+      },
+      {
+        "text": "Maya ko boli ke saro mitho"
+      },
+      {
+        "text": "F#m            E  B  A",
+        "is_chord": true
+      },
+      {
+        "text": "Mutu nai bijhaune ho ho"
+      },
+      {
+        "text": "A              E",
+        "is_chord": true
+      },
+      {
+        "text": "Mutu nei bijhaune"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "E      B7      E      B7",
+        "is_chord": true
+      },
+      {
+        "text": "Chekyo Chekyo, Deurali Danda"
+      },
+      {
+        "text": "A               E",
+        "is_chord": true
+      },
+      {
+        "text": "Hussu ra kuhiro le"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "E",
+        "is_chord": true
+      },
+      {
+        "text": "Godhuli Sanjhma Nyauli Gauche"
+      },
+      {
+        "text": "F#m         E",
+        "is_chord": true
+      },
+      {
+        "text": "Biraha vakeima"
+      },
+      {
+        "text": "A",
+        "is_chord": true
+      },
+      {
+        "text": "Bo Bo Bo"
+      },
+      {
+        "text": "E",
+        "is_chord": true
+      },
+      {
+        "text": "Godhuli Sanjhma Nyauli Gauche"
+      },
+      {
+        "text": "F#m         E",
+        "is_chord": true
+      },
+      {
+        "text": "Biraha vakeima"
+      },
+      {
+        "text": "E",
+        "is_chord": true
+      },
+      {
+        "text": "Dil basyo lau na, hasilo muhaar"
+      },
+      {
+        "text": "F#             E  B  A",
+        "is_chord": true
+      },
+      {
+        "text": "Gajalu aankhai ma ho ho"
+      },
+      {
+        "text": "A             E",
+        "is_chord": true
+      },
+      {
+        "text": "Gajalu aankai ma"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "E      B7      E      B7",
+        "is_chord": true
+      },
+      {
+        "text": "Chekyo Chekyo, Deurali Danda"
+      },
+      {
+        "text": "A               E",
+        "is_chord": true
+      },
+      {
+        "text": "Hussu ra kuhiro le"
+      },
+      {
+        "text": "E       B7      E        B7",
+        "is_chord": true
+      },
+      {
+        "text": "Chodena kahile, jaha gaye pani"
+      },
+      {
+        "text": "A              E",
+        "is_chord": true
+      },
+      {
+        "text": "Maya ko duhiro le"
+      },
+      {
+        "text": "E                 A         ",
+        "is_chord": true
+      },
+      {
+        "text": "Jhyalei ma baseraaa - la hai!"
+      },
+      {
+        "text": "E",
+        "is_chord": true
+      },
+      {
+        "text": "jiskaunu pardeina"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "E      B7      E      B7",
+        "is_chord": true
+      },
+      {
+        "text": "Chekyo Chekyo, Deurali Danda"
+      },
+      {
+        "text": "A               E",
+        "is_chord": true
+      },
+      {
+        "text": "Hussu ra kuhiro le"
       }
     ]
   },
@@ -9271,6 +10002,158 @@
       },
       {
         "text": "ahile aba phool bhayo"
+      }
+    ]
+  },
+  {
+    "title": "Duita Phool",
+    "filename": "Duita_Phool.md",
+    "capo": "1st Fret",
+    "genre": "Campfire",
+    "strumming": "N/A",
+    "key": "C",
+    "singer": "Narayan Gopal",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "C                        Am   C",
+        "is_chord": true
+      },
+      {
+        "text": "दुइटा फुल देउरालीमा साथै राख्यौं जस्तो लाग्छ"
+      },
+      {
+        "text": "        Am     C         Am   C",
+        "is_chord": true
+      },
+      {
+        "text": "कतै टाढा जाँदा खेरी सँगै हिँड्यौं जस्तो लाग्छ"
+      },
+      {
+        "text": "C                        Am   C",
+        "is_chord": true
+      },
+      {
+        "text": "देखें जस्तो पनि लाग्छ बोलेँ जस्तो पनि लाग्छ"
+      },
+      {
+        "text": "        Am     C         Am   C",
+        "is_chord": true
+      },
+      {
+        "text": "कतै टाढा जाँदा खेरी सँगै हिँड्यौं जस्तो लाग्छ"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "दुइटा फुल देउरालीमा"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C                      F  G",
+        "is_chord": true
+      },
+      {
+        "text": "गुलाफको तरेलीमा शीतको थोपा परे जस्तो"
+      },
+      {
+        "text": "C        D     C",
+        "is_chord": true
+      },
+      {
+        "text": "टल्किने त्यो निधारमा पसिना"
+      },
+      {
+        "text": "C                F       G",
+        "is_chord": true
+      },
+      {
+        "text": "सुकाइ दिएँ जस्तो लाग्छ पात हम्की पीपलको"
+      },
+      {
+        "text": "C      D       C",
+        "is_chord": true
+      },
+      {
+        "text": "बिसौनीमा जिन्दगीको पसिना"
+      },
+      {
+        "text": "C                     Am   C",
+        "is_chord": true
+      },
+      {
+        "text": "लत्रेका ती परेलीको सम्झना छ जस्तै लाग्छ"
+      },
+      {
+        "text": "C                      Am   C",
+        "is_chord": true
+      },
+      {
+        "text": "कतै टाढा जाँदा खेरी सँगै हिँड्यौं जस्तो लाग्छ"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "दुइटा फुल देउरालीमा"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C                       F    G",
+        "is_chord": true
+      },
+      {
+        "text": "राती फुल्ने फुल टिपी सिउरी दिएँ जस्तो लाग्छ"
+      },
+      {
+        "text": "C      D       C",
+        "is_chord": true
+      },
+      {
+        "text": "कुनै रात बसेको त्यो बासमा"
+      },
+      {
+        "text": "C               F      G",
+        "is_chord": true
+      },
+      {
+        "text": "ओत मुनि आकासको छायाँ मुनि धरतीको"
+      },
+      {
+        "text": "       Am      C",
+        "is_chord": true
+      },
+      {
+        "text": "रात मुनि बसेको त्यो बासमा"
+      },
+      {
+        "text": "C                       Am   C",
+        "is_chord": true
+      },
+      {
+        "text": "बिर्से बिर्से जस्तो लाग्छ सम्झे सम्झे जस्तो लाग्छ"
+      },
+      {
+        "text": "        Am      C       Am   C",
+        "is_chord": true
+      },
+      {
+        "text": "कतै टाढा जाँदा खेरी सँगै हिँड्यौं जस्तो लाग्छ"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "दुइटा फुल देउरालीमा"
       }
     ]
   },
@@ -31894,6 +32777,278 @@
     ]
   },
   {
+    "title": "Pokhiyera Gham Ko Jhulka",
+    "filename": "Pokhiyera_Gham_Ko_Jhulka (1).md",
+    "capo": "None",
+    "genre": "Campfire",
+    "strumming": "D DUDU",
+    "key": "D",
+    "singer": "Narayan Gopal",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "D                 G        D",
+        "is_chord": true
+      },
+      {
+        "text": "pokhiyera gham ko jhulka aaa"
+      },
+      {
+        "text": "D              G",
+        "is_chord": true
+      },
+      {
+        "text": "bhari sanghara ma"
+      },
+      {
+        "text": "G                 D",
+        "is_chord": true
+      },
+      {
+        "text": "timro zindagi ko dhoka"
+      },
+      {
+        "text": "G           D",
+        "is_chord": true
+      },
+      {
+        "text": "kholu kholu lagchha hai"
+      },
+      {
+        "text": "D     G     C        D",
+        "is_chord": true
+      },
+      {
+        "text": "Kholu kholu laagchha hai"
+      },
+      {
+        "text": "D",
+        "is_chord": true
+      },
+      {
+        "text": "sayepatri phoola tipdai"
+      },
+      {
+        "text": "D            G",
+        "is_chord": true
+      },
+      {
+        "text": "fakri aagana ma"
+      },
+      {
+        "text": "G         D",
+        "is_chord": true
+      },
+      {
+        "text": "batasa ko bhaka tipi"
+      },
+      {
+        "text": "G          D",
+        "is_chord": true
+      },
+      {
+        "text": "bolu bolu lagchha hai"
+      },
+      {
+        "text": "D    G     C      D",
+        "is_chord": true
+      },
+      {
+        "text": "bolu bolu lagchha hai"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "D C D C D C G",
+        "is_chord": true
+      },
+      {
+        "text": "G G",
+        "is_chord": true
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G          D",
+        "is_chord": true
+      },
+      {
+        "text": "kati kati aankha haru"
+      },
+      {
+        "text": "D              G",
+        "is_chord": true
+      },
+      {
+        "text": "bato chhekna aauchhan"
+      },
+      {
+        "text": "G         D    C",
+        "is_chord": true
+      },
+      {
+        "text": "pareli ma baas magna"
+      },
+      {
+        "text": "C           D",
+        "is_chord": true
+      },
+      {
+        "text": "kati aakha dhauchhan"
+      },
+      {
+        "text": "D",
+        "is_chord": true
+      },
+      {
+        "text": "yeti dherai manish ka"
+      },
+      {
+        "text": "D            G",
+        "is_chord": true
+      },
+      {
+        "text": "yeti dherai aakha haru"
+      },
+      {
+        "text": "G           D",
+        "is_chord": true
+      },
+      {
+        "text": "malai bhane timrai aakha"
+      },
+      {
+        "text": "G          D",
+        "is_chord": true
+      },
+      {
+        "text": "roju roju lagchha hai"
+      },
+      {
+        "text": "D    G     C      D",
+        "is_chord": true
+      },
+      {
+        "text": "roju roju lagchha hai"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "D C D C D C G",
+        "is_chord": true
+      },
+      {
+        "text": "G G",
+        "is_chord": true
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G        D",
+        "is_chord": true
+      },
+      {
+        "text": "udu udu lagchha kina"
+      },
+      {
+        "text": "D              G",
+        "is_chord": true
+      },
+      {
+        "text": "pwankha kahile palayo"
+      },
+      {
+        "text": "G         D    C",
+        "is_chord": true
+      },
+      {
+        "text": "man ko santa talau ko"
+      },
+      {
+        "text": "C           D",
+        "is_chord": true
+      },
+      {
+        "text": "pani kasle chalayo"
+      },
+      {
+        "text": "D",
+        "is_chord": true
+      },
+      {
+        "text": "aafai lai thaha chhaina"
+      },
+      {
+        "text": "D            G",
+        "is_chord": true
+      },
+      {
+        "text": "kaslai thaha hola"
+      },
+      {
+        "text": "G          D",
+        "is_chord": true
+      },
+      {
+        "text": "tesaile ta timi sita"
+      },
+      {
+        "text": "G           D",
+        "is_chord": true
+      },
+      {
+        "text": "sodhu sodhu lagchha hai"
+      },
+      {
+        "text": "D     G     C       D",
+        "is_chord": true
+      },
+      {
+        "text": "sodhu sodhu lagchha hai"
+      },
+      {
+        "text": "D                 G       D",
+        "is_chord": true
+      },
+      {
+        "text": "pokhiyera gham ko jhulka aaa"
+      },
+      {
+        "text": "D              G",
+        "is_chord": true
+      },
+      {
+        "text": "bhari sanghara ma"
+      },
+      {
+        "text": "G                D",
+        "is_chord": true
+      },
+      {
+        "text": "timro zindagi ko dhoka"
+      },
+      {
+        "text": "G           D",
+        "is_chord": true
+      },
+      {
+        "text": "kholu kholu lagchha hai"
+      },
+      {
+        "text": "D     G     C        D",
+        "is_chord": true
+      },
+      {
+        "text": "Kholu kholu laagchha hai"
+      }
+    ]
+  },
+  {
     "title": "Prem Patra",
     "filename": "Prem_Patra.md",
     "capo": "None",
@@ -40270,6 +41425,174 @@
     ]
   },
   {
+    "title": "Taal ko Pani",
+    "filename": "Taal_ko_Pani.md",
+    "capo": "None",
+    "genre": "Party",
+    "strumming": "D U DDU",
+    "key": "B",
+    "singer": "Nepathya",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": " B                  C#m",
+        "is_chord": true
+      },
+      {
+        "text": "Taal ko Pani Machile khani"
+      },
+      {
+        "text": "B           G#m       B",
+        "is_chord": true
+      },
+      {
+        "text": "pirem sita jane ki najane"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " B           C#m         G#m          B",
+        "is_chord": true
+      },
+      {
+        "text": "Aago Nachne Banchari ta Aakasai Ko Baja"
+      },
+      {
+        "text": " B           C#m          G#m         B",
+        "is_chord": true
+      },
+      {
+        "text": "Jugau Bhayo Pirem Bhako Balla Bhete Aaja"
+      },
+      {
+        "text": " B           C#m         G#m          B",
+        "is_chord": true
+      },
+      {
+        "text": "Sunko Authi Sirabandi Sabai Li Aaula"
+      },
+      {
+        "text": " B           C#m         G#m          B",
+        "is_chord": true
+      },
+      {
+        "text": "Ghata Lage Nepal Jada Rin Kadi Tiraula"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "B                       C#m",
+        "is_chord": true
+      },
+      {
+        "text": "Taal ko Pani Machile khani"
+      },
+      {
+        "text": "B                       G#m       B",
+        "is_chord": true
+      },
+      {
+        "text": "pirem sita jane ki najane"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " B           C#m         G#m          B",
+        "is_chord": true
+      },
+      {
+        "text": "Satya Jugko Chulo Chamko Kali Yugko Salai"
+      },
+      {
+        "text": " B           C#m         G#m          B",
+        "is_chord": true
+      },
+      {
+        "text": "Rat ko Nind Dinko Surta Sadhya Chhaina Malai"
+      },
+      {
+        "text": " B           C#m         G#m          B",
+        "is_chord": true
+      },
+      {
+        "text": "Fulpati ra Deurali Lai Bhakal Gari Aaye"
+      },
+      {
+        "text": " B           C#m         G#m          B",
+        "is_chord": true
+      },
+      {
+        "text": "Jyan Ko Maya Pau Bhani Kasam Maile Khaye"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Hey,"
+      },
+      {
+        "text": "B                       C#m",
+        "is_chord": true
+      },
+      {
+        "text": "Taal ko Pani Machile khani"
+      },
+      {
+        "text": "B                       G#m       B",
+        "is_chord": true
+      },
+      {
+        "text": "pirem sita jane ki najane"
+      },
+      {
+        "text": "B                       C#m",
+        "is_chord": true
+      },
+      {
+        "text": "Taal ko Pani Machile khani"
+      },
+      {
+        "text": "B                       G#m       B",
+        "is_chord": true
+      },
+      {
+        "text": "pirem sita jane ki najane"
+      },
+      {
+        "text": "B                       E",
+        "is_chord": true
+      },
+      {
+        "text": "La hai Uthyo Basyo Uthyo"
+      },
+      {
+        "text": "B                        E",
+        "is_chord": true
+      },
+      {
+        "text": "La hai Uthyo Basyo Uthyo"
+      },
+      {
+        "text": "B      E    B   E",
+        "is_chord": true
+      },
+      {
+        "text": "La hai Uthyo Basyo"
+      },
+      {
+        "text": "B  E   B   E",
+        "is_chord": true
+      },
+      {
+        "text": "La hai Uthyo Basyo Uthyo"
+      }
+    ]
+  },
+  {
     "title": "Take It Easy - Eagles_",
     "filename": "Take_It_Easy_-_Eagles_.md",
     "capo": "None",
@@ -45443,6 +46766,108 @@
       },
       {
         "text": "Yeh Jeevan Hai…"
+      }
+    ]
+  },
+  {
+    "title": "Yeti Chokho Yeti Mitho",
+    "filename": "Yeti_Chokho_Yeti_Mitho.md",
+    "capo": "None",
+    "genre": "Campfire",
+    "strumming": "DUDU UDU",
+    "key": "F#",
+    "singer": "Narayan Gopal",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "  F#                         C#",
+        "is_chord": true
+      },
+      {
+        "text": "[यति चोखो यति मिठो दिउला तिमीलाइ माया "
+      },
+      {
+        "text": "C#                  F#",
+        "is_chord": true
+      },
+      {
+        "text": "बिर्सने छ्न साराले पुराना प्रेमका कथा ] X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "D#m                F#",
+        "is_chord": true
+      },
+      {
+        "text": "[मेरो सारा जिवन सबॆ तिमीलाई "
+      },
+      {
+        "text": "F#                 D#m  F#",
+        "is_chord": true
+      },
+      {
+        "text": "मिठा मिठा क्षनहरु सबॆ तिमीलाई ]X2 "
+      },
+      {
+        "text": "D#m                    F#",
+        "is_chord": true
+      },
+      {
+        "text": "मेरो खुशि मेरो सुख सबॆ सबॆ तिमीलाई "
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "F#       D#m    C#    F#",
+        "is_chord": true
+      },
+      {
+        "text": "यति चोखो, ahaaa hahaa ho ho"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " F#             C#",
+        "is_chord": true
+      },
+      {
+        "text": "[आखा भित्र बस्नु तिमी छातीमा निदाउनु "
+      },
+      {
+        "text": "C#                 F#",
+        "is_chord": true
+      },
+      {
+        "text": "सपनीमा पनि मलाइ सुस्तरी चिहाउनु] X2 "
+      },
+      {
+        "text": "D#m                    F#",
+        "is_chord": true
+      },
+      {
+        "text": "सधॆ सधॆ तिमी मेरी माया बनि आउनु आउनु "
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " F#                         C#",
+        "is_chord": true
+      },
+      {
+        "text": "[यति चोखो यति मिठो दिउला तिमीलाइ माया "
+      },
+      {
+        "text": "C#                  F#",
+        "is_chord": true
+      },
+      {
+        "text": "बिर्सने छ्न साराले पुराना प्रेमका कथा] X2"
       }
     ]
   },

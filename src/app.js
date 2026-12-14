@@ -487,7 +487,7 @@ function selectSong(index, sourceLetter = null) {
     transposeOffset = 0;
     stopStrummingPlayer();
     stopDrumMachine();
-    document.getElementById('transposeDisplay').innerText = `Key: 0`;
+    document.getElementById('transposeDisplay').innerText = `Transpose: 0`;
     document.getElementById('viewerHeader').style.display = 'flex';
     
     const items = document.querySelectorAll('.song-item');
@@ -610,7 +610,7 @@ function adjustStrumBpm(delta) { strummingController.adjustBpm(delta); }
 
 function transpose(semitones) {
     transposeOffset += semitones;
-    document.getElementById('transposeDisplay').innerText = `Key: ${transposeOffset > 0 ? '+' + transposeOffset : transposeOffset}`;
+    document.getElementById('transposeDisplay').innerText = `Transpose: ${transposeOffset > 0 ? '+' + transposeOffset : transposeOffset}`;
     renderCurrentSong();
 }
 
