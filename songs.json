@@ -11778,6 +11778,280 @@
     ]
   },
   {
+    "title": "Flirty Maya",
+    "filename": "Flirty_Maya.md",
+    "capo": "None",
+    "genre": "Party",
+    "strumming": "D U DDU",
+    "key": "G",
+    "singer": "Neetesh Jung Kunwar",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "     G",
+        "is_chord": true
+      },
+      {
+        "text": "Timro Rangin Tyo Bhittama"
+      },
+      {
+        "text": " G                            Cadd9",
+        "is_chord": true
+      },
+      {
+        "text": "Mero Black And White Photo Timi Tasana"
+      },
+      {
+        "text": "D                         Cadd9",
+        "is_chord": true
+      },
+      {
+        "text": "Mero Koini Nahasne Chutkilama"
+      },
+      {
+        "text": "                      G",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Murchha Pari Hasana"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Gauna Audaina Malai"
+      },
+      {
+        "text": "                       Cadd9",
+        "is_chord": true
+      },
+      {
+        "text": "Tei Ni Timi Chham Chhami Nachhana"
+      },
+      {
+        "text": "       D                  Cadd9",
+        "is_chord": true
+      },
+      {
+        "text": "Teti Patali Ta Chainau Halka Boso Lagya"
+      },
+      {
+        "text": "               G",
+        "is_chord": true
+      },
+      {
+        "text": "Kammar Bhayeni Vachana"
+      },
+      {
+        "text": "               D",
+        "is_chord": true
+      },
+      {
+        "text": "Ma Pare Pachi Timro"
+      },
+      {
+        "text": "      Cadd9        D            G",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Pani Halka Yeta Tira Herideuna"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Hey Rella Garya Hoina Maile"
+      },
+      {
+        "text": " G                         Cadd9",
+        "is_chord": true
+      },
+      {
+        "text": "Timro Sabai Kura Ma Ta Mandiula"
+      },
+      {
+        "text": "        D                    Cadd9",
+        "is_chord": true
+      },
+      {
+        "text": "Timro Bhupu Mayalu le Dukha Diye"
+      },
+      {
+        "text": "                           G",
+        "is_chord": true
+      },
+      {
+        "text": "Teslai Ghar Mai Gayi Handiula"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Khanchu Matra Bhana Timi"
+      },
+      {
+        "text": "G                       Cadd9",
+        "is_chord": true
+      },
+      {
+        "text": "Hotel Ma Lagi j Ni Khandeula"
+      },
+      {
+        "text": "         D",
+        "is_chord": true
+      },
+      {
+        "text": "Dori Bhako Blouse Lagau Ani"
+      },
+      {
+        "text": "Cadd9                   G",
+        "is_chord": true
+      },
+      {
+        "text": "Pachi Pachi Ayii Dori Tandeula"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "               D",
+        "is_chord": true
+      },
+      {
+        "text": "Ma Pare Pachi Timro"
+      },
+      {
+        "text": "         Cadd9         D        G",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Pani Halka Yeta Tira Herideuna"
+      },
+      {
+        "text": "             D",
+        "is_chord": true
+      },
+      {
+        "text": "Sadhai Nai Pachi Timro"
+      },
+      {
+        "text": "        Cadd9          D       G",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Pani Halka Yeta Tira Herideuna"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Afnai Bauko Choro Huu Ma"
+      },
+      {
+        "text": "G                     Cadd9",
+        "is_chord": true
+      },
+      {
+        "text": "Haddi Todna Aucha Dil Tod dina"
+      },
+      {
+        "text": "         D",
+        "is_chord": true
+      },
+      {
+        "text": "Aula Badha Archan Jindagi Ma"
+      },
+      {
+        "text": "Cadd9                    G",
+        "is_chord": true
+      },
+      {
+        "text": "Tara Kaile Mukh Bhane Mod dina"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Holan Timi Sanga Afnai"
+      },
+      {
+        "text": "G                      Cadd9",
+        "is_chord": true
+      },
+      {
+        "text": "Atit Ka Kura Kaile Sodhdina"
+      },
+      {
+        "text": "           D               Cadd9",
+        "is_chord": true
+      },
+      {
+        "text": "Mero Pani Milon Bichod Ka Katha"
+      },
+      {
+        "text": "                      G",
+        "is_chord": true
+      },
+      {
+        "text": "Hami Sanga Kaile Jod Dina"
+      },
+      {
+        "text": "               D",
+        "is_chord": true
+      },
+      {
+        "text": "Ma Pare Pachi Timro"
+      },
+      {
+        "text": "        Cadd9           D      G",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Pani Halka Yeta Tira Herideuna"
+      },
+      {
+        "text": "             D",
+        "is_chord": true
+      },
+      {
+        "text": "Sadhai Nai Pachi Timro"
+      },
+      {
+        "text": "        Cadd9           D      G",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Pani Halka Yeta Tira Herideuna"
+      },
+      {
+        "text": "               D",
+        "is_chord": true
+      },
+      {
+        "text": "Ma Pare Pachi Timro"
+      },
+      {
+        "text": "          Cadd9       D    G",
+        "is_chord": true
+      },
+      {
+        "text": "Aaba Halka Yeta Tira Herideuna"
+      }
+    ]
+  },
+  {
     "title": "Fulbutte Sari",
     "filename": "Fulbutte_Sari.md",
     "capo": "None",
@@ -21853,6 +22127,330 @@
     ]
   },
   {
+    "title": "Kholai Khola Tirai Tir",
+    "filename": "Kholai_Khola_Tirai_Tir.md",
+    "capo": "5th Fret",
+    "genre": "Personal",
+    "strumming": "DUDU UDU",
+    "key": "C",
+    "singer": "Neetesh Jung Kunwar",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "C               C",
+        "is_chord": true
+      },
+      {
+        "text": "Navanda vandai, rasauchan aakhaa"
+      },
+      {
+        "text": "C                   C",
+        "is_chord": true
+      },
+      {
+        "text": "bujhina maile timro hridaya ko vakaa"
+      },
+      {
+        "text": "F               G             C",
+        "is_chord": true
+      },
+      {
+        "text": "jalan kina jaba timrai hunu sakina"
+      },
+      {
+        "text": "C                C",
+        "is_chord": true
+      },
+      {
+        "text": "khai k ko maata laagyo hai ma maa"
+      },
+      {
+        "text": "C                C",
+        "is_chord": true
+      },
+      {
+        "text": "ramna pughechu, timro dukha maa"
+      },
+      {
+        "text": "F                   G                C",
+        "is_chord": true
+      },
+      {
+        "text": "dosh kaslai diu, aafai lai rokna sakina"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Dm                     G",
+        "is_chord": true
+      },
+      {
+        "text": "aba pachuto ko vaari jokhera"
+      },
+      {
+        "text": "F                     G",
+        "is_chord": true
+      },
+      {
+        "text": "timro kura pachi chodera lage ma ta"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C                        F",
+        "is_chord": true
+      },
+      {
+        "text": "kholai khola tirai  tir  chautari ra virai vir"
+      },
+      {
+        "text": "Am",
+        "is_chord": true
+      },
+      {
+        "text": "mann ma cha peerai pir ho"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "vanne koslai"
+      },
+      {
+        "text": "C                  F",
+        "is_chord": true
+      },
+      {
+        "text": "balirahnu hai timi purnima ko joon jhai"
+      },
+      {
+        "text": "Am                          G",
+        "is_chord": true
+      },
+      {
+        "text": "yaatra hamro yahi nai tunge cha"
+      },
+      {
+        "text": "              C",
+        "is_chord": true
+      },
+      {
+        "text": "ki kaso gaine dai"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C              C",
+        "is_chord": true
+      },
+      {
+        "text": "chaheko timlai, hitai nai vari"
+      },
+      {
+        "text": "C                C",
+        "is_chord": true
+      },
+      {
+        "text": "aakha ko lobh le vaidyo mann pari"
+      },
+      {
+        "text": "F                 G                   C",
+        "is_chord": true
+      },
+      {
+        "text": "vagymani raichu, chaadi gaidenau hai sath"
+      },
+      {
+        "text": "C                  C",
+        "is_chord": true
+      },
+      {
+        "text": "pahileko galti mai hiddya vayehunthyo"
+      },
+      {
+        "text": "C                C",
+        "is_chord": true
+      },
+      {
+        "text": "na bhadkinthe ma na mutu tutthyo"
+      },
+      {
+        "text": "F            G                 C",
+        "is_chord": true
+      },
+      {
+        "text": "sacchidainan jhut boli bitayeka raat"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Dm                     G",
+        "is_chord": true
+      },
+      {
+        "text": "aba pachuto ko vaari jokhera"
+      },
+      {
+        "text": "F                     G",
+        "is_chord": true
+      },
+      {
+        "text": "tero kura pachi chodera lage ma ta"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C                  F",
+        "is_chord": true
+      },
+      {
+        "text": "kholai khola tirai chautari ra virai vir"
+      },
+      {
+        "text": "Am",
+        "is_chord": true
+      },
+      {
+        "text": "mann ma cha peerai pir ho"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "vanne koslai"
+      },
+      {
+        "text": "C                  F",
+        "is_chord": true
+      },
+      {
+        "text": "balirahnu hai timi purnima ko joon jhai"
+      },
+      {
+        "text": "Am                          G",
+        "is_chord": true
+      },
+      {
+        "text": "yaatra hamro yahi nai tunge cha"
+      },
+      {
+        "text": "              C",
+        "is_chord": true
+      },
+      {
+        "text": "ki kaso gaine dai"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C      Em            F",
+        "is_chord": true
+      },
+      {
+        "text": "sapani maa aauchau timi sajiyera"
+      },
+      {
+        "text": "            G      G7",
+        "is_chord": true
+      },
+      {
+        "text": "vanchau yi haat samai"
+      },
+      {
+        "text": "           C",
+        "is_chord": true
+      },
+      {
+        "text": "timarai hu ma"
+      },
+      {
+        "text": "C          Em          F",
+        "is_chord": true
+      },
+      {
+        "text": "yaad matra vo sangai bitayeka pal"
+      },
+      {
+        "text": "           G       G7           C",
+        "is_chord": true
+      },
+      {
+        "text": "feri tyo saath paauna kabil chu ra"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Dm                           G",
+        "is_chord": true
+      },
+      {
+        "text": "aba aafno khyal rakhnu hai timi"
+      },
+      {
+        "text": "  F                   G",
+        "is_chord": true
+      },
+      {
+        "text": "gajedi lai kalle bujhdine lage ma ta"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C                  F",
+        "is_chord": true
+      },
+      {
+        "text": "kholai khola tirai chautari ra virai vir"
+      },
+      {
+        "text": "Am",
+        "is_chord": true
+      },
+      {
+        "text": "mann ma cha peerai pir ho"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "vanne koslai"
+      },
+      {
+        "text": "C                  F",
+        "is_chord": true
+      },
+      {
+        "text": "balirahnu hai timi purnima ko joon jhai"
+      },
+      {
+        "text": "Am                          G",
+        "is_chord": true
+      },
+      {
+        "text": "yaatra hamro yahi nai tunge cha"
+      },
+      {
+        "text": "              C",
+        "is_chord": true
+      },
+      {
+        "text": "ki kaso gaine dai"
+      }
+    ]
+  },
+  {
     "title": "Khotang Jilla Diktel Bazara",
     "filename": "Khotang_Jilla_Diktel_Bazara.md",
     "capo": "None",
@@ -22284,6 +22882,266 @@
       },
       {
         "text": "  Oo oo-oo oo   (fade)"
+      }
+    ]
+  },
+  {
+    "title": "Komal Tyo Timro",
+    "filename": "Komal_Tyo_Timro.md",
+    "capo": "1st Fret",
+    "genre": "Campfire",
+    "strumming": "DD UUD D",
+    "key": "F",
+    "singer": "Sabin Rai",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "C          Em    F",
+        "is_chord": true
+      },
+      {
+        "text": "Komal tyo timro badan ma"
+      },
+      {
+        "text": "G         C",
+        "is_chord": true
+      },
+      {
+        "text": "Dhalna man lagyo"
+      },
+      {
+        "text": "Em              F     G",
+        "is_chord": true
+      },
+      {
+        "text": "Ekchin lai sara bhulera"
+      },
+      {
+        "text": "Dm       F          G",
+        "is_chord": true
+      },
+      {
+        "text": "Harauna malai ischa jagyo"
+      },
+      {
+        "text": "C          Em    F",
+        "is_chord": true
+      },
+      {
+        "text": "Khi kadam bhaye pani"
+      },
+      {
+        "text": " G         C",
+        "is_chord": true
+      },
+      {
+        "text": "Hidna man lagyo"
+      },
+      {
+        "text": "Em         F        G",
+        "is_chord": true
+      },
+      {
+        "text": "Timi sanga gahirai ma"
+      },
+      {
+        "text": "Dm       F          G",
+        "is_chord": true
+      },
+      {
+        "text": "Dubi herna ischa jagyo o ohaha"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "      F                   C",
+        "is_chord": true
+      },
+      {
+        "text": "Timro agaman he mero jiwan ma"
+      },
+      {
+        "text": "              G",
+        "is_chord": true
+      },
+      {
+        "text": "Beglai haso chadyo"
+      },
+      {
+        "text": "           Dm       F              G    F",
+        "is_chord": true
+      },
+      {
+        "text": "Hera mero ankha ma ispasta dekhne chau o yeah"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "Timro nam"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C          Em    F",
+        "is_chord": true
+      },
+      {
+        "text": "Suni dine daiba pani"
+      },
+      {
+        "text": "G         C",
+        "is_chord": true
+      },
+      {
+        "text": "bairo chainan hola"
+      },
+      {
+        "text": "Em              F     G",
+        "is_chord": true
+      },
+      {
+        "text": "Kasam cha mero timilai"
+      },
+      {
+        "text": "Dm       F          G",
+        "is_chord": true
+      },
+      {
+        "text": "Sath kahile chodne chuina"
+      },
+      {
+        "text": "C          Em    F",
+        "is_chord": true
+      },
+      {
+        "text": "Malai hasau ya ruwau"
+      },
+      {
+        "text": "G         C",
+        "is_chord": true
+      },
+      {
+        "text": "Farak parne chaina"
+      },
+      {
+        "text": "Em              F     G",
+        "is_chord": true
+      },
+      {
+        "text": "Chali sake pahilo kadam"
+      },
+      {
+        "text": "Dm       F          G",
+        "is_chord": true
+      },
+      {
+        "text": "Bachujenlai harne chaina"
+      },
+      {
+        "text": "F                   C                     G",
+        "is_chord": true
+      },
+      {
+        "text": "Timro maya ma dubeko chu yeti saro ki ekchin nadekhda"
+      },
+      {
+        "text": "           Dm       F              G       F",
+        "is_chord": true
+      },
+      {
+        "text": "Sara birano lagcha parichit thau pani    o yeah"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "Timi bina"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Cm                D#       A#        F",
+        "is_chord": true
+      },
+      {
+        "text": "Sukha hos ya dhukha timro sath paune chu"
+      },
+      {
+        "text": "Cm                  D#      A#",
+        "is_chord": true
+      },
+      {
+        "text": "Jahile timilai mero sath chahincha"
+      },
+      {
+        "text": "Cm                D#       A#        F",
+        "is_chord": true
+      },
+      {
+        "text": "Timilai jasto aru lai ma maya garna sakdina"
+      },
+      {
+        "text": "G#            A#    Gm",
+        "is_chord": true
+      },
+      {
+        "text": "Mero yehi ho antim sabda"
+      },
+      {
+        "text": "Cm                D#       A#        F",
+        "is_chord": true
+      },
+      {
+        "text": "Sukha hos ya dhukha timro sath paune chu"
+      },
+      {
+        "text": "Cm                  D#      A#",
+        "is_chord": true
+      },
+      {
+        "text": "Jahile timilai mero sath chahincha"
+      },
+      {
+        "text": "Cm                D#       A#        F",
+        "is_chord": true
+      },
+      {
+        "text": "Timilai jasto aru lai ma maya garna sakdina"
+      },
+      {
+        "text": "G#            A#    Gm",
+        "is_chord": true
+      },
+      {
+        "text": "Mero yehi ho antim sabda"
+      },
+      {
+        "text": "F                   C                     G",
+        "is_chord": true
+      },
+      {
+        "text": "Timro maya ma dubeko chu yeti saro ki ekchin nadekhda"
+      },
+      {
+        "text": "           Dm       F              G       F",
+        "is_chord": true
+      },
+      {
+        "text": "Sara birano lagcha parichit thau pani    o yeah"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "Timi bina"
       }
     ]
   },
@@ -24175,6 +25033,227 @@
       },
       {
         "text": "Euta jeevan [x2]"
+      }
+    ]
+  },
+  {
+    "title": "Ma Sansaar Jitne",
+    "filename": "Ma_Sansaar_Jitne.md",
+    "capo": "None",
+    "genre": "Party",
+    "strumming": "DD UUD DU",
+    "key": "E",
+    "singer": "Sabin Rai",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "   E                    C#m",
+        "is_chord": true
+      },
+      {
+        "text": "Ma sansaar jitne aat gardai chhu"
+      },
+      {
+        "text": "         A         B       E",
+        "is_chord": true
+      },
+      {
+        "text": "Matra timi mero saath basi deu"
+      },
+      {
+        "text": "   E                           C#m",
+        "is_chord": true
+      },
+      {
+        "text": "Bhabishya le gaaune geet ma rachdai chhu"
+      },
+      {
+        "text": "         A        B          E",
+        "is_chord": true
+      },
+      {
+        "text": "Matra timi sur ma taal milai deu"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "B       A          E",
+        "is_chord": true
+      },
+      {
+        "text": "Yehi ho aartha rachnu ko"
+      },
+      {
+        "text": "B          A      E",
+        "is_chord": true
+      },
+      {
+        "text": "Itihaas ma amar rahos"
+      },
+      {
+        "text": "B        A      E",
+        "is_chord": true
+      },
+      {
+        "text": "Timro ra mero kahani"
+      },
+      {
+        "text": "B",
+        "is_chord": true
+      },
+      {
+        "text": "Sadhai sadhai...."
+      },
+      {
+        "text": "     E                               C#m",
+        "is_chord": true
+      },
+      {
+        "text": "Jaba hidda hiddai thakchhu ma kahile kahi"
+      },
+      {
+        "text": "        A        B       E",
+        "is_chord": true
+      },
+      {
+        "text": "Tyeti bela mero aad bani deu"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "     E                      C#m",
+        "is_chord": true
+      },
+      {
+        "text": "Jindagi ko modma sochna sakina bhane"
+      },
+      {
+        "text": "        A     B          E",
+        "is_chord": true
+      },
+      {
+        "text": "Timro mitho bichar malai deu"
+      },
+      {
+        "text": "B       A         E",
+        "is_chord": true
+      },
+      {
+        "text": "Yehi ho artha bhannu ko"
+      },
+      {
+        "text": "B       A        E",
+        "is_chord": true
+      },
+      {
+        "text": "Sapana thulo chaina"
+      },
+      {
+        "text": "B       A       E",
+        "is_chord": true
+      },
+      {
+        "text": "Bilauna garna naparos"
+      },
+      {
+        "text": "B",
+        "is_chord": true
+      },
+      {
+        "text": "Jindagi ma...."
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "A                  B",
+        "is_chord": true
+      },
+      {
+        "text": "Sunaulo hamro bhabishya"
+      },
+      {
+        "text": "           A              B",
+        "is_chord": true
+      },
+      {
+        "text": "Saakaar hunchha malai bharosa chha"
+      },
+      {
+        "text": "   F                        Dm",
+        "is_chord": true
+      },
+      {
+        "text": "Ma harpal timro rakchhya garne chhu"
+      },
+      {
+        "text": "        A#       C          F",
+        "is_chord": true
+      },
+      {
+        "text": "Matra timi aatmabal bani deu"
+      },
+      {
+        "text": "   F                        Dm",
+        "is_chord": true
+      },
+      {
+        "text": "Bhabishya le gaaune geet ma rachdai chhu"
+      },
+      {
+        "text": "        A#           C         F",
+        "is_chord": true
+      },
+      {
+        "text": "Matra timi sur ma taal milai deu"
+      },
+      {
+        "text": "C         A#          F",
+        "is_chord": true
+      },
+      {
+        "text": "Yehi ho aartha rachnu ko"
+      },
+      {
+        "text": "C          A#        F",
+        "is_chord": true
+      },
+      {
+        "text": "Itihaas ma amar rahos"
+      },
+      {
+        "text": "C         A#        F",
+        "is_chord": true
+      },
+      {
+        "text": "Timro ra mero kahani"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "Sadhai sadhai...."
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "   F                    Dm",
+        "is_chord": true
+      },
+      {
+        "text": "Ma sansaar jitne aat gardai chhu"
+      },
+      {
+        "text": "       A#          C          F",
+        "is_chord": true
+      },
+      {
+        "text": "Matra timi mero saath basi deu"
       }
     ]
   },
@@ -26728,6 +27807,266 @@
       },
       {
         "text": "[Saajan saajan, saajan saajan] X2"
+      }
+    ]
+  },
+  {
+    "title": "Mercedes Benz",
+    "filename": "Mercedes_Benz.md",
+    "capo": "None",
+    "genre": "Party",
+    "strumming": "DDU UDU",
+    "key": "Am",
+    "singer": "Cobweb",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "Am         G",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Lai Maile Dekhe Ko"
+      },
+      {
+        "text": "Am         G",
+        "is_chord": true
+      },
+      {
+        "text": "Hijo Rati Sapani Ma"
+      },
+      {
+        "text": "Am                   G",
+        "is_chord": true
+      },
+      {
+        "text": "Parkhi Baseko Thiyou Timi"
+      },
+      {
+        "text": "Am                  G",
+        "is_chord": true
+      },
+      {
+        "text": "Kasai Ko Lagi Dobato Ma"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C                 D",
+        "is_chord": true
+      },
+      {
+        "text": "Khoji Hinde Bipani Ma,"
+      },
+      {
+        "text": "C                                   D",
+        "is_chord": true
+      },
+      {
+        "text": "Tara Maile Bhatauna Sakin Timi Lai"
+      },
+      {
+        "text": "C                    D",
+        "is_chord": true
+      },
+      {
+        "text": "Saayad Timi Bhete Ko Bhaye"
+      },
+      {
+        "text": "C                         D",
+        "is_chord": true
+      },
+      {
+        "text": "Ghumauna Lanthe"
+      },
+      {
+        "text": "Am",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Lai Mercedes Benz Ma"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "[Music- Solo part]"
+      },
+      {
+        "text": "Am/G  x8"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Am             G",
+        "is_chord": true
+      },
+      {
+        "text": "Sapani Ma Musuka Hansi"
+      },
+      {
+        "text": "Am                           G",
+        "is_chord": true
+      },
+      {
+        "text": "Kahan Gayou Timi Taxi Ma"
+      },
+      {
+        "text": "Am           G",
+        "is_chord": true
+      },
+      {
+        "text": "Bihani Ko Kiran Sangai"
+      },
+      {
+        "text": "Am                             G",
+        "is_chord": true
+      },
+      {
+        "text": "Khojna Hindchu Ma Kahan Kahan"
+      },
+      {
+        "text": "C                          D",
+        "is_chord": true
+      },
+      {
+        "text": "Bhetauna Sakina Maile"
+      },
+      {
+        "text": "C                          D",
+        "is_chord": true
+      },
+      {
+        "text": "Kahan Harayou Hawa Ko Lahar Sangai"
+      },
+      {
+        "text": "C                    D",
+        "is_chord": true
+      },
+      {
+        "text": "Saayad Timi Bhete Ko Bhaye"
+      },
+      {
+        "text": "C                         D",
+        "is_chord": true
+      },
+      {
+        "text": "Ghumauna Lanthe"
+      },
+      {
+        "text": "Am",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Lai Mercedes Benz Ma"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "[Music-Solo part]"
+      },
+      {
+        "text": "Am/G  x9"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Am             G",
+        "is_chord": true
+      },
+      {
+        "text": "Sapani Ma Musuka Hansi"
+      },
+      {
+        "text": "Am                           G",
+        "is_chord": true
+      },
+      {
+        "text": "Kahan Gayou Timi Taxi Ma"
+      },
+      {
+        "text": "Am           G",
+        "is_chord": true
+      },
+      {
+        "text": "Bihani Ko Kiran Sangai"
+      },
+      {
+        "text": "Am                             G",
+        "is_chord": true
+      },
+      {
+        "text": "Khojna Hindchu Ma Kahan Kahan"
+      },
+      {
+        "text": "Am         G",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Lai Maile Dekhe Ko"
+      },
+      {
+        "text": "Am         G",
+        "is_chord": true
+      },
+      {
+        "text": "Hijo Rati Sapani Ma"
+      },
+      {
+        "text": "Am                   G",
+        "is_chord": true
+      },
+      {
+        "text": "Parkhi Baseko Thiyou Timi"
+      },
+      {
+        "text": "Am                  G",
+        "is_chord": true
+      },
+      {
+        "text": "Kasai Ko Lagi Dobato Ma"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C                 D",
+        "is_chord": true
+      },
+      {
+        "text": "Khoji Hinde Bipani Ma,"
+      },
+      {
+        "text": "C                                   D",
+        "is_chord": true
+      },
+      {
+        "text": "Tara Maile Bhatauna Sakin Timi Lai"
+      },
+      {
+        "text": "C                    D",
+        "is_chord": true
+      },
+      {
+        "text": "Saayad Timi Bhete Ko Bhaye"
+      },
+      {
+        "text": "C                         D",
+        "is_chord": true
+      },
+      {
+        "text": "Ghumauna Lanthe"
+      },
+      {
+        "text": "Am",
+        "is_chord": true
+      },
+      {
+        "text": "Timi Lai Mercedes Benz Ma"
       }
     ]
   },
