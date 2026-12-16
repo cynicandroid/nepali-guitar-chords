@@ -1,5 +1,6 @@
-export function createTablaSamplePlayer({ sampleFiles, bolSamples, assetPath = 'assets/tabla' }) {
+export function createTablaSamplePlayer({ sampleFiles, bolSamples, bolPatterns = {}, assetPath = 'assets/tabla' }) {
     const buffers = {};
+    const warnedBols = new Set();
     let loadingPromise = null;
 
     async function load(context) {
@@ -15,18 +16,29 @@ export function createTablaSamplePlayer({ sampleFiles, bolSamples, assetPath = '
         return loadingPromise;
     }
 
-    function playBol(bol, context, time, playbackRate = 1, volume = 1) {
-        const samples = bolSamples[bol] || bolSamples.Ta;
-        samples.forEach((sampleName, index) => {
-            const buffer = buffers[sampleName];
-            if (!buffer) return;
-            const source = context.createBufferSource();
-            const gain = context.createGain();
-            source.buffer = buffer;
-            source.playbackRate.value = playbackRate;
-            gain.gain.value = (index === 0 ? 0.85 : 0.7) * volume;
-            source.connect(gain).connect(context.destination);
-            source.start(time);
+    function playBol(bol, context, time, playbackRate = 1, volume = 1, beatDuration = 0.5) {
+        const strokes = bolPatterns[bol] || [bol];
+        const strokeDuration = beatDuration / strokes.length;
+        strokes.forEach((stroke, strokeIndex) => {
+            const samples = bolSamples[stroke];
+            if (!samples) {
+                if (!warnedBols.has(stroke)) {
+                    console.warn(`No tabla sample mapping for bol: ${stroke}`);
+                    warnedBols.add(stroke);
+                }
+                return;
+            }
+            samples.forEach((sampleName, sampleIndex) => {
+                const buffer = buffers[sampleName];
+                if (!buffer) return;
+                const source = context.createBufferSource();
+                const gain = context.createGain();
+                source.buffer = buffer;
+                source.playbackRate.value = playbackRate;
+                gain.gain.value = (sampleIndex === 0 ? 0.85 : 0.7) * volume;
+                source.connect(gain).connect(context.destination);
+                source.start(time + strokeDuration * strokeIndex);
+            });
         });
     }
 

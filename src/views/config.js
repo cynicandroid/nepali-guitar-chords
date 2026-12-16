@@ -10,5 +10,8 @@ export function renderConfig(settings) {
             <label class="config-setting"><span><strong>Default scroll speed</strong><small>Starting speed for each auto-scroll session.</small></span><select onchange="updateAppSetting('defaultScrollSpeed', this.value)">${[0.1, 0.25, 0.5, 0.75, 1, 2].map(speed => `<option value="${speed}" ${settings.defaultScrollSpeed === speed ? 'selected' : ''}>${speed}×</option>`).join('')}</select></label>
             <label class="config-setting"><span><strong>Rhythm Controls Show/Hide on Songs</strong><small>Show or hide the Metronome and Drum Beat Sampler Controls panel on song pages.</small></span><input type="checkbox" ${settings.showRhythmSamplers ? 'checked' : ''} onchange="updateAppSetting('showRhythmSamplers', this.checked)"></label>
         </section>
+        <section class="config-section"><h2>Editing</h2>
+            <label class="config-setting"><span><strong>Let me edit songs</strong><small>Show an edit icon on song pages to open and edit the song. Changes are saved as a copy in this browser.</small></span><input type="checkbox" ${settings.allowSongEditing ? 'checked' : ''} onchange="updateAppSetting('allowSongEditing', this.checked)"></label>
+        </section>
     </div>`;
 }

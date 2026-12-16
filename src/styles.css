@@ -555,6 +555,20 @@ main {
     flex-wrap: wrap;
 }
 
+.edit-song-icon {
+    width: 1em;
+    height: 1em;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.edit-song-btn[hidden] {
+    display: none;
+}
+
 .btn {
     background-color: var(--code-bg);
     color: var(--text-color);
@@ -836,28 +850,28 @@ main {
 .config-setting small { color: var(--text-muted); }
 .config-setting select, .config-setting input[type="number"] { min-width: 100px; padding: 8px 10px; border: 1px solid var(--border-color); border-radius: 8px; color: var(--text-color); background: var(--card-bg); font: inherit; }
 .config-setting input[type="checkbox"] { width: 20px; height: 20px; accent-color: var(--primary); }
-.personal-song-intro { color: var(--text-muted); line-height: 1.5; }
-.personal-song-section > h2 { font-size: 2rem; }
-.personal-song-saved-section h2 { margin: 0 0 12px; font-size: 1.1rem; }
-.personal-song-list { display: grid; gap: 10px; }
-.personal-song-saved-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px 16px; padding: 12px 14px; border: 1px solid var(--border-color); border-radius: 9px; }
-.personal-song-saved-item h3, .personal-song-saved-item p { margin: 0; }
-.personal-song-saved-item h3 { font-size: 1rem; }
-.personal-song-saved-item p, .personal-song-empty { margin-top: 5px; color: var(--text-muted); }
-.personal-song-saved-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.personal-song-saved-actions button:disabled { opacity: .55; cursor: not-allowed; }
-.personal-song-saved-preview { grid-column: 1 / -1; max-height: 320px; margin: 0; padding: 12px; overflow: auto; border: 1px solid var(--border-color); border-radius: 8px; background: var(--code-bg); white-space: pre-wrap; overflow-wrap: anywhere; }
-.personal-song-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
-.personal-song-field { display: grid; gap: 6px; min-width: 0; font-weight: 600; }
-.personal-song-field-wide { grid-column: 1 / -1; }
-.personal-song-field input, .personal-song-field select, .personal-song-field textarea { width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid var(--border-color); border-radius: 8px; background: var(--card-bg); color: var(--text-color); font: inherit; font-weight: 400; }
-.personal-song-field textarea { resize: vertical; line-height: 1.45; }
-.personal-song-actions { display: flex; flex-wrap: wrap; gap: 10px; }
-.personal-song-actions button:disabled { opacity: .55; cursor: not-allowed; }
-.personal-song-status { min-height: 1.4em; color: var(--text-muted); }
-.personal-song-preview { padding: 14px; border: 1px solid var(--border-color); border-radius: 10px; overflow: hidden; }
-.personal-song-preview h3 { margin-top: 0; }
-.personal-song-preview pre { max-width: 100%; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+.add-update-song-intro { color: var(--text-muted); line-height: 1.5; }
+.add-update-song-section > h2 { font-size: 2rem; }
+.add-update-song-saved-section h2 { margin: 0 0 12px; font-size: 1.1rem; }
+.add-update-song-list { display: grid; gap: 10px; }
+.add-update-song-saved-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px 16px; padding: 12px 14px; border: 1px solid var(--border-color); border-radius: 9px; }
+.add-update-song-saved-item h3, .add-update-song-saved-item p { margin: 0; }
+.add-update-song-saved-item h3 { font-size: 1rem; }
+.add-update-song-saved-item p, .add-update-song-empty { margin-top: 5px; color: var(--text-muted); }
+.add-update-song-saved-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.add-update-song-saved-actions button:disabled { opacity: .55; cursor: not-allowed; }
+.add-update-song-saved-preview { grid-column: 1 / -1; max-height: 320px; margin: 0; padding: 12px; overflow: auto; border: 1px solid var(--border-color); border-radius: 8px; background: var(--code-bg); white-space: pre-wrap; overflow-wrap: anywhere; }
+.add-update-song-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.add-update-song-field { display: grid; gap: 6px; min-width: 0; font-weight: 600; }
+.add-update-song-field-wide { grid-column: 1 / -1; }
+.add-update-song-field input, .add-update-song-field select, .add-update-song-field textarea { width: 100%; min-width: 0; padding: 10px 12px; border: 1px solid var(--border-color); border-radius: 8px; background: var(--card-bg); color: var(--text-color); font: inherit; font-weight: 400; }
+.add-update-song-field textarea { resize: vertical; line-height: 1.45; }
+.add-update-song-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.add-update-song-actions button:disabled { opacity: .55; cursor: not-allowed; }
+.add-update-song-status { min-height: 1.4em; color: var(--text-muted); }
+.add-update-song-preview { padding: 14px; border: 1px solid var(--border-color); border-radius: 10px; overflow: hidden; }
+.add-update-song-preview h3 { margin-top: 0; }
+.add-update-song-preview pre { max-width: 100%; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
 .theme-switch { position: relative; display: inline-flex; flex: 0 0 auto; cursor: pointer; }
 .theme-switch input { position: absolute; width: 1px; height: 1px; opacity: 0; }
 .theme-switch-track { position: relative; display: flex; align-items: center; justify-content: space-between; width: 104px; height: 38px; padding: 0 10px; border: 1px solid var(--border-color); border-radius: 22px; background: #343a46; color: #fff; font-size: .72rem; }
@@ -1204,6 +1218,11 @@ main:fullscreen .content-container > .performance-panel {
     color: white;
     transform: scale(1.08);
     box-shadow: 0 0 12px rgba(99, 102, 241, 0.5);
+}
+
+.stroke-card.stroke-rest {
+    border-style: dashed;
+    opacity: 0.72;
 }
 
 .stroke-icon {
@@ -1685,10 +1704,10 @@ pre .chord:focus-visible { outline: 2px solid var(--primary); outline-offset: 1p
     .scroll-delay-control { flex: 1 1 100%; width: 100%; min-width: 0; gap: 6px; }
     .scroll-delay-control .btn { min-width: 40px; min-height: 40px; }
     .scroll-delay-control input[type="range"] { min-width: 0; width: 100%; }
-    .personal-song-form { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-    .personal-song-field-wide { grid-column: auto; }
-    .personal-song-actions { flex-direction: column; }
-    .personal-song-actions .btn { width: 100%; }
-    .personal-song-saved-item { grid-template-columns: minmax(0, 1fr); align-items: stretch; gap: 10px; }
-    .personal-song-saved-actions { display: grid; grid-template-columns: 1fr; }
+    .add-update-song-form { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+    .add-update-song-field-wide { grid-column: auto; }
+    .add-update-song-actions { flex-direction: column; }
+    .add-update-song-actions .btn { width: 100%; }
+    .add-update-song-saved-item { grid-template-columns: minmax(0, 1fr); align-items: stretch; gap: 10px; }
+    .add-update-song-saved-actions { display: grid; grid-template-columns: 1fr; }
 }

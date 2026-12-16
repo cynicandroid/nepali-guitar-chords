@@ -474,6 +474,165 @@
     ]
   },
   {
+    "title": "Abhi Jinda Hu To Ji Lene Do",
+    "filename": "Abhi_Jinda_Hu_To_Ji_Lene_Do.md",
+    "capo": "None",
+    "genre": "Campfire Party",
+    "strumming": "D DUDU",
+    "key": "Am",
+    "singer": "None",
+    "language": "Hindi",
+    "source": "personal",
+    "lines": [
+      {
+        "text": " Am                       G   Am",
+        "is_chord": true
+      },
+      {
+        "text": "[Barasat ke mausam me.. Huuummmm"
+      },
+      {
+        "text": "Am                        G  Am",
+        "is_chord": true
+      },
+      {
+        "text": "tanhayee ke aalam me.....Huuummmm"
+      },
+      {
+        "text": "Am",
+        "is_chord": true
+      },
+      {
+        "text": "Barasat ke mausam me"
+      },
+      {
+        "text": "Am",
+        "is_chord": true
+      },
+      {
+        "text": "tanhayee ke aalam me"
+      },
+      {
+        "text": "    G            F",
+        "is_chord": true
+      },
+      {
+        "text": "Mai ghar se nikal aaya"
+      },
+      {
+        "text": "G              Am",
+        "is_chord": true
+      },
+      {
+        "text": "botal bhee utha laya"
+      },
+      {
+        "text": " Am                  G    Am",
+        "is_chord": true
+      },
+      {
+        "text": "[Abi jinda hu toh jee lene do,"
+      },
+      {
+        "text": "   G    Am",
+        "is_chord": true
+      },
+      {
+        "text": "jee lene do"
+      },
+      {
+        "text": "Dm                  G    Am",
+        "is_chord": true
+      },
+      {
+        "text": "Bhari barasat me pee lene do] X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Am           Dm",
+        "is_chord": true
+      },
+      {
+        "text": "Mujhe tukadon me nahee"
+      },
+      {
+        "text": "G    Am",
+        "is_chord": true
+      },
+      {
+        "text": "jina hai"
+      },
+      {
+        "text": "Am             Dm",
+        "is_chord": true
+      },
+      {
+        "text": "Katara katara toh nahee"
+      },
+      {
+        "text": "G   Am",
+        "is_chord": true
+      },
+      {
+        "text": "pina hai"
+      },
+      {
+        "text": " E   Am          F   Am",
+        "is_chord": true
+      },
+      {
+        "text": "Ho aaj paimane hata do yaro"
+      },
+      {
+        "text": " E    Am          F   Am",
+        "is_chord": true
+      },
+      {
+        "text": "ha sara maikana pila do yaro"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " Am                 G      Am",
+        "is_chord": true
+      },
+      {
+        "text": "[Maikado me toh piya karata hu] X2"
+      },
+      {
+        "text": "Dm                   G    Am",
+        "is_chord": true
+      },
+      {
+        "text": "Chalati raho me to  ji lene do"
+      },
+      {
+        "text": "Am                  G    Am",
+        "is_chord": true
+      },
+      {
+        "text": "Abi jinda hu toh jee lene do,"
+      },
+      {
+        "text": "   G    Am",
+        "is_chord": true
+      },
+      {
+        "text": "jee lene do"
+      },
+      {
+        "text": "Dm                  G    Am",
+        "is_chord": true
+      },
+      {
+        "text": "Bhari barasat me pee lene do"
+      }
+    ]
+  },
+  {
     "title": "Adhuro Prem",
     "filename": "Adhuro_Prem.md",
     "capo": "None",
@@ -9711,6 +9870,299 @@
       },
       {
         "text": "[Intro again]"
+      }
+    ]
+  },
+  {
+    "title": "Dooba Dooba",
+    "filename": "Dooba_Dooba.md",
+    "capo": "None",
+    "genre": "Party",
+    "strumming": "D UUD UUD DU",
+    "key": "G",
+    "singer": "Silk Route",
+    "language": "Hindi",
+    "source": "personal",
+    "lines": [
+      {
+        "text": " G",
+        "is_chord": true
+      },
+      {
+        "text": "[La la la la ae aa"
+      },
+      {
+        "text": "C       G",
+        "is_chord": true
+      },
+      {
+        "text": "La la la la ] X4"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " G",
+        "is_chord": true
+      },
+      {
+        "text": "[Dooba dooba rehta hoon"
+      },
+      {
+        "text": "C           G",
+        "is_chord": true
+      },
+      {
+        "text": "Aankhon mein teri"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Deewana ban gaya hoon main"
+      },
+      {
+        "text": "C           G",
+        "is_chord": true
+      },
+      {
+        "text": "Chahat mein teri] X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "         C      D",
+        "is_chord": true
+      },
+      {
+        "text": "Ab din ghuzarte nahi"
+      },
+      {
+        "text": "            C    D",
+        "is_chord": true
+      },
+      {
+        "text": "Raatein kat’ti nahi"
+      },
+      {
+        "text": "       C  D         C      D",
+        "is_chord": true
+      },
+      {
+        "text": "Bas tasveer se baat banti nahi"
+      },
+      {
+        "text": "     G",
+        "is_chord": true
+      },
+      {
+        "text": "Ho aaja"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " G",
+        "is_chord": true
+      },
+      {
+        "text": "Dooba dooba rehta hoon"
+      },
+      {
+        "text": "C           G",
+        "is_chord": true
+      },
+      {
+        "text": "Aankhon mein teri"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "[Instrumental]"
+      },
+      {
+        "text": "G C D G x2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " G",
+        "is_chord": true
+      },
+      {
+        "text": "[Koyi jaane na, pehchane na"
+      },
+      {
+        "text": "      C",
+        "is_chord": true
+      },
+      {
+        "text": "Yeh hua kaise"
+      },
+      {
+        "text": "          A                D",
+        "is_chord": true
+      },
+      {
+        "text": "Tum aa gaye khwaabon mein aise] X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C       D     C",
+        "is_chord": true
+      },
+      {
+        "text": "Bewafa sun, oh bewafa"
+      },
+      {
+        "text": "C  D      G",
+        "is_chord": true
+      },
+      {
+        "text": "Bewafa na jaa"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Dooba dooba rehta hoon"
+      },
+      {
+        "text": "C               G",
+        "is_chord": true
+      },
+      {
+        "text": "Aankhon mein teri"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "[Instrumental]"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " G",
+        "is_chord": true
+      },
+      {
+        "text": "[Tum jo mil gaye"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Diye jal gaye"
+      },
+      {
+        "text": "      C",
+        "is_chord": true
+      },
+      {
+        "text": "Mere khwaabon mein"
+      },
+      {
+        "text": "        C   A       D",
+        "is_chord": true
+      },
+      {
+        "text": "Ban jao tum mere humsafar] X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C       D     C",
+        "is_chord": true
+      },
+      {
+        "text": "Bewafa sun, oh bewafa"
+      },
+      {
+        "text": "C  D      G",
+        "is_chord": true
+      },
+      {
+        "text": "Bewafa na jaa"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " G",
+        "is_chord": true
+      },
+      {
+        "text": "[Dooba dooba rehta hoon"
+      },
+      {
+        "text": "C           G",
+        "is_chord": true
+      },
+      {
+        "text": "Aankhon mein teri"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Deewana ban gaya hoon main"
+      },
+      {
+        "text": "C           G",
+        "is_chord": true
+      },
+      {
+        "text": "Chahat mein teri] X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " G",
+        "is_chord": true
+      },
+      {
+        "text": "[La la la la ae aa"
+      },
+      {
+        "text": "C       G",
+        "is_chord": true
+      },
+      {
+        "text": "La la la la"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "La la la la ae aa"
+      },
+      {
+        "text": "C       G",
+        "is_chord": true
+      },
+      {
+        "text": "La la la la ] X4"
       }
     ]
   },
@@ -28452,6 +28904,202 @@
     ]
   },
   {
+    "title": "Meri Maya Phool Jasti",
+    "filename": "Meri_Maya_Phool_Jasti.md",
+    "capo": "None",
+    "genre": "Party",
+    "strumming": "D UMDU",
+    "key": "C",
+    "singer": "Dev Tembe",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "C         Am     F",
+        "is_chord": true
+      },
+      {
+        "text": "Meri maya phool jasti"
+      },
+      {
+        "text": "Dm          G          C",
+        "is_chord": true
+      },
+      {
+        "text": "Baschin uni naudada pari"
+      },
+      {
+        "text": "C         Am     F",
+        "is_chord": true
+      },
+      {
+        "text": "Meri maya bhain kasti"
+      },
+      {
+        "text": "Dm          G          C",
+        "is_chord": true
+      },
+      {
+        "text": "Bitaudi ho din haru kasari"
+      },
+      {
+        "text": "C         Am     F",
+        "is_chord": true
+      },
+      {
+        "text": "Meri maya phool jasti"
+      },
+      {
+        "text": "Dm          G          C",
+        "is_chord": true
+      },
+      {
+        "text": "Baschin uni nau dada pari"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C              Em       Am        F",
+        "is_chord": true
+      },
+      {
+        "text": "Chihai dincha lukichipi joon le sajh"
+      },
+      {
+        "text": "Dm             G          C",
+        "is_chord": true
+      },
+      {
+        "text": "Unkai yaad ma gauda geet haru"
+      },
+      {
+        "text": "C              Em       Am        F",
+        "is_chord": true
+      },
+      {
+        "text": "Anjan mai rasauchan yi nayan aja"
+      },
+      {
+        "text": "Dm              G              C",
+        "is_chord": true
+      },
+      {
+        "text": "Nayan jharchan aashru ka shita haru"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C         Am     F",
+        "is_chord": true
+      },
+      {
+        "text": "Meri maya phool jasti"
+      },
+      {
+        "text": "Dm          G          C",
+        "is_chord": true
+      },
+      {
+        "text": "Baschin uni naudada pari"
+      },
+      {
+        "text": "C         Am     F",
+        "is_chord": true
+      },
+      {
+        "text": "Meri maya bhain kasti"
+      },
+      {
+        "text": "Dm          G          C",
+        "is_chord": true
+      },
+      {
+        "text": "Bitaudi ho din haru kasari"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C              Em       Am        F",
+        "is_chord": true
+      },
+      {
+        "text": "Tyasai ta nayan yi mero aakha bata"
+      },
+      {
+        "text": "Dm            G          C",
+        "is_chord": true
+      },
+      {
+        "text": "Khitiz pari ojhel ma parechin"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C         Em       Am       F",
+        "is_chord": true
+      },
+      {
+        "text": "Sath mero mayalu ko chodi aja"
+      },
+      {
+        "text": "Dm         G            C",
+        "is_chord": true
+      },
+      {
+        "text": "Bichod ko bedana ma parechin"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C         Am     F",
+        "is_chord": true
+      },
+      {
+        "text": "Meri maya phool jasti"
+      },
+      {
+        "text": "Dm          G          C",
+        "is_chord": true
+      },
+      {
+        "text": "Baschin uni naudada pari"
+      },
+      {
+        "text": "C         Am     F",
+        "is_chord": true
+      },
+      {
+        "text": "Meri maya bhain kasti"
+      },
+      {
+        "text": "Dm          G          C",
+        "is_chord": true
+      },
+      {
+        "text": "Bitaudi ho din haru kasari"
+      },
+      {
+        "text": "C         Am     F",
+        "is_chord": true
+      },
+      {
+        "text": "Meri maya phool jasti"
+      },
+      {
+        "text": "Dm          G          C",
+        "is_chord": true
+      },
+      {
+        "text": "Baschin uni naudada pari"
+      }
+    ]
+  },
+  {
     "title": "Mohani Lagla Hai",
     "filename": "Mohani_Lagla_Hai.md",
     "capo": "None",
@@ -30101,6 +30749,210 @@
     ]
   },
   {
+    "title": "Nachaheko Hoina Timilai",
+    "filename": "Nachaheko_Hoina_Timilai.md",
+    "capo": "8th Fret",
+    "genre": "Campfire",
+    "strumming": "D dudu",
+    "key": "G",
+    "singer": "The Edge Band",
+    "language": "Nepali",
+    "source": "personal",
+    "lines": [
+      {
+        "text": " G    G/F#        Em",
+        "is_chord": true
+      },
+      {
+        "text": "[Nachaheko hoina timilai"
+      },
+      {
+        "text": "C                D",
+        "is_chord": true
+      },
+      {
+        "text": "Chahanthe juni juni bharilai] X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G    G/F#        Em",
+        "is_chord": true
+      },
+      {
+        "text": "Garnu ta timro k wasta"
+      },
+      {
+        "text": "C                   D   D7",
+        "is_chord": true
+      },
+      {
+        "text": "Bujhenau timle mero betha"
+      },
+      {
+        "text": "G   G/F#       Em",
+        "is_chord": true
+      },
+      {
+        "text": "Nachaheko hoina timilai"
+      },
+      {
+        "text": "C                  D",
+        "is_chord": true
+      },
+      {
+        "text": "Chahanthe juni juni bharilai"
+      },
+      {
+        "text": "G      G/F#   Em",
+        "is_chord": true
+      },
+      {
+        "text": "Ha ha ha"
+      },
+      {
+        "text": "C    D     D7",
+        "is_chord": true
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G   G/F#       Em   C",
+        "is_chord": true
+      },
+      {
+        "text": "Meri dil ki rani timi lai"
+      },
+      {
+        "text": "Am              C    G",
+        "is_chord": true
+      },
+      {
+        "text": "Phool sari sajhayeko thiye"
+      },
+      {
+        "text": "Em              C",
+        "is_chord": true
+      },
+      {
+        "text": "Sara sansar bhari ma maile"
+      },
+      {
+        "text": "Am             D",
+        "is_chord": true
+      },
+      {
+        "text": "Kewal timlai nai rojeko thiye"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G    G/F#       Em",
+        "is_chord": true
+      },
+      {
+        "text": "Garnu ta timro k wasta"
+      },
+      {
+        "text": "C            D    D7",
+        "is_chord": true
+      },
+      {
+        "text": "Bujhenau timle mero betha"
+      },
+      {
+        "text": "G  G/F#       Em",
+        "is_chord": true
+      },
+      {
+        "text": "Nachaheko hoina timilai"
+      },
+      {
+        "text": "C               D",
+        "is_chord": true
+      },
+      {
+        "text": "Chahanthe juni juni bharilai"
+      },
+      {
+        "text": "G      G/F#     Em",
+        "is_chord": true
+      },
+      {
+        "text": "Ha ha ha"
+      },
+      {
+        "text": "C     D    D7",
+        "is_chord": true
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G       G/F#     Em   C",
+        "is_chord": true
+      },
+      {
+        "text": "Akha bhari aasu bokera ma"
+      },
+      {
+        "text": "Am                    C     G",
+        "is_chord": true
+      },
+      {
+        "text": "Timrai yaad ma tadpi rahechu ma"
+      },
+      {
+        "text": "Em            C",
+        "is_chord": true
+      },
+      {
+        "text": "Jindagi estai rahecha mero"
+      },
+      {
+        "text": "Am        D",
+        "is_chord": true
+      },
+      {
+        "text": "Jahile pani dhoka payi rahane"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G    G/F#       Em",
+        "is_chord": true
+      },
+      {
+        "text": "Garnu ta timro k wasta"
+      },
+      {
+        "text": "C                D     D7",
+        "is_chord": true
+      },
+      {
+        "text": "Bujhenau timle mero betha"
+      },
+      {
+        "text": "G  G/F#       Em",
+        "is_chord": true
+      },
+      {
+        "text": "Nachaheko hoina timilai"
+      },
+      {
+        "text": "C             D",
+        "is_chord": true
+      },
+      {
+        "text": "Chahanthe juni juni bharilai"
+      }
+    ]
+  },
+  {
     "title": "Nachideu Maichang_",
     "filename": "Nachideu_Maichang_.md",
     "capo": "None",
@@ -30633,11 +31485,12 @@
     "title": "Neele Neele Ambar Par",
     "filename": "Neele_Neele_Ambar_Par.md",
     "capo": "none",
-    "genre": "N/A",
+    "genre": "Campfire",
     "strumming": "DDU UDU",
     "key": "Dm",
     "singer": "Nitin Bali",
     "language": "Hindi",
+    "source": "personal",
     "lines": [
       {
         "text": "            C                     Dm",
@@ -31324,6 +32177,176 @@
       },
       {
         "text": "Hmm, hmm, hmm, hmm X2"
+      }
+    ]
+  },
+  {
+    "title": "O sanam Teri Yado Ki Kam",
+    "filename": "O_sanam_Teri_Yado_Ki_Kam.md",
+    "capo": "None",
+    "genre": "Party",
+    "strumming": "D UDUD D DUDU",
+    "key": "D",
+    "singer": "Lucky Ali",
+    "language": "Hindi",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "G       D         C            D",
+        "is_chord": true
+      },
+      {
+        "text": "Shaam savere teri yaadein aati hain"
+      },
+      {
+        "text": "G       D           C           D",
+        "is_chord": true
+      },
+      {
+        "text": "Aa aake dil ko mere yun tadpati hain"
+      },
+      {
+        "text": "C   D     C           D     G",
+        "is_chord": true
+      },
+      {
+        "text": "O sanam mohobbat ki kasam .."
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G      Cadd9  A7     D",
+        "is_chord": true
+      },
+      {
+        "text": "mmmmm..mmmmm..mmhmm..hmm.."
+      },
+      {
+        "text": "       G",
+        "is_chord": true
+      },
+      {
+        "text": "Ohohohohoh.."
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G       D           C          D",
+        "is_chord": true
+      },
+      {
+        "text": "Milke bichhadna toh dastoor ho gaya"
+      },
+      {
+        "text": "G           D       C       D",
+        "is_chord": true
+      },
+      {
+        "text": "yaadon mein teri majboor ho gaya "
+      },
+      {
+        "text": "C   D      C           D     G",
+        "is_chord": true
+      },
+      {
+        "text": "O sanam in yaadon ki kasam .."
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G                D",
+        "is_chord": true
+      },
+      {
+        "text": "Samjhe zamana ki dil hai khilona"
+      },
+      {
+        "text": "C                    D",
+        "is_chord": true
+      },
+      {
+        "text": "jaana hai ab kya hai dil ka lagana"
+      },
+      {
+        "text": "Am              D",
+        "is_chord": true
+      },
+      {
+        "text": "nazron se ab na humko girana"
+      },
+      {
+        "text": "C                D           G",
+        "is_chord": true
+      },
+      {
+        "text": "mar bhi gaye toh bhool na janaaa.."
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G            D           C         D",
+        "is_chord": true
+      },
+      {
+        "text": "Aankhon mein basi ho par door ho kahin"
+      },
+      {
+        "text": "G        D          C            D",
+        "is_chord": true
+      },
+      {
+        "text": "Dil ke kareeb ho ye mujhko hai yakeen"
+      },
+      {
+        "text": "C   D        C          D      G",
+        "is_chord": true
+      },
+      {
+        "text": "O sanam tere pyaar ki kasam.."
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G         Cadd9    A7     D",
+        "is_chord": true
+      },
+      {
+        "text": "mmmmmmmm..mmmmmm...mmmmm..mmm"
+      },
+      {
+        "text": "       G",
+        "is_chord": true
+      },
+      {
+        "text": "Ohohohoh.."
+      },
+      {
+        "text": "G          Cadd9    A7     D",
+        "is_chord": true
+      },
+      {
+        "text": "mmmmmmmmm..mmmmmm...mmmmm..mmm.."
+      },
+      {
+        "text": "       G",
+        "is_chord": true
+      },
+      {
+        "text": "Ohohohoh.."
       }
     ]
   },

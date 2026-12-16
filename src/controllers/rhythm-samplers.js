@@ -1,9 +1,17 @@
 import { getAudioContext } from '../audio/audio-context.js';
 import { DRUM_BEATS } from '../audio/drum-config.js';
 import { createDrumVoicePlayer } from '../audio/drum-machine.js';
-import { TABLA_BOL_SAMPLES, TABLA_SAMPLE_FILES } from '../audio/tabla-config.js';
+import { TABLA_BOL_PATTERNS, TABLA_BOL_SAMPLES, TABLA_SAMPLE_FILES } from '../audio/tabla-config.js';
 import { createTablaSamplePlayer } from '../audio/tabla-machine.js';
 import { readJson, writeJson } from '../state/storage.js';
+
+const TABLA_SCHEDULER_INTERVAL_MS = 25;
+const TABLA_SCHEDULE_AHEAD_SECONDS = 0.1;
+const TABLA_START_DELAY_SECONDS = 0.08;
+const TABLA_NOTE_FREQUENCIES = {
+    C: 261.63, 'C#': 277.18, D: 293.66, 'D#': 311.13, E: 329.63, F: 349.23,
+    'F#': 369.99, G: 392, 'G#': 415.3, A: 440, 'A#': 466.16, B: 493.88
+};
 
 const TABLA_TAALS = {
     teentaal: { meter: 16, bols: ['Dha', 'Dhin', 'Dhin', 'Dha', 'Dha', 'Dhin', 'Dhin', 'Dha', 'Dha', 'Tin', 'Tin', 'Ta', 'Ta', 'Dhin', 'Dhin', 'Dha'] },
@@ -28,16 +36,23 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
     let drumBeat = 'pop-44';
     let drumBpm = 100;
     let tablaPlaying = false;
-    let tablaInterval = null;
+    let tablaSchedulerId = null;
     let tablaStep = 0;
+    let tablaNextStepTime = 0;
     let tablaBpm = 100;
     let tablaNote = 'A';
     let tablaTaal = 'teentaal';
     let tablaVolume = 60;
     let tablaStartToken = 0;
+    let tablaScheduleGeneration = 0;
+    const tablaHighlightTimers = new Set();
 
     const drumPlayer = createDrumVoicePlayer();
-    const tablaPlayer = createTablaSamplePlayer({ sampleFiles: TABLA_SAMPLE_FILES, bolSamples: TABLA_BOL_SAMPLES });
+    const tablaPlayer = createTablaSamplePlayer({
+        sampleFiles: TABLA_SAMPLE_FILES,
+        bolSamples: TABLA_BOL_SAMPLES,
+        bolPatterns: TABLA_BOL_PATTERNS
+    });
 
     function getSettings() {
         return { drumBeat, drumBpm, tablaBpm, tablaNote, tablaTaal, tablaVolume };
@@ -237,7 +252,7 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
         const startToken = ++tablaStartToken;
         const context = getAudioContext();
         if (!context) return;
-        if (context.state === 'suspended') context.resume();
+        if (context.state === 'suspended') context.resume().catch(() => {});
         try {
             await loadTablaSamples();
         } catch (error) {
@@ -247,32 +262,65 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
             return;
         }
         if (startToken !== tablaStartToken) return;
-        clearInterval(tablaInterval);
+        clearTablaScheduler();
         tablaPlaying = true;
         tablaStep = 0;
+        tablaNextStepTime = context.currentTime + TABLA_START_DELAY_SECONDS;
         const button = document.getElementById('tablaPlayBtn');
         if (button) button.textContent = '⏹ Stop tabla';
-        playTablaStep(context);
-        tablaInterval = setInterval(() => playTablaStep(context), 60000 / tablaBpm);
+        scheduleTablaAhead(context);
+        tablaSchedulerId = setInterval(() => scheduleTablaAhead(context), TABLA_SCHEDULER_INTERVAL_MS);
+    }
+
+    function scheduleTablaHighlight(step, when, context, generation) {
+        const delay = Math.max(0, (when - context.currentTime) * 1000);
+        const timer = setTimeout(() => {
+            tablaHighlightTimers.delete(timer);
+            if (!tablaPlaying || generation !== tablaScheduleGeneration) return;
+            renderTablaIndicator(step);
+        }, delay);
+        tablaHighlightTimers.add(timer);
+    }
+
+    function scheduleTablaAhead(context) {
+        if (!tablaPlaying) return;
+
+        if (tablaNextStepTime < context.currentTime - TABLA_SCHEDULE_AHEAD_SECONDS) {
+            // Resume from the next unscheduled beat if browser timers were throttled.
+            tablaNextStepTime = context.currentTime + TABLA_START_DELAY_SECONDS;
+        }
+
+        const scheduleThrough = context.currentTime + TABLA_SCHEDULE_AHEAD_SECONDS;
+        while (tablaPlaying && tablaNextStepTime <= scheduleThrough) {
+            const taal = TABLA_TAALS[tablaTaal];
+            const step = tablaStep;
+            const when = tablaNextStepTime;
+            const beatDuration = 60 / tablaBpm;
+            const generation = tablaScheduleGeneration;
+
+            tablaPlayer.playBol(taal.bols[step], context, when, (TABLA_NOTE_FREQUENCIES[tablaNote] || 440) / 440, tablaVolume / 100, beatDuration);
+            scheduleTablaHighlight(step, when, context, generation);
+            tablaStep = (step + 1) % taal.meter;
+            tablaNextStepTime = when + beatDuration;
+        }
+    }
+
+    function clearTablaScheduler() {
+        clearInterval(tablaSchedulerId);
+        tablaSchedulerId = null;
+        tablaScheduleGeneration += 1;
+        tablaHighlightTimers.forEach(clearTimeout);
+        tablaHighlightTimers.clear();
     }
 
     function stopTabla() {
         tablaStartToken += 1;
-        clearInterval(tablaInterval);
-        tablaInterval = null;
+        clearTablaScheduler();
         tablaPlaying = false;
         tablaStep = 0;
         const button = document.getElementById('tablaPlayBtn');
         if (button) button.textContent = '▶ Play tabla';
         renderTablaIndicator();
-    }
-
-    function playTablaStep(context) {
-        const taal = TABLA_TAALS[tablaTaal];
-        renderTablaIndicator(tablaStep);
-        const notes = { C: 261.63, 'C#': 277.18, D: 293.66, 'D#': 311.13, E: 329.63, F: 349.23, 'F#': 369.99, G: 392, 'G#': 415.3, A: 440, 'A#': 466.16, B: 493.88 };
-        tablaPlayer.playBol(taal.bols[tablaStep], context, context.currentTime, (notes[tablaNote] || 440) / 440, tablaVolume / 100);
-        tablaStep = (tablaStep + 1) % taal.meter;
     }
 
     return {

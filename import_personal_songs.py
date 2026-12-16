@@ -62,22 +62,22 @@ def main():
     songs = json.loads(SONGS_JSON.read_text(encoding="utf-8"))
     by_filename = {song["filename"]: song for song in songs}
     imported = []
+    replaced = []
 
     for path in sorted(SONGS_DIR.glob("*.md")):
         song = parse_personal_song(path)
         if song:
             existing = by_filename.get(song["filename"])
-            if existing and existing.get("source") != "personal":
-                print(f"Skipped {song['filename']}: it matches an existing song filename.")
-                continue
             by_filename[song["filename"]] = song
-            imported.append(song["filename"])
+            (replaced if existing else imported).append(song["filename"])
 
-    updated = sorted(by_filename.values(), key=lambda song: song["title"].casefold())
-    SONGS_JSON.write_text(json.dumps(updated, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"Imported {len(imported)} personal song(s) into songs.json.")
+    songs = sorted(by_filename.values(), key=lambda song: song["title"].casefold())
+    SONGS_JSON.write_text(json.dumps(songs, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"Imported {len(imported)} new and updated {len(replaced)} existing song(s) in songs.json.")
     for filename in imported:
         print(f"  {filename}")
+    for filename in replaced:
+        print(f"  Updated: {filename}")
 
 
 if __name__ == "__main__":

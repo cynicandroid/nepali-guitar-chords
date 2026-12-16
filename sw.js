@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nepali-guitar-chords-v1.3';
+const CACHE_NAME = 'nepali-guitar-chords-v1.9';
 const TANPURA_CACHE_NAME = 'nepali-guitar-chords-tanpura-v1';
 const APP_SHELL = [
     './',
@@ -16,12 +16,12 @@ const APP_SHELL = [
     './src/audio/tabla-machine.js',
     './src/state/favorites.js',
     './src/state/history.js',
-    './src/state/personal-songs.js',
+    './src/state/local-songs.js',
     './src/state/storage.js',
     './src/state/app-router.js',
     './src/controllers/auto-scroll.js',
     './src/controllers/lifecycle.js',
-    './src/controllers/personal-song-workflow.js',
+    './src/controllers/add-update-song-workflow.js',
     './src/controllers/strumming.js',
     './src/controllers/tanpura.js',
     './src/controllers/rhythm-samplers.js',
@@ -31,7 +31,7 @@ const APP_SHELL = [
     './src/views/directory.js',
     './src/views/help.js',
     './src/views/config.js',
-    './src/views/personal-song.js',
+    './src/views/add-update-song.js',
     './src/views/song.js',
     './src/styles.css',
     './songs.json',

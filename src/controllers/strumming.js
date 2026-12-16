@@ -30,13 +30,15 @@ export function createStrummingController({ getSong }) {
         const row = document.getElementById('strokesRow');
         if (!row) return;
         row.innerHTML = strokes.map((stroke, index) => {
+            const isRest = stroke.trim() === '';
             let icon = '↓';
             let label = 'Down';
-            if (stroke === 'U') { icon = '↑'; label = 'Up'; }
+            if (isRest) { icon = '—'; label = 'Rest'; }
+            else if (stroke === 'U') { icon = '↑'; label = 'Up'; }
             else if (stroke === 'C') { icon = '✋'; label = 'Chuck / Slap'; }
             else if (stroke === 'M' || stroke === 'X') { icon = '✖'; label = 'Mute'; }
             else if (stroke === 'S') { icon = '✋'; label = 'Slap'; }
-            return `<div class="stroke-card" id="stroke-${index}"><div class="stroke-icon">${icon}</div><div class="stroke-label">${label}</div></div>`;
+            return `<div class="stroke-card${isRest ? ' stroke-rest' : ''}" id="stroke-${index}"><div class="stroke-icon">${icon}</div><div class="stroke-label">${label}</div></div>`;
         }).join('');
     }
 

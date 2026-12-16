@@ -3,15 +3,15 @@ import { createMetronomeControls } from './audio/metronome-controls.js';
 import { renderDirectory, renderFavorites, updateActiveDirectoryLetter } from './views/directory.js';
 import { renderHelpView } from './views/help.js';
 import { renderConfig } from './views/config.js';
-import { renderPersonalSongPage } from './views/personal-song.js';
+import { renderAddUpdateSongPage } from './views/add-update-song.js';
 import { renderSongContent } from './views/song.js';
 import { createFavoritesStore } from './state/favorites.js';
 import { createSongHistoryStore } from './state/history.js';
-import { createPersonalSongStore } from './state/personal-songs.js';
+import { createLocalSongStore } from './state/local-songs.js';
 import { createAppRouter } from './state/app-router.js';
 import { createAutoScrollController, SCROLL_SPEEDS } from './controllers/auto-scroll.js';
 import { createAppLifecycle } from './controllers/lifecycle.js';
-import { createPersonalSongWorkflow } from './controllers/personal-song-workflow.js';
+import { createAddUpdateSongWorkflow } from './controllers/add-update-song-workflow.js';
 import { createStrummingController } from './controllers/strumming.js';
 import { createTanpuraController } from './controllers/tanpura.js';
 import { createRhythmSamplerController } from './controllers/rhythm-samplers.js';
@@ -25,16 +25,17 @@ const FAVORITES_STORAGE_KEY = 'nepali-guitar-chords-favorites';
 const favoritesStore = createFavoritesStore(FAVORITES_STORAGE_KEY);
 const favoriteSongs = favoritesStore.indices;
 const songHistory = createSongHistoryStore('nepali-guitar-chords-song-history');
-const personalSongStore = createPersonalSongStore();
+const localSongStore = createLocalSongStore();
 const SAMPLER_SETTINGS_STORAGE_KEY = 'nepali-guitar-chords-sampler-settings';
 const TANPURA_CACHE_NAME = 'nepali-guitar-chords-tanpura-v1';
 const APP_SETTINGS_STORAGE_KEY = 'nepali-guitar-chords-app-settings';
-const DEFAULT_APP_SETTINGS = { theme: 'light', defaultTextSize: 13, scrollDelaySeconds: 10, defaultScrollSpeed: 1, showRhythmSamplers: false };
+const DEFAULT_APP_SETTINGS = { theme: 'light', defaultTextSize: 13, scrollDelaySeconds: 10, defaultScrollSpeed: 1, showRhythmSamplers: false, allowSongEditing: false };
 const appSettings = { ...DEFAULT_APP_SETTINGS, ...readJson(APP_SETTINGS_STORAGE_KEY, {}) };
 appSettings.theme = appSettings.theme === 'dark' ? 'dark' : 'light';
 appSettings.defaultTextSize = Math.max(10, Math.min(24, Number(appSettings.defaultTextSize) || 13));
 appSettings.scrollDelaySeconds = Math.max(5, Math.min(60, Number(appSettings.scrollDelaySeconds) || 10));
 appSettings.showRhythmSamplers = appSettings.showRhythmSamplers !== false;
+appSettings.allowSongEditing = appSettings.allowSongEditing === true;
 delete appSettings.showControls;
 let currentSongIndex = -1;
 let returnLetter = null;
@@ -74,8 +75,8 @@ const songDirectoryController = createSongDirectoryController({
     escapeHtml,
     showHome
 });
-const personalSongWorkflow = createPersonalSongWorkflow({
-    store: personalSongStore,
+const addUpdateSongWorkflow = createAddUpdateSongWorkflow({
+    store: localSongStore,
     getSongs: () => songs,
     setSongs: value => { songs = value; },
     selectSong,
@@ -117,19 +118,19 @@ function bindEvents() {
         dom.searchInput.focus();
     });
     dom.contentContainer.addEventListener('click', event => {
-        const previewPersonalSong = event.target.closest('[data-personal-song-preview]');
-        if (previewPersonalSong) {
-            previewSavedPersonalSong(previewPersonalSong.dataset.personalSongPreview, previewPersonalSong);
+        const previewAddUpdateSong = event.target.closest('[data-add-update-song-preview]');
+        if (previewAddUpdateSong) {
+            previewSavedAddUpdateSong(previewAddUpdateSong.dataset.addUpdateSongPreview, previewAddUpdateSong);
             return;
         }
-        const openPersonalSong = event.target.closest('[data-personal-song-open]');
-        if (openPersonalSong) {
-            openSavedPersonalSong(openPersonalSong.dataset.personalSongOpen);
+        const openAddUpdateSong = event.target.closest('[data-add-update-song-open]');
+        if (openAddUpdateSong) {
+            openSavedAddUpdateSong(openAddUpdateSong.dataset.addUpdateSongOpen);
             return;
         }
-        const personalSongReview = event.target.closest('[data-personal-song-review]');
-        if (personalSongReview) {
-            submitSavedPersonalSongForReview(personalSongReview.dataset.personalSongReview);
+        const addUpdateSongReview = event.target.closest('[data-add-update-song-review]');
+        if (addUpdateSongReview) {
+            submitSavedAddUpdateSongForReview(addUpdateSongReview.dataset.addUpdateSongReview);
             return;
         }
         const letterLink = event.target.closest('.alphabet-btn');
@@ -150,7 +151,7 @@ function bindEvents() {
         }
     });
     const invalidateSongPreview = event => {
-        if (event.target.closest('#personalSongForm')) invalidatePersonalSongPreview();
+        if (event.target.closest('#addUpdateSongForm')) invalidateAddUpdateSongPreview();
     };
     dom.contentContainer.addEventListener('input', invalidateSongPreview);
     dom.contentContainer.addEventListener('change', invalidateSongPreview);
@@ -176,13 +177,13 @@ async function init() {
         const response = await fetch('songs.json');
         const builtInSongs = await response.json();
         builtInSongs.sort((left, right) => left.title.localeCompare(right.title));
-        let personalSongs = [];
+        let localSongs = [];
         try {
-            personalSongs = await personalSongStore.list();
+            localSongs = await localSongStore.list();
         } catch (storageError) {
-            console.warn('Personal songs could not be loaded:', storageError);
+            console.warn('Locally saved songs could not be loaded:', storageError);
         }
-        songs = [...builtInSongs, ...personalSongs];
+        songs = [...builtInSongs, ...localSongs];
         loadSamplerSettings();
         loadFavoriteSongs();
         songHistory.load();
@@ -218,8 +219,8 @@ function renderAppRoute(route) {
         showHelp(route.circleKey || null, route.returnSongIndex ?? null);
     } else if (route.view === 'config') {
         showConfig();
-    } else if (route.view === 'personal-song') {
-        showPersonalSongPage();
+    } else if (route.view === 'add-update-song') {
+        showAddUpdateSongPage(route.editIndex ?? null);
     } else if (route.view === 'tools') {
         showTools();
     } else {
@@ -266,13 +267,13 @@ function escapeHtml(value) {
     return div.innerHTML;
 }
 
-function invalidatePersonalSongPreview() { personalSongWorkflow.invalidatePreview(); }
-function previewPersonalSong() { personalSongWorkflow.preview(); }
-function submitPersonalSongForReview() { personalSongWorkflow.submitForReview(); }
-function submitSavedPersonalSongForReview(filename) { personalSongWorkflow.submitSavedForReview(filename); }
-function openSavedPersonalSong(filename) { personalSongWorkflow.openSaved(filename); }
-function previewSavedPersonalSong(filename, button) { personalSongWorkflow.previewSaved(filename, button); }
-function savePersonalSong() { return personalSongWorkflow.save(); }
+function invalidateAddUpdateSongPreview() { addUpdateSongWorkflow.invalidatePreview(); }
+function previewAddUpdateSong() { addUpdateSongWorkflow.preview(); }
+function submitAddUpdateSongForReview() { addUpdateSongWorkflow.submitForReview(); }
+function submitSavedAddUpdateSongForReview(filename) { addUpdateSongWorkflow.submitSavedForReview(filename); }
+function openSavedAddUpdateSong(filename) { addUpdateSongWorkflow.openSaved(filename); }
+function previewSavedAddUpdateSong(filename, button) { addUpdateSongWorkflow.previewSaved(filename, button); }
+function saveAddUpdateSong() { return addUpdateSongWorkflow.save(); }
 
 function showHome() {
     pushAppRoute({ view: 'home' });
@@ -310,8 +311,10 @@ function showConfig() {
     dom.contentContainer.scrollTop = 0;
 }
 
-function showPersonalSongPage() {
-    pushAppRoute({ view: 'personal-song' });
+function showAddUpdateSongPage(editIndex = null) {
+    const editingSong = Number.isInteger(editIndex) ? songs[editIndex] : null;
+    const route = editingSong ? { view: 'add-update-song', editIndex } : { view: 'add-update-song' };
+    pushAppRoute(route);
     helpReturnSongIndex = null;
     currentSongIndex = -1;
     stopStrummingPlayer();
@@ -322,11 +325,23 @@ function showPersonalSongPage() {
     document.getElementById('viewerHeader').style.display = 'none';
     document.getElementById('backToListBtn').hidden = true;
     document.querySelectorAll('.song-item').forEach(item => item.classList.remove('active'));
-    dom.contentContainer.innerHTML = renderPersonalSongPage({
-        personalSongs: songs.filter(song => song.isPersonal),
-        escapeHtml
+    dom.contentContainer.innerHTML = renderAddUpdateSongPage({
+        localSongs: songs.filter(song => song.isPersonal),
+        escapeHtml,
+        isEditing: Boolean(editingSong)
     });
     dom.contentContainer.scrollTop = 0;
+    addUpdateSongWorkflow.clearEditing();
+    if (editingSong) addUpdateSongWorkflow.loadForEdit(editingSong);
+}
+
+function editCurrentSong() {
+    if (!appSettings.allowSongEditing || currentSongIndex < 0 || !songs[currentSongIndex]) return;
+    showAddUpdateSongPage(currentSongIndex);
+}
+
+function cancelSongEdit() {
+    goToPreviousAppRoute(() => showHome());
 }
 
 function showTools() {
@@ -373,6 +388,11 @@ function updateAppSetting(name, value) {
         autoScrollController.setSpeed(value);
     }
     if (name === 'showRhythmSamplers') {
+        dom.contentContainer.innerHTML = renderConfig(appSettings);
+    }
+    if (name === 'allowSongEditing') {
+        const editButton = document.getElementById('editSongBtn');
+        if (editButton) editButton.hidden = !value;
         dom.contentContainer.innerHTML = renderConfig(appSettings);
     }
 }
@@ -528,6 +548,8 @@ function renderCurrentSong() {
     const rhythmSettings = rhythmSamplerController.getSettings();
 
     document.getElementById('songTitleDisplay').innerText = song.title;
+    const editButton = document.getElementById('editSongBtn');
+    if (editButton) editButton.hidden = !appSettings.allowSongEditing;
     updateFavoriteButton();
     const capo = String(song.capo || '').trim();
     const capoBadge = document.getElementById('badgeCapo');
@@ -651,11 +673,11 @@ Object.assign(window, {
     selectDrumBeat, setDrumBpm, toggleDrumMachine,
     toggleTablaMachine, setTablaBpm, setTablaNote,
     setTablaTaal, setTablaVolume, installApp, showInstallHelp, closeInstallHelp,
-    showTools, showPersonalSongPage, toggleTanpura, setTanpuraNote, setTanpuraVolume, downloadTanpuraSamples,
+    showTools, showAddUpdateSongPage, toggleTanpura, setTanpuraNote, setTanpuraVolume, downloadTanpuraSamples,
     toggleMetronome, setMetronomeBpm, setMetronomeAccent, toggleFullscreen,
     shareCurrentSong,
-    togglePerformanceControls, toggleScreenAwake,
-    previewPersonalSong, savePersonalSong, submitPersonalSongForReview
+    togglePerformanceControls, toggleScreenAwake, editCurrentSong, cancelSongEdit,
+    previewAddUpdateSong, saveAddUpdateSong, submitAddUpdateSongForReview
 });
 
 document.addEventListener('visibilitychange', handleVisibilityChange);

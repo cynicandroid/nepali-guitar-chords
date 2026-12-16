@@ -4,8 +4,9 @@
 **Singer:** Nitin Bali<br>
 **Language:** Hindi<br>
 **Key:** Dm<br>
-**Genre:** N/A
-**Strumming:** DDU UDU  
+**Genre:** Campfire
+**Strumming:** DDU UDU<br>
+**Source:** Personal
 
 ---
 

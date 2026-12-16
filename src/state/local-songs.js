@@ -1,5 +1,6 @@
-const PERSONAL_SONGS_DB = 'nepali-guitar-chords-personal-songs';
-const PERSONAL_SONGS_STORE = 'songs';
+// Keep this database name stable so existing locally saved songs remain available.
+const LOCAL_SONGS_DB = 'nepali-guitar-chords-personal-songs';
+const LOCAL_SONGS_STORE = 'songs';
 
 const CHORD_TOKEN = /^[A-G](?:#|b)?(?:maj|min|m|dim|aug|sus\d*|add\d*|\d+)*(?:\/[A-G](?:#|b)?)?$/i;
 const INLINE_CHORD = /\[([A-G](?:#|b)?(?:maj|min|m|dim|aug|sus\d*|add\d*|\d+)*(?:\/[A-G](?:#|b)?)?)\]/g;
@@ -8,11 +9,11 @@ function openDatabase() {
     if (!('indexedDB' in window)) return Promise.reject(new Error('This browser does not support local song storage.'));
 
     return new Promise((resolve, reject) => {
-        const request = indexedDB.open(PERSONAL_SONGS_DB, 1);
+        const request = indexedDB.open(LOCAL_SONGS_DB, 1);
         request.onupgradeneeded = () => {
             const database = request.result;
-            if (!database.objectStoreNames.contains(PERSONAL_SONGS_STORE)) {
-                database.createObjectStore(PERSONAL_SONGS_STORE, { keyPath: 'filename' });
+            if (!database.objectStoreNames.contains(LOCAL_SONGS_STORE)) {
+                database.createObjectStore(LOCAL_SONGS_STORE, { keyPath: 'filename' });
             }
         };
         request.onsuccess = () => resolve(request.result);
@@ -52,7 +53,7 @@ function splitInlineChords(line) {
     ];
 }
 
-export function parsePersonalSongText(sourceText) {
+export function parseSongText(sourceText) {
     const rawLines = String(sourceText || '').replace(/\r\n?/g, '\n').split('\n');
     while (rawLines.length && !rawLines[0].trim()) rawLines.shift();
     while (rawLines.length && !rawLines.at(-1).trim()) rawLines.pop();
@@ -94,28 +95,28 @@ export function guessSongKey(lines) {
     return root + (quality.minor > quality.count / 2 ? 'm' : '');
 }
 
-export function createPersonalSongStore() {
+export function createLocalSongStore() {
     let databasePromise;
     const database = () => (databasePromise ||= openDatabase());
 
     async function list() {
         const db = await database();
         return new Promise((resolve, reject) => {
-            const request = db.transaction(PERSONAL_SONGS_STORE, 'readonly')
-                .objectStore(PERSONAL_SONGS_STORE)
+            const request = db.transaction(LOCAL_SONGS_STORE, 'readonly')
+                .objectStore(LOCAL_SONGS_STORE)
                 .getAll();
             request.onsuccess = () => resolve(request.result.sort((a, b) =>
                 a.createdAt - b.createdAt || a.filename.localeCompare(b.filename)
             ));
-            request.onerror = () => reject(request.error || new Error('Could not load personal songs.'));
+            request.onerror = () => reject(request.error || new Error('Could not load locally saved songs.'));
         });
     }
 
     async function save(song) {
         const db = await database();
         return new Promise((resolve, reject) => {
-            const transaction = db.transaction(PERSONAL_SONGS_STORE, 'readwrite');
-            transaction.objectStore(PERSONAL_SONGS_STORE).put(song);
+            const transaction = db.transaction(LOCAL_SONGS_STORE, 'readwrite');
+            transaction.objectStore(LOCAL_SONGS_STORE).put(song);
             transaction.oncomplete = () => resolve(song);
             transaction.onerror = () => reject(transaction.error || new Error('Could not save this song.'));
             transaction.onabort = () => reject(transaction.error || new Error('Song saving was interrupted.'));

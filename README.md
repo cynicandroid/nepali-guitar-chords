@@ -10,9 +10,9 @@ Search by song title, genre, or capo, or filter by Nepali, Hindi, or English. Br
 
 Open a chart to transpose its chords. The displayed key and Circle of Fifths update with the transposition. Auto-scroll has an adjustable start delay and speed, can be paused or resumed from the scroll controls, and highlights the upcoming song lines as you play.
 
-Settings lets you choose the light or dark theme, default song text size and scroll speed, set the scroll delay, and show or hide the Metronome and Drum Beat Sampler controls on song pages. Song pages also include strumming playback, favorites, and recently opened songs. The Tools page has background Tanpura and Tabla players. You can keep the screen awake, use fullscreen mode, and share a link to a song. Browser back navigation returns to the previous song or page; at the end of the app history, it asks before exiting.
+Settings lets you choose the light or dark theme, default song text size and scroll speed, set the scroll delay, and show or hide the Metronome and Drum Beat Sampler controls on song pages. Enable “Let me edit songs” to show an edit icon on song pages. Select it to open Add/Update Song with the song loaded for editing; changes are saved as a copy in this browser. Song pages also include strumming playback, favorites, and recently opened songs. The Tools page has background Tanpura and Tabla players. You can keep the screen awake, use fullscreen mode, and share a link to a song. Browser back navigation returns to the previous song or page; at the end of the app history, it asks before exiting.
 
-You can install the app on supported browsers. It keeps the app and practice audio available offline; Tanpura samples can be downloaded separately, and song-list updates require a connection. Personal songs can be downloaded as Markdown and saved locally in the browser.
+You can install the app on supported browsers. It keeps the app and practice audio available offline; Tanpura samples can be downloaded separately, and song-list updates require a connection. Songs added or updated through Add/Update Song can be downloaded as Markdown and saved locally in the browser.
 
 ## Run it locally
 
@@ -42,12 +42,12 @@ These charts are also available in the app’s help section:
 
 ## Song charts
 
-The individual charts are in [`songs/`](songs/). After adding or editing `.docx` charts in `Guitar Tabs/`, or placing a downloaded personal song `.md` file in `songs/`, regenerate the song data with:
+The individual charts are in [`songs/`](songs/). After adding or editing `.docx` charts in `Guitar Tabs/`, or placing a downloaded song `.md` file in `songs/`, regenerate the song data with:
 
 ```bash
 just generate
 ```
 
-This runs `convert.py` and then imports personal Markdown charts into `songs.json`. To import personal charts without regenerating the `.docx` charts, run `just import-personal-songs`.
+This runs `convert.py` and then imports downloaded Markdown charts into `songs.json`. To import downloaded charts without regenerating the `.docx` charts, run `just import-personal-songs`.
 
 The web app uses a service worker to cache its app files and practice audio. When changing files listed in the precache in `sw.js`, update `CACHE_NAME` so users can receive the new version.
