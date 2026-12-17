@@ -1171,6 +1171,59 @@ main:fullscreen .content-container > .performance-panel {
     color: white;
 }
 
+.tabla-beat-indicator {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px 8px;
+}
+
+.tabla-vibhag {
+    display: grid;
+    gap: 4px;
+    padding-right: 8px;
+    border-right: 1px solid var(--border-color);
+}
+
+.tabla-vibhag:last-child {
+    padding-right: 0;
+    border-right: 0;
+}
+
+.tabla-vibhag-label {
+    color: var(--text-muted);
+    font-size: .65rem;
+    font-weight: 600;
+    letter-spacing: .03em;
+    text-align: center;
+}
+
+.tabla-vibhag-strokes {
+    display: grid;
+    grid-template-columns: repeat(var(--vibhag-beats), minmax(44px, max-content));
+    gap: 6px;
+}
+
+.tabla-rhythm-bol {
+    display: grid;
+    min-height: 34px;
+    padding: 4px 6px;
+    place-items: center;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-muted);
+    font-size: .78rem;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.tabla-rhythm-bol.active {
+    border-color: var(--primary);
+    background: var(--primary);
+    color: #fff;
+}
+
 .strumming-player-panel.active {
     display: block;
 }

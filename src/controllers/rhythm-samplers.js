@@ -1,7 +1,7 @@
 import { getAudioContext } from '../audio/audio-context.js';
 import { DRUM_BEATS } from '../audio/drum-config.js';
 import { createDrumVoicePlayer } from '../audio/drum-machine.js';
-import { TABLA_BOL_PATTERNS, TABLA_BOL_SAMPLES, TABLA_SAMPLE_FILES } from '../audio/tabla-config.js';
+import { TABLA_BOL_PATTERNS, TABLA_BOL_SAMPLES, TABLA_SAMPLE_ALTERNATES, TABLA_SAMPLE_FILES } from '../audio/tabla-config.js';
 import { createTablaSamplePlayer } from '../audio/tabla-machine.js';
 import { readJson, writeJson } from '../state/storage.js';
 
@@ -14,19 +14,16 @@ const TABLA_NOTE_FREQUENCIES = {
 };
 
 const TABLA_TAALS = {
-    teentaal: { meter: 16, bols: ['Dha', 'Dhin', 'Dhin', 'Dha', 'Dha', 'Dhin', 'Dhin', 'Dha', 'Dha', 'Tin', 'Tin', 'Ta', 'Ta', 'Dhin', 'Dhin', 'Dha'] },
-    dadra: { meter: 6, bols: ['Dha', 'Dhi', 'Na', 'Dha', 'Tu', 'Na'] },
-    keherwa: { meter: 8, bols: ['Dha', 'Ge', 'Na', 'Ti', 'Na', 'Ka', 'Dhi', 'Na'] },
-    jhaptaal: { meter: 10, bols: ['Dhi', 'Na', 'Dhi', 'Dhi', 'Na', 'Tin', 'Na', 'Dhi', 'Dhi', 'Na'] },
-    rupak: { meter: 7, bols: ['Tin', 'Tin', 'Na', 'Dhin', 'Na', 'Dhin', 'Na'] },
-    ektaal: { meter: 12, bols: ['Dhin', 'Dhin', 'DhaGe', 'Tirakita', 'Tu', 'Na', 'Kat', 'Ta', 'Dhin', 'Dhin', 'DhaGe', 'Dhin'] },
-    deepchandi: { meter: 14, bols: ['Dha', 'Dhin', 'Dha', 'Dha', 'Dha', 'Tin', 'Ta', 'Ta', 'Tin', 'Dha', 'Dhin', 'Dha', 'Dha', 'Dha'] },
-    dhamar: { meter: 14, bols: ['Ka', 'Dhi', 'Ta', 'Dhi', 'Ta', 'Dha', 'Ge', 'Ti', 'Ta', 'Ki', 'Ta', 'Dhi', 'Ta', 'Dha'] },
-    chautaal: { meter: 12, bols: ['Dha', 'Dha', 'Dhin', 'Ta', 'Kit', 'Dha', 'Dhin', 'Ta', 'Tit', 'Kat', 'Gadi', 'Ghen'] },
-    jhumra: { meter: 14, bols: ['Dhin', 'Dha', 'Dhin', 'Dha', 'Tin', 'Ta', 'Dhin', 'Dha', 'Dhin', 'Dha', 'Tin', 'Ta', 'Dhin', 'Dha'] },
-    'jhaptaal-open': { meter: 10, bols: ['Dhi', 'NaOpen', 'Dhi', 'Dhi', 'NaOpen', 'Tin', 'NaOpen', 'Dhi', 'Dhi', 'NaOpen'] },
-    'keherwa-open': { meter: 8, bols: ['Dha', 'Ge', 'NaOpen', 'TeNe', 'NaOpen', 'Ke', 'Dhi', 'NaOpen'] },
-    'dadra-sharp': { meter: 6, bols: ['Dha', 'Dhi', 'NaSharp', 'Dha', 'Tu', 'NaSharp'] }
+    teentaal: { meter: 16, vibhags: [4, 4, 4, 4], bols: ['Dha', 'Dhin', 'Dhin', 'Dha', 'Dha', 'Dhin', 'Dhin', 'Dha', 'Dha', 'Tin', 'Tin', 'Ta', 'Ta', 'Dhin', 'Dhin', 'Dha'] },
+    dadra: { meter: 6, vibhags: [3, 3], bols: ['Dha', 'Dhi', 'Na', 'Dha', 'Tu', 'Na'] },
+    keherwa: { meter: 8, vibhags: [4, 4], bols: ['Dha', 'Ge', 'Na', 'Ti', 'Na', 'Ka', 'Dhi', 'Na'] },
+    jhaptaal: { meter: 10, vibhags: [2, 3, 2, 3], bols: ['Dhi', 'Na', 'Dhi', 'Dhi', 'Na', 'Tin', 'Na', 'Dhi', 'Dhi', 'Na'] },
+    rupak: { meter: 7, vibhags: [3, 2, 2], bols: ['Tin', 'Tin', 'Na', 'Dhin', 'Na', 'Dhin', 'Na'] },
+    ektaal: { meter: 12, vibhags: [2, 2, 2, 2, 2, 2], bols: ['Dhin', 'Dhin', 'DhaGe', 'Tirakita', 'Tu', 'Na', 'Kat', 'Ta', 'Dhin', 'Dhin', 'DhaGe', 'Dhin'] },
+    deepchandi: { meter: 14, vibhags: [3, 4, 3, 4], bols: ['Dha', 'Dhin', 'Dha', 'Dha', 'Dha', 'Tin', 'Ta', 'Ta', 'Tin', 'Dha', 'Dhin', 'Dha', 'Dha', 'Dha'] },
+    dhamar: { meter: 14, vibhags: [5, 2, 3, 4], bols: ['Ka', 'Dhi', 'Ta', 'Dhi', 'Ta', 'Dha', 'Ge', 'Ti', 'Ta', 'Ki', 'Ta', 'Dhi', 'Ta', 'Dha'] },
+    chautaal: { meter: 12, vibhags: [2, 2, 2, 2, 2, 2], bols: ['Dha', 'Dha', 'Dhin', 'Ta', 'Kit', 'Dha', 'Dhin', 'Ta', 'Tit', 'Kat', 'Gadi', 'Ghen'] },
+    jhumra: { meter: 14, vibhags: [3, 4, 3, 4], bols: ['Dhin', 'Dha', 'Dhin', 'Dha', 'Tin', 'Ta', 'Dhin', 'Dha', 'Dhin', 'Dha', 'Tin', 'Ta', 'Dhin', 'Dha'] }
 };
 
 export function createRhythmSamplerController({ storageKey, getTanpuraSettings, loadTanpuraSettings }) {
@@ -51,7 +48,8 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
     const tablaPlayer = createTablaSamplePlayer({
         sampleFiles: TABLA_SAMPLE_FILES,
         bolSamples: TABLA_BOL_SAMPLES,
-        bolPatterns: TABLA_BOL_PATTERNS
+        bolPatterns: TABLA_BOL_PATTERNS,
+        sampleAlternates: TABLA_SAMPLE_ALTERNATES
     });
 
     function getSettings() {
@@ -118,11 +116,10 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
                 </label>
                 <label>Taal
                     <select id="tablaTaalSelect" onchange="setTablaTaal(this.value)">
-                        <option value="teentaal">Teentaal · 16</option><option value="dadra">Dadra · 6</option><option value="keherwa">Keherwa · 8</option>
-                        <option value="jhaptaal">Jhaptaal · 10</option><option value="rupak">Rupak · 7</option><option value="ektaal">Ektaal · 12</option>
-                        <option value="deepchandi">Deepchandi · 14</option><option value="dhamar">Dhamar · 14</option><option value="chautaal">Chautaal · 12</option>
-                        <option value="jhumra">Jhumra · 14</option><option value="jhaptaal-open">Jhaptaal · Open Na · 10</option>
-                        <option value="keherwa-open">Keherwa · Open Na · 8</option><option value="dadra-sharp">Dadra · Sharp Na · 6</option>
+                        <option value="chautaal">Chautaal · 12</option><option value="dadra">Dadra · 6</option><option value="dhamar">Dhamar · 14</option>
+                        <option value="deepchandi">Deepchandi · 14</option><option value="ektaal">Ektaal · 12</option><option value="jhaptaal">Jhaptaal · 10</option>
+                        <option value="jhumra">Jhumra · 14</option><option value="keherwa">Keherwa · 8</option><option value="rupak">Rupak · 7</option>
+                        <option value="teentaal">Teentaal · 16</option>
                     </select>
                 </label>
                 <label class="drum-tempo-control">Tempo <span id="tablaBpmLabel">${tablaBpm} BPM</span>
@@ -133,7 +130,7 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
                 </label>
                 <button class="btn btn-primary tanpura-play-button" id="tablaPlayBtn" onclick="toggleTablaMachine()">${tablaPlaying ? '⏹ Stop tabla' : '▶ Play tabla'}</button>
             </div>
-            <div class="drum-beat-indicator" id="tablaBeatIndicator" aria-live="off"></div>
+            <div class="drum-beat-indicator tabla-beat-indicator" id="tablaBeatIndicator" role="group" aria-label="Tabla rhythm strokes" aria-live="off"></div>
         </section>`;
     }
 
@@ -150,9 +147,16 @@ export function createRhythmSamplerController({ storageKey, getTanpuraSettings, 
         const indicator = document.getElementById('tablaBeatIndicator');
         if (!indicator) return;
         const taal = TABLA_TAALS[tablaTaal];
-        indicator.innerHTML = Array.from({ length: taal.meter }, (_, index) =>
-            `<span class="drum-beat-dot${index === activeBeat ? ' active' : ''}" aria-label="Matra ${index + 1}">${index + 1}</span>`
-        ).join('');
+        let firstMatra = 0;
+        indicator.innerHTML = taal.vibhags.map((matras, vibhagIndex) => {
+            const startMatra = firstMatra;
+            firstMatra += matras;
+            const strokes = taal.bols.slice(startMatra, firstMatra).map((bol, offset) => {
+                const index = startMatra + offset;
+                return `<span class="tabla-rhythm-bol${index === activeBeat ? ' active' : ''}" aria-label="${bol}, matra ${index + 1}">${bol}</span>`;
+            }).join('');
+            return `<div class="tabla-vibhag" role="group" aria-label="Vibhag ${vibhagIndex + 1}, ${matras} matras"><span class="tabla-vibhag-label" aria-hidden="true">${vibhagIndex + 1}</span><div class="tabla-vibhag-strokes" style="--vibhag-beats:${matras}">${strokes}</div></div>`;
+        }).join('');
     }
 
     function togglePerformancePanel() {

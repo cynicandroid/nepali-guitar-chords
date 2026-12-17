@@ -1,10 +1,25 @@
-export const TABLA_SAMPLE_FILES = ['ghe', 'na', 'na-open', 'na-sharp', 'tun', 'te', 'te-middlefinger', 'te-ne', 're', 'ke', 'tas'];
+export const TABLA_SAMPLE_FILES = [
+    'ghe', 'ghe-2', 'ghe-3', 'ghe-4', 'ghe-5', 'ghe-6', 'ghe-7', 'ghe-8',
+    'ke', 'ke-2', 'ke-3', 'na', 'na-open', 're',
+    'te', 'te-2', 'te-middlefinger', 'tun', 'tun-2', 'tun-3'
+];
+
+// The reference player varies these strokes across multiple recordings.
+// Cycle through the equivalent takes already included in this project.
+export const TABLA_SAMPLE_ALTERNATES = {
+    ghe: ['ghe', 'ghe-2', 'ghe-3', 'ghe-4', 'ghe-5', 'ghe-6', 'ghe-7', 'ghe-8'],
+    ke: ['ke', 'ke-2', 'ke-3'],
+    te: ['te', 'te-2'],
+    tun: ['tun', 'tun-2', 'tun-3']
+};
 
 export const TABLA_BOL_SAMPLES = {
-    Dha: ['ghe', 'na'], Dhin: ['ghe', 'tun'], Dhi: ['ghe', 'te'], Ge: ['ghe'], Ghe: ['ghe'],
-    Na: ['na'], NaOpen: ['na-open'], NaSharp: ['na-sharp'], Tin: ['tun'], Tun: ['tun'],
-    Ti: ['te'], Ta: ['te-middlefinger'], Te: ['te'], TeNe: ['te-ne'], Re: ['re'],
-    Ke: ['ke'], Ka: ['ke'], Ki: ['ke'], Tu: ['tun'], Tas: ['tas']
+    // Reference bol pairings: Dha = Ghe + Na; Dhin = Ghe + Tin. Tin uses open Na here.
+    Dha: ['ghe', 'na'], Dhin: ['ghe', 'na-open'], Dhi: ['ghe', 'te'],
+    Ge: ['ghe'], Ke: ['ke'], Ka: ['ke'], Ki: ['ke'],
+    Na: ['na'], Tin: ['na-open'],
+    Tun: ['tun'], Tu: ['tun'], Ti: ['te'], Ta: ['te-middlefinger'], Te: ['te'],
+    Re: ['re']
 };
 
 export const TABLA_BOL_PATTERNS = {
@@ -14,5 +29,5 @@ export const TABLA_BOL_PATTERNS = {
     Kit: ['Ke', 'Ta'],
     Tit: ['Ti', 'Ta'],
     Gadi: ['Ge', 'Dhi'],
-    Ghen: ['Ghe', 'Na']
+    Ghen: ['Ge', 'Na']
 };

@@ -1,5 +1,6 @@
-export function createTablaSamplePlayer({ sampleFiles, bolSamples, bolPatterns = {}, assetPath = 'assets/tabla' }) {
+export function createTablaSamplePlayer({ sampleFiles, bolSamples, bolPatterns = {}, sampleAlternates = {}, assetPath = 'assets/tabla' }) {
     const buffers = {};
+    const alternatePositions = {};
     const warnedBols = new Set();
     let loadingPromise = null;
 
@@ -16,6 +17,13 @@ export function createTablaSamplePlayer({ sampleFiles, bolSamples, bolPatterns =
         return loadingPromise;
     }
 
+    function nextBuffer(sampleName) {
+        const takes = sampleAlternates[sampleName] || [sampleName];
+        const position = alternatePositions[sampleName] || 0;
+        alternatePositions[sampleName] = (position + 1) % takes.length;
+        return buffers[takes[position]];
+    }
+
     function playBol(bol, context, time, playbackRate = 1, volume = 1, beatDuration = 0.5) {
         const strokes = bolPatterns[bol] || [bol];
         const strokeDuration = beatDuration / strokes.length;
@@ -29,7 +37,7 @@ export function createTablaSamplePlayer({ sampleFiles, bolSamples, bolPatterns =
                 return;
             }
             samples.forEach((sampleName, sampleIndex) => {
-                const buffer = buffers[sampleName];
+                const buffer = nextBuffer(sampleName);
                 if (!buffer) return;
                 const source = context.createBufferSource();
                 const gain = context.createGain();

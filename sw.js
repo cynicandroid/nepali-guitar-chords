@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nepali-guitar-chords-v1.9';
+const CACHE_NAME = 'nepali-guitar-chords-v1.10';
 const TANPURA_CACHE_NAME = 'nepali-guitar-chords-tanpura-v1';
 const APP_SHELL = [
     './',
@@ -41,16 +41,25 @@ const APP_SHELL = [
     './assets/webaudiofont/WebAudioFontPlayer.js',
     './assets/webaudiofont/0250_SoundBlasterOld_sf2.js',
     './assets/tabla/ghe.wav',
+    './assets/tabla/ghe-2.wav',
+    './assets/tabla/ghe-3.wav',
+    './assets/tabla/ghe-4.wav',
+    './assets/tabla/ghe-5.wav',
+    './assets/tabla/ghe-6.wav',
+    './assets/tabla/ghe-7.wav',
+    './assets/tabla/ghe-8.wav',
+    './assets/tabla/ke-2.wav',
+    './assets/tabla/ke-3.wav',
+    './assets/tabla/tun-2.wav',
+    './assets/tabla/tun-3.wav',
+    './assets/tabla/te-2.wav',
     './assets/tabla/na.wav',
     './assets/tabla/na-open.wav',
-    './assets/tabla/na-sharp.wav',
     './assets/tabla/tun.wav',
     './assets/tabla/te.wav',
     './assets/tabla/te-middlefinger.wav',
-    './assets/tabla/te-ne.wav',
     './assets/tabla/re.wav',
     './assets/tabla/ke.wav',
-    './assets/tabla/tas.wav'
 ];
 
 self.addEventListener('install', event => {
