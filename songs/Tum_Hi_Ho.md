@@ -1,7 +1,7 @@
 # Tum Hi Ho
 
-**Capo:**   
-**Singer:** Andmesh Kamaleng<br>
+**Capo:** None  
+**Singer:** Arijit Singh<br>
 **Language:** Hindi<br>
 **Key:** C<br>
 **Genre:** Campfire, 4S

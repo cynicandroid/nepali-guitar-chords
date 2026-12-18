@@ -4125,6 +4125,148 @@
     ]
   },
   {
+    "title": "Cant Help Falling In Love With You",
+    "filename": "Cant_Help_Falling_In_Love_With_You.md",
+    "capo": "None",
+    "genre": "Party",
+    "strumming": "Ddd Ddd",
+    "key": "C",
+    "singer": "Elvis Presley",
+    "language": "English",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "C    Em  Am        F     C    G",
+        "is_chord": true
+      },
+      {
+        "text": "Wise men say, only fools rush in"
+      },
+      {
+        "text": "    F G     Am   F *        C    G    C"
+      },
+      {
+        "text": "But I can't help falling in love with you"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C     Em Am             F  C G",
+        "is_chord": true
+      },
+      {
+        "text": "Shall I  stay, would it be a sin?"
+      },
+      {
+        "text": "   F G     Am   F *        C    G    C"
+      },
+      {
+        "text": "If I can't help falling in love with you"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Em           B7    Em            B7",
+        "is_chord": true
+      },
+      {
+        "text": "Like a river flows surely to the sea"
+      },
+      {
+        "text": "Em            B7",
+        "is_chord": true
+      },
+      {
+        "text": "Darling so it goes"
+      },
+      {
+        "text": "Em           A7            Dm  G",
+        "is_chord": true
+      },
+      {
+        "text": "Some things  are  meant to be"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C    Em Am            F     C    G",
+        "is_chord": true
+      },
+      {
+        "text": "Take my hand, take my whole life too"
+      },
+      {
+        "text": "    F G     Am   F          C    G    C",
+        "is_chord": true
+      },
+      {
+        "text": "For I can't help falling in love with you"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Em           B7    Em            B7",
+        "is_chord": true
+      },
+      {
+        "text": "Like a river flows surely to the sea"
+      },
+      {
+        "text": "Em            B7",
+        "is_chord": true
+      },
+      {
+        "text": "Darling so it goes"
+      },
+      {
+        "text": "Em           A7            Dm  G",
+        "is_chord": true
+      },
+      {
+        "text": "Some things  are  meant to be"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "C    Em Am            F     C    G",
+        "is_chord": true
+      },
+      {
+        "text": "Take my hand, take my whole life too"
+      },
+      {
+        "text": "    F G     Am   F          C    G    C   ( C )"
+      },
+      {
+        "text": "For I can't help falling in love with you"
+      },
+      {
+        "text": "    F G     Am   F          C    G    C",
+        "is_chord": true
+      },
+      {
+        "text": "For I can't help falling in love with you"
+      }
+    ]
+  },
+  {
     "title": "Chand Sifarish - Subhan Allha",
     "filename": "Chand_Sifarish_-_Subhan_Allha.md",
     "capo": "None",
@@ -12038,6 +12180,97 @@
     ]
   },
   {
+    "title": "Feliz Navidad",
+    "filename": "Feliz_Navidad.md",
+    "capo": "2nd Fret",
+    "genre": "Party",
+    "strumming": "D DUDUDU",
+    "key": "D",
+    "singer": "José Feliciano",
+    "language": "English",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "D G A7 D",
+        "is_chord": true
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "[Verse 1]"
+      },
+      {
+        "text": "          G    A7",
+        "is_chord": true
+      },
+      {
+        "text": "[Feliz Navidad"
+      },
+      {
+        "text": "          D",
+        "is_chord": true
+      },
+      {
+        "text": "Feliz Navidad"
+      },
+      {
+        "text": "          G",
+        "is_chord": true
+      },
+      {
+        "text": "Feliz Navidad"
+      },
+      {
+        "text": "         A7          D",
+        "is_chord": true
+      },
+      {
+        "text": "Prospero año y felicidad ] X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "                   G                A7",
+        "is_chord": true
+      },
+      {
+        "text": "[I wanna wish you a Merry Christmas"
+      },
+      {
+        "text": "                   D                Bm",
+        "is_chord": true
+      },
+      {
+        "text": "I wanna wish you a Merry Christmas"
+      },
+      {
+        "text": "                   G",
+        "is_chord": true
+      },
+      {
+        "text": "I wanna wish you a Merry Christmas"
+      },
+      {
+        "text": "         A7           D",
+        "is_chord": true
+      },
+      {
+        "text": "From the bottom of my heart ] X2"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " [Repeat hole song 3 more times]"
+      }
+    ]
+  },
+  {
     "title": "Feri Kaha Aucha Ghumera",
     "filename": "Feri_Kaha_Aucha_Ghumera.md",
     "capo": "none",
@@ -16649,6 +16882,321 @@
       },
       {
         "text": "Nirmohi aphnuko ko chara eh]x2"
+      }
+    ]
+  },
+  {
+    "title": "Hoshwalon Ko Khabar Kya",
+    "filename": "Hoshwalon_Ko_Khabar_Kya.md",
+    "capo": "None",
+    "genre": "Campfire",
+    "strumming": "D SU USU",
+    "key": "G",
+    "singer": "Jagjit Singh",
+    "language": "Hindi",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Hmm Hmm Hmm Hmm"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "Aah Haa Aah Haa Haa Haa"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " G        C",
+        "is_chord": true
+      },
+      {
+        "text": "[Hoshwalon Ko Khabar Kya"
+      },
+      {
+        "text": "Am          G",
+        "is_chord": true
+      },
+      {
+        "text": "Bekhudi Kya Cheez Hai] X2"
+      },
+      {
+        "text": "G            C",
+        "is_chord": true
+      },
+      {
+        "text": "Ishq Ki Jaye Phir Samajhiye X2"
+      },
+      {
+        "text": "Am          G",
+        "is_chord": true
+      },
+      {
+        "text": "Zindagi Kya Cheez Hai"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": " G        C",
+        "is_chord": true
+      },
+      {
+        "text": "Hoshwalon Ko Khabar Kya"
+      },
+      {
+        "text": "Am          G",
+        "is_chord": true
+      },
+      {
+        "text": "Bekhudi Kya Cheez Hai"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G             C",
+        "is_chord": true
+      },
+      {
+        "text": "Unse Nazarein Kya Mili"
+      },
+      {
+        "text": "Am             G",
+        "is_chord": true
+      },
+      {
+        "text": "Roshan Fizaein Ho Gayee"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Hmm Hmm Hmm Hmm"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "Aah Haa Aah Haa Haa Haa"
+      },
+      {
+        "text": "D           G",
+        "is_chord": true
+      },
+      {
+        "text": "La La La La La La"
+      },
+      {
+        "text": "G           C",
+        "is_chord": true
+      },
+      {
+        "text": "Unse Nazar Kya Milin"
+      },
+      {
+        "text": "Am             G",
+        "is_chord": true
+      },
+      {
+        "text": "Roshan Fizaein Ho Gayee"
+      },
+      {
+        "text": " G        C",
+        "is_chord": true
+      },
+      {
+        "text": "[Aaj Jana Pyaar Ki"
+      },
+      {
+        "text": "Am            G",
+        "is_chord": true
+      },
+      {
+        "text": "Jaadugari Kya Cheez Hai ] X2"
+      },
+      {
+        "text": "G            C",
+        "is_chord": true
+      },
+      {
+        "text": "Ishq Ki Jaye Phir Samajhiye -X2"
+      },
+      {
+        "text": "Am           G",
+        "is_chord": true
+      },
+      {
+        "text": "Zindagi Kya Cheez Hai..."
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G                C",
+        "is_chord": true
+      },
+      {
+        "text": "Khulti Zulfon Ne Sikhayee"
+      },
+      {
+        "text": "Am          G",
+        "is_chord": true
+      },
+      {
+        "text": "Mausamon Ko Shayaree"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Umm Hmm Hmm Hmm"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "Umm Hmm Hmm Hmm Hmm"
+      },
+      {
+        "text": "D           G",
+        "is_chord": true
+      },
+      {
+        "text": "La La La La La La"
+      },
+      {
+        "text": "G             C",
+        "is_chord": true
+      },
+      {
+        "text": "Khulti Zulfon Ne Sikhayee"
+      },
+      {
+        "text": "Am          G",
+        "is_chord": true
+      },
+      {
+        "text": "Mausamon Ko Shayaree"
+      },
+      {
+        "text": " G              C",
+        "is_chord": true
+      },
+      {
+        "text": "[Jhukti Aankhon Ne Bataya"
+      },
+      {
+        "text": "Am           G",
+        "is_chord": true
+      },
+      {
+        "text": "Maikashi Kya Cheez Hai ] X2"
+      },
+      {
+        "text": "G            C",
+        "is_chord": true
+      },
+      {
+        "text": "Ishq Ki Jaye Phir Samajhiye X2"
+      },
+      {
+        "text": "Am           G",
+        "is_chord": true
+      },
+      {
+        "text": "Zindagi Kya Cheez Hai..."
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "G            C",
+        "is_chord": true
+      },
+      {
+        "text": "Hum Labon Se Keh Na Paaye"
+      },
+      {
+        "text": "Am          G",
+        "is_chord": true
+      },
+      {
+        "text": "Unse Haal-E-Dil Kabhi"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "Umm Hmm Hmm Hmm"
+      },
+      {
+        "text": "C",
+        "is_chord": true
+      },
+      {
+        "text": "Umm Hmm Hmm Hmm Hmm"
+      },
+      {
+        "text": "D           G",
+        "is_chord": true
+      },
+      {
+        "text": "La La La La La La"
+      },
+      {
+        "text": "G            C",
+        "is_chord": true
+      },
+      {
+        "text": "Hum Labon Se Keh Na Paaye"
+      },
+      {
+        "text": "Am          G",
+        "is_chord": true
+      },
+      {
+        "text": "Unse Haal-E-Dil Kabhi"
+      },
+      {
+        "text": " G         C",
+        "is_chord": true
+      },
+      {
+        "text": "[Aur Woh Samjhe Nahin Ye"
+      },
+      {
+        "text": "Am           G",
+        "is_chord": true
+      },
+      {
+        "text": "Khamoshi Kya Cheez Hai] X2"
+      },
+      {
+        "text": "G            C",
+        "is_chord": true
+      },
+      {
+        "text": "Ishq Ki Jaye Phir Samajhiye X2"
+      },
+      {
+        "text": "Am           G",
+        "is_chord": true
+      },
+      {
+        "text": "Zindagi Kya Cheez Hai..."
       }
     ]
   },
@@ -24620,6 +25168,365 @@
       },
       {
         "text": "Hey Vana Solti Barobar Nadhati x2"
+      }
+    ]
+  },
+  {
+    "title": "Let Her Go",
+    "filename": "Let_Her_Go.md",
+    "capo": "7th Fret",
+    "genre": "Campfire",
+    "strumming": "D D UDU UDU DUDU",
+    "key": "F",
+    "singer": "Passenger",
+    "language": "English",
+    "source": "personal",
+    "lines": [
+      {
+        "text": "                        F                           C",
+        "is_chord": true
+      },
+      {
+        "text": "Well, you only need the light when it's burning low"
+      },
+      {
+        "text": "              G                       Am",
+        "is_chord": true
+      },
+      {
+        "text": "Only miss the sun when it starts to snow"
+      },
+      {
+        "text": "               F                           C       G",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you love her when you let her go"
+      },
+      {
+        "text": "                      F                            C",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you've been high when you're feeling low"
+      },
+      {
+        "text": "              G                          Am",
+        "is_chord": true
+      },
+      {
+        "text": "Only hate the road when you're missin' home"
+      },
+      {
+        "text": "               F                           C",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you love her when you let her go"
+      },
+      {
+        "text": "G",
+        "is_chord": true
+      },
+      {
+        "text": "  And you let her go"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "[Instrumental]"
+      },
+      {
+        "text": "Am   F   G   Em",
+        "is_chord": true
+      },
+      {
+        "text": "Am   F   G",
+        "is_chord": true
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "[Verse 1]"
+      },
+      {
+        "text": "Am                            F",
+        "is_chord": true
+      },
+      {
+        "text": "Staring at the bottom of your glass"
+      },
+      {
+        "text": "        G                          Em",
+        "is_chord": true
+      },
+      {
+        "text": "Hoping one day you'll make a dream last"
+      },
+      {
+        "text": "                  Am              F          G",
+        "is_chord": true
+      },
+      {
+        "text": "But dreams come slow and they go so fast"
+      },
+      {
+        "text": "    Am                          F",
+        "is_chord": true
+      },
+      {
+        "text": "You see her when you close your eyes"
+      },
+      {
+        "text": "      G                         Em",
+        "is_chord": true
+      },
+      {
+        "text": "Maybe one day you'll understand why"
+      },
+      {
+        "text": "               Am            F        G",
+        "is_chord": true
+      },
+      {
+        "text": "Everything you touch surely dies"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "                      F                           C",
+        "is_chord": true
+      },
+      {
+        "text": "But you only need the light when it's burning low"
+      },
+      {
+        "text": "              G                       Am",
+        "is_chord": true
+      },
+      {
+        "text": "Only miss the sun when it starts to snow"
+      },
+      {
+        "text": "               F                           C       G",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you love her when you let her go"
+      },
+      {
+        "text": "                      F                            C",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you've been high when you're feeling low"
+      },
+      {
+        "text": "              G                          Am",
+        "is_chord": true
+      },
+      {
+        "text": "Only hate the road when you're missin' home"
+      },
+      {
+        "text": "               F                           C       G",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you love her when you let her go"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "Am                            F",
+        "is_chord": true
+      },
+      {
+        "text": "Staring at the ceiling in the dark"
+      },
+      {
+        "text": "         G                     Em",
+        "is_chord": true
+      },
+      {
+        "text": "Same old empty feeling in your heart"
+      },
+      {
+        "text": "                    Am              F       G",
+        "is_chord": true
+      },
+      {
+        "text": "'Cause love comes slow and it goes so fast"
+      },
+      {
+        "text": "         Am                      F",
+        "is_chord": true
+      },
+      {
+        "text": "Well you see her when you fall asleep"
+      },
+      {
+        "text": "             G                  Em",
+        "is_chord": true
+      },
+      {
+        "text": "But never to touch and never to keep"
+      },
+      {
+        "text": "                         Am",
+        "is_chord": true
+      },
+      {
+        "text": "'Cause you loved her too much"
+      },
+      {
+        "text": "                F        G",
+        "is_chord": true
+      },
+      {
+        "text": "And you dived too deep"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "                        F                           C",
+        "is_chord": true
+      },
+      {
+        "text": "Well, you only need the light when it's burning low"
+      },
+      {
+        "text": "              G                       Am",
+        "is_chord": true
+      },
+      {
+        "text": "Only miss the sun when it starts to snow"
+      },
+      {
+        "text": "               F                           C       G",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you love her when you let her go"
+      },
+      {
+        "text": "                      F                           C",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you've been high when you're feeling low"
+      },
+      {
+        "text": "              G                          Am",
+        "is_chord": true
+      },
+      {
+        "text": "Only hate the road when you're missin' home"
+      },
+      {
+        "text": "               F                         C       G",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you love her when you let her go"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "                Am",
+        "is_chord": true
+      },
+      {
+        "text": "And you let her go"
+      },
+      {
+        "text": "      F     G",
+        "is_chord": true
+      },
+      {
+        "text": "Ooooo ooooo oooooo"
+      },
+      {
+        "text": "                Am",
+        "is_chord": true
+      },
+      {
+        "text": "And you let her go"
+      },
+      {
+        "text": "        F     G",
+        "is_chord": true
+      },
+      {
+        "text": "Ooooooo ooooo ooooo"
+      },
+      {
+        "text": "                Am         F    G   Em",
+        "is_chord": true
+      },
+      {
+        "text": "And you let her go"
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "[Interlude]"
+      },
+      {
+        "text": "Am    F    G",
+        "is_chord": true
+      },
+      {
+        "text": ""
+      },
+      {
+        "text": "                         F                           C",
+        "is_chord": true
+      },
+      {
+        "text": "'Cause you only need the light when it's burning low"
+      },
+      {
+        "text": "              G                       Am",
+        "is_chord": true
+      },
+      {
+        "text": "Only miss the sun when it starts to snow"
+      },
+      {
+        "text": "               F                          C       G",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you love her when you let her go"
+      },
+      {
+        "text": "                      F                            C",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you've been high when you're feeling low"
+      },
+      {
+        "text": "              G                          Am",
+        "is_chord": true
+      },
+      {
+        "text": "Only hate the road when you're missin' home"
+      },
+      {
+        "text": "               F                          C       G",
+        "is_chord": true
+      },
+      {
+        "text": "Only know you love her when you let her go"
       }
     ]
   },
