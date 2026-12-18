@@ -189,5 +189,5 @@ export function createTanpuraController({ notes, cacheName, saveSettings }) {
 
     function getSettings() { return { tanpuraNote: note, tanpuraVolume: volume }; }
 
-    return { renderTool, syncControls, checkSamples, downloadSamples, setNote, setVolume, toggle, loadSettings, getSettings, getAvailability: () => availability };
+    return { renderTool, syncControls, checkSamples, downloadSamples, setNote, setVolume, toggle, stop, isPlaying: () => Boolean(audio && !audio.paused), loadSettings, getSettings, getAvailability: () => availability };
 }

@@ -717,6 +717,141 @@ main {
     padding-top: 14px;
 }
 
+.sur-meter-content {
+    display: grid;
+    justify-items: center;
+    gap: 8px;
+    padding-top: 12px;
+}
+
+.sur-meter-settings {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.sur-meter-settings label { font-weight: 600; }
+.sur-meter-settings select {
+    min-width: 88px;
+    padding: 8px 10px;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    background: var(--card-bg);
+    font: inherit;
+}
+
+.sur-meter-hint, .sur-meter-status {
+    color: var(--muted-text, #64748b);
+    font-size: 0.9rem;
+}
+
+.sur-dial-wrap {
+    position: relative;
+    width: min(100%, 360px);
+    aspect-ratio: 1;
+    margin: 2px auto 0;
+}
+
+.sur-dial { display: block; width: 100%; height: 100%; overflow: visible; }
+.sur-dial-face { fill: var(--card-bg); stroke: url(#surDialRimGradient); stroke-width: 14; }
+.sur-dial-inner-ring { fill: none; stroke: var(--border-color); stroke-width: 1; stroke-dasharray: 2 4; }
+.sur-dial-mark line { stroke: var(--border-color); stroke-width: 1.5; }
+.sur-dial-mark circle { fill: #94a3b8; }
+.sur-dial-mark text { fill: var(--muted-text, #64748b); text-anchor: middle; dominant-baseline: central; font-family: inherit; font-size: 10px; }
+.sur-dial-mark.major text { fill: var(--text-color); font-size: 13px; font-weight: 700; }
+.sur-dial-mark.major circle { fill: #64748b; }
+.sur-dial-mark text { transition: fill 100ms, font-size 100ms; }
+.sur-dial-mark.active text { fill: var(--muted-text, #64748b); }
+.sur-dial-mark.active.in-range text { fill: var(--primary); font-size: 15px; font-weight: 800; }
+.sur-dial-mark.active:not(.in-range) text { fill: var(--muted-text, #64748b); font-weight: 400; }
+.sur-dial-mark.active circle { fill: #94a3b8; }
+.sur-dial-mark.active.in-range circle { fill: var(--primary); }
+.sur-dial-mark.active line { stroke: var(--border-color); }
+.sur-dial-mark.active.in-range line { stroke: var(--primary); stroke-width: 2.5; }
+.sur-dial-mark[data-note-index="0"] circle { fill: #16a34a; }
+.sur-dial-mark[data-note-index="0"] text { fill: #15803d; }
+.sur-dial-needle line, .sur-dial-needle circle { transition: all 70ms linear; }
+.sur-dial-needle line { stroke: #2563eb; stroke-width: 4; stroke-linecap: round; }
+.sur-dial-needle circle { fill: #2563eb; stroke: var(--card-bg); stroke-width: 2; }
+.sur-dial-hub { fill: #2563eb; stroke: var(--card-bg); stroke-width: 3; }
+.sur-dial-readout {
+    display: flex;
+    min-height: 40px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+.sur-meter-name {
+    color: var(--primary);
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+.sur-meter-note { color: var(--text-color); font-size: 0.85rem; font-weight: 600; }
+.sur-meter-deviation { color: #b45309; font-size: 0.8rem; line-height: 1.2; }
+.sur-dial-readout.in-tune .sur-meter-deviation { color: #15803d; }
+.sur-meter-key-label { margin: -2px 0 0; color: var(--muted-text, #64748b); font-size: 0.82rem; text-align: center; }
+.sur-note-section { width: 100%; margin-top: 6px; }
+.sur-note-instruction { margin: 0 0 8px; color: var(--muted-text, #64748b); font-size: 0.85rem; text-align: center; }
+.sur-note-grid { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 8px; }
+.sur-note-button {
+    min-height: 52px;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    gap: 2px;
+    padding: 5px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    color: var(--text-color);
+    background: var(--card-bg);
+    font: inherit;
+    cursor: pointer;
+    transition: color 120ms, background 120ms, border-color 120ms, transform 120ms;
+}
+.sur-note-button:hover { border-color: var(--primary); }
+.sur-note-button:active { transform: scale(0.97); }
+.sur-note-button.active { color: #fff; border-color: var(--primary); background: var(--primary); }
+.sur-note-main { font-size: 0.92rem; font-weight: 700; line-height: 1.1; }
+.sur-note-western { font-size: 0.72rem; opacity: 0.8; line-height: 1; }
+.sur-meter-live {
+    color: #15803d;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+.sur-meter-live i {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 5px;
+    border-radius: 50%;
+    background: #22c55e;
+    box-shadow: 0 0 0 4px rgb(34 197 94 / 15%);
+}
+.sur-meter-action-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.sur-tanpura-sync { display: inline-flex; align-items: center; gap: 7px; color: var(--text-color); font-size: 0.9rem; font-weight: 600; cursor: pointer; }
+.sur-tanpura-sync input { width: 17px; height: 17px; margin: 0; accent-color: var(--primary); }
+.sur-meter-button { min-width: 170px; margin-top: 4px; }
+.sur-meter-status { margin: 0; color: var(--muted-text, #64748b); font-size: 0.85rem; text-align: left; }
+
+@media (max-width: 520px) {
+    .sur-note-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+[data-theme="dark"] .sur-dial-mark[data-note-index="0"] text { fill: #4ade80; }
+[data-theme="dark"] .sur-dial-mark.active:not(.in-range) text { fill: #94a3b8; }
+
 .tanpura-note-grid {
     display: grid;
     grid-template-columns: repeat(6, minmax(40px, 1fr));

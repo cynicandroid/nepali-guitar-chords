@@ -1,4 +1,4 @@
-const CACHE_NAME = 'nepali-guitar-chords-v1.10';
+const CACHE_NAME = 'nepali-guitar-chords-v1.13';
 const TANPURA_CACHE_NAME = 'nepali-guitar-chords-tanpura-v1';
 const APP_SHELL = [
     './',
@@ -24,6 +24,7 @@ const APP_SHELL = [
     './src/controllers/add-update-song-workflow.js',
     './src/controllers/strumming.js',
     './src/controllers/tanpura.js',
+    './src/controllers/sur-meter.js',
     './src/controllers/rhythm-samplers.js',
     './src/controllers/song-directory.js',
     './src/controllers/chord-modals.js',

@@ -14,6 +14,7 @@ import { createAppLifecycle } from './controllers/lifecycle.js';
 import { createAddUpdateSongWorkflow } from './controllers/add-update-song-workflow.js';
 import { createStrummingController } from './controllers/strumming.js';
 import { createTanpuraController } from './controllers/tanpura.js';
+import { createSurMeterController } from './controllers/sur-meter.js';
 import { createRhythmSamplerController } from './controllers/rhythm-samplers.js';
 import { createSongDirectoryController } from './controllers/song-directory.js';
 import { createChordModalController } from './controllers/chord-modals.js';
@@ -89,6 +90,13 @@ const tanpuraController = createTanpuraController({
     notes: NOTES_SHARP,
     cacheName: TANPURA_CACHE_NAME,
     saveSettings: saveSamplerSettings,
+});
+const surMeterController = createSurMeterController({
+    setTanpuraNote: note => tanpuraController.setNote(note),
+    playTanpura: () => tanpuraController.toggle(),
+    stopTanpura: () => tanpuraController.stop(),
+    isTanpuraPlaying: () => tanpuraController.isPlaying(),
+    canPlayTanpura: () => tanpuraController.getAvailability() === 'ready',
 });
 const rhythmSamplerController = createRhythmSamplerController({
     storageKey: SAMPLER_SETTINGS_STORAGE_KEY,
@@ -211,6 +219,7 @@ async function init() {
 function pushAppRoute(route) { appRouter.push(route); }
 
 function renderAppRoute(route) {
+    if (route.view !== 'tools') surMeterController.stop();
     if (route.view === 'song' && Number.isInteger(route.index) && songs[route.index]) {
         selectSong(route.index, route.sourceLetter || null);
     } else if (route.view === 'favorites') {
@@ -345,6 +354,7 @@ function cancelSongEdit() {
 }
 
 function showTools() {
+    surMeterController.stop();
     pushAppRoute({ view: 'tools' });
     helpReturnSongIndex = null;
     currentSongIndex = -1;
@@ -623,13 +633,17 @@ function renderDrumBeatIndicator(activeBeat = -1) { rhythmSamplerController.rend
 function toggleDrumMachine() { rhythmSamplerController.toggleDrum(); }
 function stopDrumMachine() { rhythmSamplerController.stopDrum(); }
 
-function renderTanpuraTool() { return `${tanpuraController.renderTool()}${rhythmSamplerController.renderTablaTool()}`; }
+function renderTanpuraTool() { return `${tanpuraController.renderTool()}${surMeterController.renderTool()}${rhythmSamplerController.renderTablaTool()}`; }
 function syncTanpuraControls() { tanpuraController.syncControls(); }
 function checkTanpuraSamples() { return tanpuraController.checkSamples(); }
 function downloadTanpuraSamples() { return tanpuraController.downloadSamples(); }
 function setTanpuraNote(note) { tanpuraController.setNote(note); }
 function setTanpuraVolume(value) { tanpuraController.setVolume(value); }
 function toggleTanpura() { return tanpuraController.toggle(); }
+function setSurSa(note) { surMeterController.setSa(note); }
+function toggleSurMeter() { return surMeterController.toggle(); }
+function toggleSurNote(index) { surMeterController.toggleNote(Number(index)); }
+function setSurTanpuraSync(enabled) { surMeterController.setSyncWithTanpura(enabled); }
 
 function setTablaBpm(value) { rhythmSamplerController.setTablaBpm(value); }
 function setTablaNote(value) { rhythmSamplerController.setTablaNote(value); }
@@ -674,6 +688,7 @@ Object.assign(window, {
     toggleTablaMachine, setTablaBpm, setTablaNote,
     setTablaTaal, setTablaVolume, installApp, showInstallHelp, closeInstallHelp,
     showTools, showAddUpdateSongPage, toggleTanpura, setTanpuraNote, setTanpuraVolume, downloadTanpuraSamples,
+    setSurSa, toggleSurMeter, toggleSurNote, setSurTanpuraSync,
     toggleMetronome, setMetronomeBpm, setMetronomeAccent, toggleFullscreen,
     shareCurrentSong,
     togglePerformanceControls, toggleScreenAwake, editCurrentSong, cancelSongEdit,
